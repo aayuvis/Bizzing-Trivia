@@ -18,7 +18,11 @@
   function erase() { mem = null; if (!DEMO) try { localStorage.removeItem(KEY); } catch (e) {} }
   /* a backup is the household without the PIN; a file that is not one of ours is refused */
   function backup(h) { return JSON.stringify(Object.assign({ app: 'bizzing-trivia' }, h, { pin: null })); }
-  function restore(text) { var b; try { b = JSON.parse(text); } catch (e) { return null; } if (!ok(b) || b.app !== 'bizzing-trivia' || +b.sv > SCHEMA || !b.kids.every(function (k) { return k && k.id && typeof k.name === 'string'; })) return null; delete b.app; return migrate(b); }
+  function restore(text) { var b; try { b = JSON.parse(text); } catch (e) { return null; } if (!ok(b) || b.app !== 'bizzing-trivia' || +b.sv > SCHEMA || !b.kids.length || !b.kids.every(whole)) return null;
+    delete b.app; b = migrate(b); var f = fresh(); b.prefs = Object.assign(f.prefs, b.prefs); b.flags = Array.isArray(b.flags) ? b.flags : [];
+    if (!b.kids.some(function (k) { return k.id === b.cur; })) b.cur = b.kids[0].id; return b; }
+  /* a child in a backup must have every part a new child has, each of the same kind, or the file is refused: half a child would break every page */
+  function whole(k) { var n = window.BT_E.newKid('x', 'x', 0, 'brainiac', []); return !!k && typeof k === 'object' && !!window.BT_E.BANDS[k.band] && !!window.BT_E.FACES[k.face] && Object.keys(n).every(function (p) { return n[p] === null || (typeof k[p] === typeof n[p] && k[p] !== null && Array.isArray(k[p]) === Array.isArray(n[p])); }) && k.faves.every(function (t) { return !!window.BT_E.topicLand[t]; }); }
 
   /* ---- the grown-up PIN: Bizzing Bee's own (its store.js), salted and hashed, never the digits. It is a deterrent,
      not a lock, and the screen says so. */
