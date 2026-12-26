@@ -1,6 +1,6 @@
 BT_BANK.add("pool-vis",[
 {"id":"t2453","q":"Which animal is this?","c":["Lion","Tiger","Bear","Wolf"],"f":"A lion's mighty roar can be heard up to 8 kilometres away!","v":"🦁","s":"animals-1"},
-{"id":"t2458","q":"Whose shadow is this?","c":["Elephant","Rhino","Hippo","Bear"],"f":"An elephant is the only animal that cannot jump.","v":"🐘","sil":1,"s":"animals-1"},
+{"id":"t2458","q":"Whose shadow is this?","c":["Elephant","Rhino","Hippo","Bear"],"f":"An elephant's trunk has no bones in it at all.","v":"🐘","sil":1,"s":"animals-1"},
 {"id":"t2464","q":"Which animal is this?","c":["Turtle","Frog","Snail","Crab"],"f":"A turtle can pull its head and legs inside its shell to stay safe.","v":"🐢","s":"animals-1"},
 {"id":"t2470","q":"Which animal is this?","c":["Frog","Lizard","Fish","Mouse"],"f":"A frog can breathe through its skin as well as its lungs.","v":"🐸","s":"animals-1"},
 {"id":"t2534","q":"What is this artist's tool called?","c":["A palette","A plate","A shield","A frisbee"],"f":"A palette is where painters mix their colors — one thumb hole, endless colors!","v":"🎨","s":"art-1"},

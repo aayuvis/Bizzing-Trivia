@@ -16,7 +16,9 @@
     { id: 'fun', name: 'Arts and Fun', topics: ['sports', 'food', 'music', 'art', 'ent', 'brands'] },
     { id: 'books', name: 'Books and Sayings', topics: ['story', 'lit', 'quotes'] },
     { id: 'lore', name: 'Word Lore', topics: ['words', 'eponyms', 'wstories', 'wroots', 'wbreak', 'wmeaning'] }];
-  var TEN = 10, PASS = 0.7, GAPS = [1, 3], CAP = 100, PAY = { answer: 1, stop: 5, contest: 10, mastery: 20 };
+  var TEN = 10, PASS = 0.7, GAPS = [1, 3], CAP = 100, PAY = { answer: 1, stop: 5, game: 5, contest: 10, mastery: 20 };
+  var SETS = 5, CROWN = 12, CROWN_PASS = 0.8, PACK = 10;
+  var SIMPLE = ['animals', 'ocean', 'bugs', 'plants', 'space', 'weather', 'body', 'food', 'sports', 'music', 'art', 'story', 'world'];
   var RARE = { c: { name: 'Common', price: 0 }, r: { name: 'Rare', price: 120 }, e: { name: 'Epic', price: 250 }, l: { name: 'Legendary', price: 500 } };
   /* six packs of eight: 2 common, 3 rare, 2 epic, 1 legendary, as every Bizzing pack is. [id, name] in that order. */
   var PACKS = [
@@ -36,7 +38,8 @@
 
   function newKid(id, name, band, face, faves) {
     return { id: id, name: name, band: band, face: face || 'brainiac', faces: [], faves: (faves || []).slice(), pin: null, adj: 0, fixed: 0, recent: [],
-      know: {}, miss: {}, stops: {}, acc: {}, days: {}, back: 0, best: {}, medals: {}, coins: { n: 0, led: [] }, ten: null, last: null };
+      know: {}, miss: {}, stops: {}, acc: {}, days: {}, back: 0, best: {}, medals: {}, coins: { n: 0, led: [] }, ten: null, last: null,
+      crowns: {}, title: null, pocket: [], seen: [], flips: 0, looks: ['plain'], look: 'plain', helps: 1, buzz: {} };
   }
 
   /* ---------------------------------------------------------------- level
@@ -65,7 +68,7 @@
     if (!light) {
       a = k.acc[q.th] = k.acc[q.th] || [0, 0]; a[1]++; if (ok) a[0]++;
       if (ok) k.days[day] = (k.days[day] || 0) + 1;
-      out.move = nudge(k, q.lv, ok);
+      if (topicLand[q.th]) out.move = nudge(k, q.lv, ok);        /* a picture or niche topic has no level to judge by */
     }
     if (!ok) { (k.miss[q.s] = k.miss[q.s] || {})[q.id] = [0, day + GAPS[0]]; drop(k.know, q); return out; }
     if (light) return out;
@@ -77,6 +80,14 @@
     }
     if (!knows(k, q)) { learn(k, q); out.pay = true; }
     return out;
+  }
+  /* a card a child has just turned over: a right answer minutes later is a start, not knowledge. It goes to Review for
+     tomorrow, and is known only when it is still there on two later days. */
+  function learnCard(k, q, ok, day) {
+    if (knows(k, q)) return { pay: false, back: false, move: 0 };
+    if (inMiss(k, q)) return answer(k, q, ok, day);
+    (k.miss[q.s] = k.miss[q.s] || {})[q.id] = [0, day + GAPS[0]]; if (ok) k.days[day] = (k.days[day] || 0) + 1;
+    return { pay: !!ok, back: false, move: 0 };
   }
   function misses(k) { var l = []; for (var s in k.miss) for (var id in k.miss[s]) l.push({ s: s, id: id, box: k.miss[s][id][0], due: k.miss[s][id][1] }); return l.sort(function (a, b) { return a.due - b.due || (a.id < b.id ? -1 : 1); }); }
   function due(k, day) { return misses(k).filter(function (m) { return m.due <= day; }); }
@@ -90,22 +101,41 @@
   function nowStop(k, shard, len) { var c = stopCount(len), i = 0; while (i < c && stopStars(k, shard, i)) i++; return i; }   /* === count when all are done */
   function starsFor(right, of) { var r = right / of; return r >= 1 ? 3 : r >= 0.85 ? 2 : r >= PASS ? 1 : 0; }
   function finishStop(k, shard, n, right, of, len, day) {
-    var st = starsFor(right, of), was = stopStars(k, shard, n), out = { stars: st, first: st > 0 && !was, level: false, coins: 0 };
+    var st = starsFor(right, of), was = stopStars(k, shard, n), out = { stars: st, first: st > 0 && !was, coins: 0 };
     k.last = shard;
     if (st > was) (k.stops[shard] = k.stops[shard] || {})[n] = st;
-    if (out.first) { out.coins += earn(k, 'stop', day); if (passed(k, shard) === stopCount(len)) { out.level = true; out.coins += earn(k, 'mastery', day); } }
+    if (out.first) out.coins += earn(k, 'stop', day);
     return out;
   }
-  /* THE next stop, the only one any screen offers: among the child's own topics, the one walked least at their level */
-  function nextStop(k, INDEX) {
-    var lv = level(k), faves = k.faves.length ? k.faves : LANDS.map(function (l) { return l.topics[0]; }), best = null;
-    var T = {}; INDEX.themes.forEach(function (t) { T[t.id] = t; });
-    for (var up = 0; up < 5 && !best; up++) faves.forEach(function (th) {
-      var L = lv + up; if (L > 5) return; var len = T[th].n[L - 1], sh = th + '-' + L, n = nowStop(k, sh, len);
-      if (n < stopCount(len) && (!best || n < best.n)) best = { shard: sh, th: th, lv: L, n: n, of: stopCount(len) };
-    });
-    return best;
+  /* mastery: five sets, then a crown quiz drawn from all of them, eight in ten to win. A crown is a title and is never lost. */
+  function setsOf(len) { return Math.min(SETS, stopCount(len)); }
+  function setsDone(k, shard, len) { var n = 0; for (var i = 0; i < setsOf(len); i++) if (stopStars(k, shard, i)) n++; return n; }
+  function crownOpen(k, shard, len) { return setsDone(k, shard, len) === setsOf(len); }
+  function crownPick(list, rnd) { var l = []; for (var i = 0; i < setsOf(list.length); i++) l = l.concat(stopSlice(list, i)); return shuffle(l, rnd).slice(0, CROWN); }
+  function finishCrown(k, shard, right, of, day) { var out = { won: of > 0 && right / of >= CROWN_PASS, first: false, coins: 0 }; if (out.won && !k.crowns[shard]) { k.crowns[shard] = day; k.title = shard; out.first = true; out.coins = earn(k, 'mastery', day); } return out; }
+  /* THE next thing to master, the only one any screen offers: what was begun last, else a topic the child likes */
+  function nextUp(k, T) {
+    var lv = level(k), l = [], out = null; if (k.last && !k.crowns[k.last]) l.push(k.last);
+    (k.faves.length ? k.faves : ['animals', 'space', 'food']).forEach(function (t) { for (var i = lv; i <= 5; i++) if (!k.crowns[t + '-' + i]) { l.push(t + '-' + i); break; } });
+    l.some(function (sh) { var p = split(sh), t = T[p.th], len = t && t.n[p.lv - 1]; if (!len) return false; var n = setsDone(k, sh, len); out = { shard: sh, th: p.th, lv: p.lv, n: n, of: setsOf(len), crown: n === setsOf(len) }; return true; });
+    return out;
   }
+
+  /* ---------------------------------------------------------------- cards
+     A card is a question that makes sense without its choices, turned over for the answer and the fact. The better story
+     wins the draw: a fact with a number, a record or a surprise in it beats a definition. */
+  var NOCARD = /_{2}|\bwhich (one )?of\b|\bof these\b|\bnot\b|\bexcept\b|\bshadow\b|\bpicture\b|\.\.\.|…|\bput these\b|\bfirst\?$|^the saying|\bodd one\b|^true or/i;
+  function cardable(q) { return !!q.f && !q.clip && q.c.length === 4 && (q.img ? true : !q.v && !q.svg && q.q.length < 150 && q.c[0].length < 60 && !NOCARD.test(q.q) && !/^w(mean|roots|break)/.test(q.th || '')); }
+  function wow(q) { var t = q.f, n = 0; if (/\d/.test(t)) n += 2; if (/\b(only|largest|biggest|smallest|fastest|oldest|longest|tallest|deepest|heaviest|strongest|never|secret|survive|actually|really|even|enough|without|million|billion|every|weigh|taller|faster|bigger|longer|hidden|accident|once)\b/i.test(t)) n += 2; if (/\b(comes? from|means?|meaning|latin|greek|word)\b/i.test(q.q)) n -= 2; if (q.img) n += 1; return n; }
+  function drawCards(k, lists, n, rnd) {
+    var seen = {}, used = {}; k.seen.forEach(function (id) { seen[id] = 1; });
+    var decks = lists.map(function (l) { var f = l.filter(function (q) { return cardable(q) && !knows(k, q) && !inMiss(k, q); }), g = f.filter(function (q) { return !seen[q.id]; }); return shuffle(g.length >= 3 ? g : f.length ? f : l.filter(cardable), rnd); }), out = [], i = 0;
+    while (out.length < n && decks.some(function (d) { return d.length; })) { var d = decks[i++ % decks.length].splice(0, 3); if (!d.length) continue; d.sort(function (a, b) { return wow(b) - wow(a); }); var q = d[0]; if (!used[q.id]) { used[q.id] = 1; out.push(q); } }
+    return out;
+  }
+  function sawCard(k, q) { k.flips++; if (k.seen.indexOf(q.id) < 0) k.seen.push(q.id); if (k.seen.length > 800) k.seen.splice(0, k.seen.length - 800); }
+  function pocketed(k, q) { return k.pocket.some(function (p) { return p[1] === q.id; }); }
+  function pocket(k, q) { var i = k.pocket.findIndex(function (p) { return p[1] === q.id; }); if (i >= 0) k.pocket.splice(i, 1); else { k.pocket.push([q.s, q.id]); if (k.pocket.length > 100) k.pocket.shift(); } }
 
   /* ---------------------------------------------------------------- Today's ten: up to four that slipped, the rest new, from six topics */
   function shuffle(a, rnd) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(rnd() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
@@ -125,6 +155,7 @@
     while (out.length < TEN && decks.some(function (d) { return d.length; })) { var q = decks[i++ % decks.length].shift(); if (q && out.indexOf(q) < 0) out.push(q); }
     return out;
   }
+  function crownTitle(shard, label) { var p = split(shard); return label + ' ' + (topicLand[p.th] ? LEVELS[p.lv].name : 'Master'); }
   function find(list, id) { return (list || []).filter(function (q) { return q.id === id; })[0] || null; }
   function weekBars(k, day) { var l = []; for (var i = 6; i >= 0; i--) l.push({ day: day - i, n: k.days[day - i] || 0 }); return l; }
 
@@ -138,6 +169,13 @@
     return n;
   }
   function payRound(k, worth, right, of, day) { var n = 0; if (of && right / of >= 0.6) for (var i = 0; i < worth; i++) n += earn(k, 'answer', day); return n; }
+  /* a game that is quick or guessable is not evidence of knowing; playing it WELL earns five. share: how well, 0 to 1 */
+  function payGame(k, share, day) { return share >= 0.8 ? earn(k, 'game', day) : 0; }
+  /* the shop: a look for the cards, and a help that takes two choices away. A help never counts as knowing. */
+  var BACKS = [{ id: 'plain', name: 'Plain', price: 0 }, { id: 'dots', name: 'Dots', price: 40 }, { id: 'stripes', name: 'Stripes', price: 40 }, { id: 'waves', name: 'Waves', price: 80 }, { id: 'checks', name: 'Checks', price: 80 }, { id: 'comb', name: 'Honeycomb', price: 120 }, { id: 'rays', name: 'Sunrays', price: 160 }, { id: 'night', name: 'Night Sky', price: 240 }], HELP = 15;
+  function spend(k, n, why, day) { if (k.coins.n < n) return false; k.coins.n -= n; k.coins.led.push({ d: day, n: -n, why: why }); return true; }
+  function buyBack(k, id, day) { var b = BACKS.filter(function (x) { return x.id === id; })[0]; if (!b || k.looks.indexOf(id) >= 0 || !spend(k, b.price, 'back:' + id, day)) return false; k.looks.push(id); k.look = id; return true; }
+  function buyHelp(k, day) { if (k.helps >= 9 || !spend(k, HELP, 'help', day)) return false; k.helps++; return true; }
   function ownsFace(k, id) { var f = FACES[id]; return !!f && (f.price === 0 || k.faces.indexOf(id) >= 0); }
   function buyFace(k, id, day) {
     var f = FACES[id]; if (!f || ownsFace(k, id) || (f.need && !k.medals[f.need]) || k.coins.n < f.price) return false;
@@ -148,18 +186,24 @@
   function stats(k) {
     var s = { stops: 0, perfect: 0, topics: {}, known: known(k), back: k.back, full: 0 };
     for (var sh in k.stops) { var ks = Object.keys(k.stops[sh]); s.stops += ks.length; s.topics[split(sh).th] = 1; ks.forEach(function (n) { if (k.stops[sh][n] === 3) s.perfect++; }); }
-    s.ntopics = Object.keys(s.topics).length; return s;
+    s.ntopics = Object.keys(s.topics).filter(function (t) { return topicLand[t]; }).length; var cs = Object.keys(k.crowns); s.crowns = cs.length; s.niche = cs.filter(function (c) { return !topicLand[split(c).th]; }).length; return s;
   }
   var MEDALS = [];
   function medal(id, name, why, need, of) { MEDALS.push({ id: id, name: name, why: why, need: need, of: of }); }
-  [[1, 'First stop'], [10, 'Ten stops'], [50, 'Fifty stops'], [150, 'Trailblazer']].forEach(function (m) { medal('stops' + m[0], m[1], m[0] === 1 ? 'Pass a stop' : 'Pass ' + m[0] + ' stops', m[0], function (s) { return s.stops; }); });
+  [[1, 'First set'], [10, 'Ten sets'], [50, 'Fifty sets'], [150, 'Trailblazer']].forEach(function (m) { medal('stops' + m[0], m[1], m[0] === 1 ? 'Finish a set' : 'Finish ' + m[0] + ' sets', m[0], function (s) { return s.stops; }); });
   [[50, 'Curious'], [250, 'Fact finder'], [1000, 'Walking library'], [3000, 'Encyclopedia']].forEach(function (m) { medal('known' + m[0], m[1], 'Know ' + m[0].toLocaleString('en-US') + ' answers', m[0], function (s) { return s.known; }); });
-  [[5, 'Comeback'], [25, 'Second chances'], [100, 'Never stuck']].forEach(function (m) { medal('back' + m[0], m[1], 'Win back ' + m[0] + ' you once missed', m[0], function (s) { return s.back; }); });
-  [[1, 'Ten out of ten'], [10, 'Sharp shooter']].forEach(function (m) { medal('perfect' + m[0], m[1], m[0] === 1 ? 'Finish a stop with no misses' : 'Finish ' + m[0] + ' stops with no misses', m[0], function (s) { return s.perfect; }); });
-  [[10, 'All-rounder'], [33, 'Every topic']].forEach(function (m) { medal('topics' + m[0], m[1], 'Pass a stop in ' + m[0] + ' topics', m[0], function (s) { return s.ntopics; }); });
-  LANDS.forEach(function (l) { medal('land-' + l.id, l.name, 'Pass a stop in every ' + l.name + ' topic', l.topics.length, function (s) { return l.topics.filter(function (t) { return s.topics[t]; }).length; }); });
+  [[5, 'Comeback'], [25, 'Second chances'], [100, 'Never stuck']].forEach(function (m) { medal('back' + m[0], m[1], 'Remember ' + m[0] + ' answers on later days', m[0], function (s) { return s.back; }); });
+  [[1, 'Ten out of ten'], [10, 'Sharp shooter']].forEach(function (m) { medal('perfect' + m[0], m[1], m[0] === 1 ? 'Finish a set with no misses' : 'Finish ' + m[0] + ' sets with no misses', m[0], function (s) { return s.perfect; }); });
+  [[10, 'All-rounder'], [33, 'Every topic']].forEach(function (m) { medal('topics' + m[0], m[1], 'Finish a set in ' + m[0] + ' topics', m[0], function (s) { return s.ntopics; }); });
+  [[1, 'First crown'], [5, 'Five crowns'], [25, 'Crown collector']].forEach(function (m) { medal('crowns' + m[0], m[1], m[0] === 1 ? 'Master a topic' : 'Win ' + m[0] + ' crowns', m[0], function (s) { return s.crowns; }); });
+  medal('niche5', 'Specialist', 'Master 5 niche or picture topics', 5, function (s) { return s.niche; });
+  medal('buzz', 'Newshound', 'Get 8 in 10 in a month’s Buzz quiz', 1, function (s, k) { return Object.keys(k.buzz).some(function (m) { return k.buzz[m] >= 8; }) ? 1 : 0; });
+  medal('duel', 'Beat the brain', 'Beat Brainiac in a Duel', 1, function (s, k) { return k.best.duel >= 4 ? 1 : 0; });
+  LANDS.forEach(function (l) { medal('land-' + l.id, l.name, 'Finish a set in every ' + l.name + ' topic', l.topics.length, function (s) { return l.topics.filter(function (t) { return s.topics[t]; }).length; }); });
   medal('climb', 'Summit', 'Reach the top of The Climb', 1, function (s, k) { return k.best.climb >= 12 ? 1 : 0; });
   medal('squares', 'Three in a row', 'Win a game of Trivia Squares', 1, function (s, k) { return k.best.squares ? 1 : 0; });
+  /* "more like this": the narrowest niche a question belongs to, else its own topic */
+  function likeThis(q, niches) { var t = q.q + ' | ' + q.c[0], l = niches.filter(function (n) { return n.in.indexOf(q.th) >= 0 && new RegExp('(^|[^\\p{L}])(' + n.re + ')(?![\\p{L}])', 'iu').test(t); }).sort(function (a, b) { return a.in.length - b.in.length || a.n - b.n; }); return l.length ? l[0].id + '-1' : q.s; }
   function newMedals(k, day) { var s = stats(k); return MEDALS.filter(function (m) { if (k.medals[m.id] || m.of(s, k) < m.need) return false; k.medals[m.id] = day; return true; }); }
 
   /* ---------------------------------------------------------------- the coach: topics with at least ten tries, by how often the first try was right */
@@ -182,12 +226,19 @@
     var h = n / 2, f = function (v) { return pick(k, list.filter(function (q) { return q.c[0] === v; }), h, rnd); };
     return shuffle(f('True').concat(f('False')), rnd);
   }
+  /* the rivals of a Duel: how often each is right, by how strong they are. They answer from the same choices. */
+  var FOES = [{ id: 'duckie', name: 'Duckie', p: 0.45 }, { id: 'froggy', name: 'Froggy', p: 0.6 }, { id: 'wordowl', name: 'Word Owl', p: 0.75 }, { id: 'brainiac', name: 'Brainiac', p: 0.88 }];
+  /* Match Up: clues and answers short enough to read at a glance, every answer different */
+  function drawPairs(lists, n, rnd) { var out = [], had = {}; shuffle([].concat.apply([], lists), rnd).some(function (q) { var a = q.c[0].toLowerCase(); if (!cardable(q) || q.img || q.q.length > 78 || a.length > 24 || had[a]) return false; had[a] = 1; out.push(q); return out.length === n; }); return out; }
+  /* Spell It: one word, plain letters, plus three that do not belong */
+  function spellable(q) { return cardable(q) && !q.img && /^[A-Za-z]{4,9}$/.test(q.c[0]); }
+  function tiles(q, rnd) { var w = q.c[0].toUpperCase().split(''), x = 'AEIORSTLNDPCMGH'.split('').filter(function (c) { return w.indexOf(c) < 0; }); return shuffle(w.concat(shuffle(x, rnd).slice(0, 3)), rnd); }
   /* the choices as they are shown. True/False keeps its order; the rest are shuffled */
   function choices(q, rnd) { var l = q.c.map(function (t, i) { return { t: t, ok: i === 0 }; }); if (q.c.length === 2 && /^(true|false)$/i.test(q.c[0])) return l.sort(function (a) { return /^true$/i.test(a.t) ? -1 : 1; }); return shuffle(l, rnd); }
 
   var E = { LEVELS: LEVELS, BANDS: BANDS, LANDS: LANDS, PACKS: PACKS, FACES: FACES, RARE: RARE, MEDALS: MEDALS, PAY: PAY, CAP: CAP, RUNGS: RUNGS, SAFE: SAFE, topicLand: topicLand,
     dayOf: dayOf, split: split, newKid: newKid, level: level, known: known, knows: knows, inMiss: inMiss, answer: answer, misses: misses, due: due,
-    stopCount: stopCount, stopSlice: stopSlice, stopStars: stopStars, stopOpen: stopOpen, nowStop: nowStop, passed: passed, starsFor: starsFor, finishStop: finishStop, nextStop: nextStop,
+    stopCount: stopCount, stopSlice: stopSlice, stopStars: stopStars, stopOpen: stopOpen, nowStop: nowStop, passed: passed, starsFor: starsFor, finishStop: finishStop, nextUp: nextUp, crownTitle: crownTitle, likeThis: likeThis, SETS: SETS, CROWN_PASS: CROWN_PASS, PACK: PACK, SIMPLE: SIMPLE, setsOf: setsOf, setsDone: setsDone, crownOpen: crownOpen, crownPick: crownPick, finishCrown: finishCrown, learnCard: learnCard, cardable: cardable, wow: wow, drawCards: drawCards, sawCard: sawCard, pocketed: pocketed, pocket: pocket, payGame: payGame, BACKS: BACKS, HELP: HELP, buyBack: buyBack, buyHelp: buyHelp, FOES: FOES, drawPairs: drawPairs, spellable: spellable, tiles: tiles,
     tenTopics: tenTopics, tenShards: tenShards, makeTen: makeTen, pick: pick, shuffle: shuffle, find: find, weekBars: weekBars, earn: earn, payRound: payRound, ownsFace: ownsFace, buyFace: buyFace,
     stats: stats, newMedals: newMedals, coach: coach, climbLevels: climbLevels, climbBank: climbBank, squaresState: squaresState, drawTF: drawTF, choices: choices };
   if (typeof module !== 'undefined' && module.exports) module.exports = E; else root.BT_E = E;

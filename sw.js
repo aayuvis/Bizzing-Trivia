@@ -17,6 +17,6 @@ self.addEventListener('fetch', function (e) {
   var req = e.request, url = new URL(req.url); if (req.method !== 'GET' || url.origin !== self.location.origin || /\/sw\.js$/.test(url.pathname)) return;
   if (req.mode === 'navigate') { var priv = /privacy\.html$/.test(url.pathname) ? 'privacy.html' : './'; e.respondWith(fetch(req).then(function (r) { return keep(CORE, priv, r); }, function () { return look(priv).then(function (h) { return h || Response.error(); }); })); return; }
   if (/\.mp3$/.test(url.pathname)) { e.respondWith(look(url.href).then(function (h) { return h || fetch(url.href).then(function (r) { return keep('bt-voice', url.href, r); }); }).then(function (r) { return piece(req, r); })); return; }
-  var bank = /\/bank\/(?!index)/.test(url.pathname), name = bank ? 'bt-bank-' + url.searchParams.get('v') : CORE;
+  var bank = /\/bank\/(?!index)/.test(url.pathname), name = bank ? 'bt-bank-' + url.searchParams.get('v') : /\/pics\//.test(url.pathname) ? 'bt-pics' : CORE;
   e.respondWith(look(req).then(function (h) { return h || fetch(req).then(function (r) { return keep(name, req, r); }); }));
 });

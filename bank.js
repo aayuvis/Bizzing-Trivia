@@ -8,7 +8,7 @@
     list.forEach(function (x) { if (!x.s) x.s = name; var p = /^(.*)-(\d)$/.exec(x.s); x.th = p[1]; x.lv = +p[2]; });
     got[name] = list; return m;
   }
-  function url(name) { return 'bank/' + name + '.js?v=' + INDEX.rev; }
+  function url(name) { return 'bank/' + name + '.js?v=' + ((INDEX.visual || []).some(function (t) { return t.id + '-1' === name; }) ? INDEX.vrev : INDEX.rev); }
   function one(name, tries) {
     if (got[name]) return Promise.resolve(got[name]);
     if (wait[name]) return wait[name];
@@ -25,6 +25,6 @@
     return p;
   }
   function need(names) { return Promise.all(names.map(function (n) { return one(n); })); }
-  function files() { var l = []; INDEX.themes.forEach(function (t) { t.n.forEach(function (n, i) { l.push(t.id + '-' + (i + 1)); }); }); Object.keys(INDEX.pools).forEach(function (k) { l.push('pool-' + k); }); return l; }
+  function files() { var l = []; INDEX.themes.forEach(function (t) { t.n.forEach(function (n, i) { l.push(t.id + '-' + (i + 1)); }); }); (INDEX.niche || []).concat(INDEX.visual || []).forEach(function (t) { l.push(t.id + '-1'); }); Object.keys(INDEX.pools).forEach(function (k) { l.push('pool-' + k); }); return l; }
   window.BT_BANK = { add: add, need: need, get: function (n) { return got[n] || null; }, url: url, files: files };
 })();

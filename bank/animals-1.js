@@ -219,6 +219,6 @@ BT_BANK.add("animals-1",[
 {"id":"t5004","q":"Which bushy-tailed animal gathers nuts and hides them for winter?","c":["Squirrel","Rabbit","Frog","Fish"],"f":"Squirrels sometimes forget where they buried their nuts, and the leftover ones grow into new trees."},
 {"id":"t5133","q":"What do we call a big group of ants living together?","c":["A colony","A flock","A pride","A pod"],"f":"An ant colony works as one team, with every ant having its own special job."},
 {"id":"t5096","q":"What do we call the flat parts a fish uses to swim?","c":["Fins","Wings","Paws","Hooves"],"f":"A fish steers with its side fins and pushes forward with the big fin on its tail."},
-{"id":"t2458","q":"Whose shadow is this?","c":["Elephant","Rhino","Hippo","Bear"],"f":"An elephant is the only animal that cannot jump.","v":"🐘","sil":1},
+{"id":"t2458","q":"Whose shadow is this?","c":["Elephant","Rhino","Hippo","Bear"],"f":"An elephant's trunk has no bones in it at all.","v":"🐘","sil":1},
 {"id":"t5058","q":"Which long, thin creature has no legs and wriggles through the soil?","c":["Earthworm","Ant","Beetle","Snail"],"f":"Earthworms are a garden's best helpers because their tunnels let air and water reach plant roots."}
 ]);
