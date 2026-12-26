@@ -1,12 +1,13 @@
 {
  "bee": "eecba3cdd7b87d51fa0cde9b72d55814ac14f827",
  "inBee": 37637,
- "here": 37272,
- "heldBack": 365,
+ "here": 37259,
+ "heldBack": 378,
  "heldBy": {
   "the same question": 14,
   "the question prints its answer": 182,
   "too old": 26,
+  "fact check": 13,
   "violence": 43,
   "stigma": 7,
   "insult": 24,
@@ -540,6 +541,14 @@
    "a": "kind"
   },
   {
+   "id": "t25666",
+   "topic": "quotes",
+   "level": 1,
+   "why": "fact check: credit not confirmed: Phelps",
+   "q": "Who said: 'So many people say I can't, but the ones who succeed say I can'?",
+   "a": "Michael Phelps"
+  },
+  {
    "id": "t25675",
    "topic": "quotes",
    "level": 1,
@@ -836,6 +845,14 @@
    "a": "Deer"
   },
   {
+   "id": "t23063",
+   "topic": "lit",
+   "level": 2,
+   "why": "fact check: wrong credit: not in anything Twain wrote (t25639 says so)",
+   "q": "Which writer said 'The secret of getting ahead is getting started'?",
+   "a": "Mark Twain"
+  },
+  {
    "id": "t23087",
    "topic": "lit",
    "level": 2,
@@ -858,6 +875,14 @@
    "why": "insult: stupid",
    "q": "Which novelist wrote 'The person who has not pleasure in a good novel must be intolerably stupid'?",
    "a": "Jane Austen"
+  },
+  {
+   "id": "t23148",
+   "topic": "lit",
+   "level": 2,
+   "why": "fact check: credit not confirmed: Dante",
+   "q": "Which Italian poet wrote that 'Nature is the art of God'?",
+   "a": "Dante Alighieri"
   },
   {
    "id": "t23169",
@@ -1316,6 +1341,14 @@
    "a": "Matchbox"
   },
   {
+   "id": "t25958",
+   "topic": "quotes",
+   "level": 3,
+   "why": "fact check: credit not confirmed: Dhoni",
+   "q": "Which cricket captain said: 'You always get a second chance in life. What matters is what you do with the first one'?",
+   "a": "M. S. Dhoni"
+  },
+  {
    "id": "t25982",
    "topic": "quotes",
    "level": 3,
@@ -1676,6 +1709,14 @@
    "a": "rhyme royal"
   },
   {
+   "id": "t23568",
+   "topic": "lit",
+   "level": 4,
+   "why": "fact check: wrong credit: calls Oscar Wilde American, and the line is not his",
+   "q": "Which American writer said 'It is what you read when you don't have to that determines what you will be'?",
+   "a": "Oscar Wilde"
+  },
+  {
    "id": "t24443",
    "topic": "ent",
    "level": 4,
@@ -1732,6 +1773,22 @@
    "a": "NBC"
   },
   {
+   "id": "t26084",
+   "topic": "quotes",
+   "level": 4,
+   "why": "fact check: wrong credit: the idea is J. B. S. Haldane’s (t26296 says so)",
+   "q": "Who said: 'Not only is the Universe stranger than we think, it is stranger than we can think'?",
+   "a": "Werner Heisenberg"
+  },
+  {
+   "id": "t26093",
+   "topic": "quotes",
+   "level": 4,
+   "why": "fact check: wrong credit: not in Kant’s works",
+   "q": "Which philosopher said: 'Science is organized knowledge. Wisdom is organized life'?",
+   "a": "Immanuel Kant"
+  },
+  {
    "id": "t26097",
    "topic": "quotes",
    "level": 4,
@@ -1740,12 +1797,36 @@
    "a": "fool"
   },
   {
+   "id": "t26122",
+   "topic": "quotes",
+   "level": 4,
+   "why": "fact check: credit not confirmed: Hopper; its fact line was wrong too",
+   "q": "Which computing pioneer said: 'Somebody has to do it, and it might as well be a curious mind'?",
+   "a": "Grace Hopper"
+  },
+  {
    "id": "t26130",
    "topic": "quotes",
    "level": 4,
    "why": "the question prints its answer",
    "q": "Marie Curie said: 'One never notices what has been done; one can only see what remains to be ___.'",
    "a": "done"
+  },
+  {
+   "id": "t26137",
+   "topic": "quotes",
+   "level": 4,
+   "why": "fact check: wrong credit: no source ties the line to Bhabha",
+   "q": "Who said: 'No power on earth can stop an idea whose time has come'?",
+   "a": "Homi J. Bhabha"
+  },
+  {
+   "id": "t26186",
+   "topic": "quotes",
+   "level": 4,
+   "why": "fact check: wrong credit: the line is credited to the historian David Hackett Fischer, not Lebowitz",
+   "q": "Which author wrote: 'Questions are the engines of intellect, the little machines that set the mind in motion'?",
+   "a": "Fran Lebowitz"
   },
   {
    "id": "t27148",
@@ -2276,6 +2357,14 @@
    "a": "The Rape of the Lock"
   },
   {
+   "id": "t23786",
+   "topic": "lit",
+   "level": 5,
+   "why": "fact check: wrong credit: not in Aristotle’s works (t25733 says so)",
+   "q": "Which philosopher-writer said 'Patience is bitter, but its fruit is sweet'?",
+   "a": "Aristotle"
+  },
+  {
    "id": "t24554",
    "topic": "ent",
    "level": 5,
@@ -2322,6 +2411,14 @@
    "why": "violence: murderer",
    "q": "A murderer in Broadmoor, slips of paper by the thousand, and seventy years of editing produced which reference work's first edition?",
    "a": "The Oxford English Dictionary"
+  },
+  {
+   "id": "t29851",
+   "topic": "explore",
+   "level": 5,
+   "why": "fact check: out of date: Artemis II passed Apollo 13 in April 2026 (t8567 asks it)",
+   "q": "Which crew travelled farther from Earth than any humans before or since?",
+   "a": "Apollo 13's crew"
   },
   {
    "id": "t30074",
@@ -2394,6 +2491,14 @@
    "why": "violence: murder",
    "q": "There was a Roman emperor. Dismissed as a stammering fool, he proved a capable administrator who conquered Britain. Which word grew out of it?",
    "a": "Claudian"
+  },
+  {
+   "id": "t31024",
+   "topic": "eponyms",
+   "level": 5,
+   "why": "fact check: its fact line jokes about killing",
+   "q": "There was an American-British inventor. He built the first fully automatic machine gun, recoil-operated. Which name or term grew out of it?",
+   "a": "Maxim gun"
   },
   {
    "id": "w36",
@@ -3058,16 +3163,32 @@
    "host"
   ],
   [
+   "t14015",
+   "fact check"
+  ],
+  [
    "t23030",
    "capitals"
+  ],
+  [
+   "t25635",
+   "fact check"
   ],
   [
    "t25672",
    "capitals"
   ],
   [
+   "t25684",
+   "fact check"
+  ],
+  [
    "t25706",
    "capitals"
+  ],
+  [
+   "t25753",
+   "fact check"
   ],
   [
    "t28317",
@@ -3230,16 +3351,72 @@
    "full stops"
   ],
   [
+   "t18670",
+   "fact check"
+  ],
+  [
+   "t23064",
+   "fact check"
+  ],
+  [
+   "t23069",
+   "fact check"
+  ],
+  [
    "t23089",
    "capitals"
+  ],
+  [
+   "t23142",
+   "fact check"
+  ],
+  [
+   "t23143",
+   "fact check"
+  ],
+  [
+   "t23146",
+   "fact check"
   ],
   [
    "t23946",
    "full stops"
   ],
   [
+   "t24978",
+   "fact check"
+  ],
+  [
+   "t25738",
+   "fact check"
+  ],
+  [
+   "t25778",
+   "fact check"
+  ],
+  [
+   "t25790",
+   "fact check"
+  ],
+  [
+   "t25818",
+   "fact check"
+  ],
+  [
    "t25840",
    "capitals"
+  ],
+  [
+   "t25857",
+   "fact check"
+  ],
+  [
+   "t25865",
+   "fact check"
+  ],
+  [
+   "t25893",
+   "fact check"
   ],
   [
    "t28485",
@@ -3450,6 +3627,10 @@
    "capitals"
   ],
   [
+   "t11926",
+   "fact check"
+  ],
+  [
    "t12832",
    "capitals"
   ],
@@ -3478,12 +3659,56 @@
    "full stops"
   ],
   [
+   "t24188",
+   "fact check"
+  ],
+  [
    "t24196",
    "full stops"
   ],
   [
    "t25023",
    "capitals"
+  ],
+  [
+   "t25896",
+   "fact check"
+  ],
+  [
+   "t25897",
+   "fact check"
+  ],
+  [
+   "t25905",
+   "fact check"
+  ],
+  [
+   "t25942",
+   "fact check"
+  ],
+  [
+   "t25986",
+   "fact check"
+  ],
+  [
+   "t26044",
+   "fact check"
+  ],
+  [
+   "t26052",
+   "fact check"
+  ],
+  [
+   "t26074",
+   "fact check"
+  ],
+  [
+   "t26836",
+   "fact check"
+  ],
+  [
+   "t29493",
+   "fact check"
   ],
   [
    "t30090",
@@ -3830,6 +4055,10 @@
    "capitals"
   ],
   [
+   "t1897",
+   "fact check"
+  ],
+  [
    "t2508",
    "host"
   ],
@@ -3954,6 +4183,10 @@
    "capitals"
   ],
   [
+   "t14504",
+   "fact check"
+  ],
+  [
    "t18953",
    "capitals"
   ],
@@ -4002,12 +4235,24 @@
    "capitals"
   ],
   [
+   "t23532",
+   "fact check"
+  ],
+  [
    "t23537",
    "capitals"
   ],
   [
    "t23558",
    "capitals"
+  ],
+  [
+   "t23567",
+   "fact check"
+  ],
+  [
+   "t23570",
+   "fact check"
   ],
   [
    "t24301",
@@ -4022,12 +4267,64 @@
    "capitals"
   ],
   [
+   "t26077",
+   "fact check"
+  ],
+  [
+   "t26117",
+   "fact check"
+  ],
+  [
    "t26124",
    "capitals"
   ],
   [
+   "t26129",
+   "fact check"
+  ],
+  [
+   "t26163",
+   "fact check"
+  ],
+  [
+   "t26166",
+   "fact check"
+  ],
+  [
+   "t26175",
+   "fact check"
+  ],
+  [
+   "t26193",
+   "fact check"
+  ],
+  [
    "t26204",
    "capitals"
+  ],
+  [
+   "t26212",
+   "fact check"
+  ],
+  [
+   "t26230",
+   "fact check"
+  ],
+  [
+   "t26234",
+   "fact check"
+  ],
+  [
+   "t26239",
+   "fact check"
+  ],
+  [
+   "t26274",
+   "fact check"
+  ],
+  [
+   "t26275",
+   "fact check"
   ],
   [
    "t27173",
@@ -4658,6 +4955,10 @@
    "capitals"
   ],
   [
+   "t2306",
+   "fact check"
+  ],
+  [
    "t2516",
    "host"
   ],
@@ -4758,6 +5059,18 @@
    "full stops"
   ],
   [
+   "t8455",
+   "fact check"
+  ],
+  [
+   "t8566",
+   "fact check"
+  ],
+  [
+   "t8567",
+   "fact check"
+  ],
+  [
    "t10221",
    "capitals"
   ],
@@ -4782,8 +5095,28 @@
    "capitals"
   ],
   [
+   "t12117",
+   "fact check"
+  ],
+  [
+   "t12131",
+   "fact check"
+  ],
+  [
+   "t12960",
+   "fact check"
+  ],
+  [
+   "t14838",
+   "fact check"
+  ],
+  [
    "t16912",
    "capitals"
+  ],
+  [
+   "t19641",
+   "fact check"
   ],
   [
    "t23606",
@@ -4820,6 +5153,54 @@
   [
    "t25543",
    "capitals"
+  ],
+  [
+   "t26277",
+   "fact check"
+  ],
+  [
+   "t26292",
+   "fact check"
+  ],
+  [
+   "t26296",
+   "fact check"
+  ],
+  [
+   "t26298",
+   "fact check"
+  ],
+  [
+   "t26317",
+   "fact check"
+  ],
+  [
+   "t26319",
+   "fact check"
+  ],
+  [
+   "t26343",
+   "fact check"
+  ],
+  [
+   "t26350",
+   "fact check"
+  ],
+  [
+   "t26400",
+   "fact check"
+  ],
+  [
+   "t26465",
+   "fact check"
+  ],
+  [
+   "t26480",
+   "fact check"
+  ],
+  [
+   "t27301",
+   "fact check"
   ],
   [
    "t30080",
@@ -4964,6 +5345,10 @@
   [
    "t30485",
    "capitals"
+  ],
+  [
+   "t30513",
+   "fact check"
   ],
   [
    "t30713",

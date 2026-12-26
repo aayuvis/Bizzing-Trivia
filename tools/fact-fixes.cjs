@@ -1,0 +1,88 @@
+/* fact-fixes.cjs — what the fact check of 26 December 2026 changed. migrate-bank.cjs reads it.
+   PUT: a question put right, by Bee's own id: q, c (c[0] is right) and f replace what Bee had. DROP: a question held back.
+   The check read every quotation question (932), every question about a record or a superlative (520), 411 about things that go
+   out of date, and 264 at random. It read them against general knowledge and looked up the doubtful ones; the rest of the bank
+   is NOT checked. A new line here needs a reason somebody can test. */
+'use strict';
+const none = (who) => `No one has found it in anything ${who} wrote.`;
+exports.PUT = {
+  /* quotations given to the wrong person, or said flatly when nobody can find the source */
+  t23142: { q: "Which Irish poet is often given the credit for 'The world is full of magic things, patiently waiting for our senses to grow sharper'?", f: "It is really by the English writer Eden Phillpotts, whose words were 'The universe is full of magical things, patiently waiting for our wits to grow sharper'." },
+  t23143: { q: "Which English novelist wrote 'No one is useless in this world who lightens the burden of it for any one else'?" },
+  t23146: { q: "Which writer is often given the credit for saying 'Kindness is the language which the deaf can hear and the blind can see'?", f: none('Twain') },
+  t23064: { q: "Which Irish writer is often given the credit for saying 'Be yourself; everyone else is already taken'?", f: none('Wilde') },
+  t23069: { q: "'Even the darkest night will end and the sun will rise' is sung in a musical made from which French writer's novel?", f: "The musical is Les Miserables. The line is not in Hugo's book." },
+  t23570: { q: "Which essayist wrote 'Language is a city to the building of which every human being brought a stone'?", f: 'He meant that people everywhere, over thousands of years, have built the words we use.' },
+  t23567: { f: 'It is in his travel book Following the Equator, from 1897.' },
+  t26480: { f: 'It is in his travel book Following the Equator, from 1897.' },
+  t25684: { q: "Who is often given the credit for: 'Sometimes the smallest things take up the most room in your heart'?", f: 'The line is not in his Winnie-the-Pooh books.' },
+  t25635: { f: 'The line is from a Winnie-the-Pooh film, made long after A. A. Milne wrote the books.' },
+  t25738: { q: "'Somewhere inside all of us is the power to change the world' is a line from a film of Matilda. Who wrote the book?", f: 'The line was written for the 1996 film. It is not in the book.' },
+  t25778: { q: "Who is often given the credit for saying: 'Winners never quit and quitters never win'?", f: 'The writer Napoleon Hill had printed almost the same words in 1937.' },
+  t25818: { q: "Who is often given the credit for: 'Go confidently in the direction of your dreams. Live the life you have imagined'?", f: "It is a loose version of a line in his book Walden, about a person who 'advances confidently in the direction of his dreams'." },
+  t26044: { f: "His own words were: 'Don't loaf and invite inspiration; light out after it with a club.'" },
+  t25896: { q: "A saying often credited to Churchill goes: 'The pessimist sees difficulty in every opportunity.' A 'pessimist' is someone who...?" },
+  t25942: { q: "Which Irish poet is often given the credit for: 'There are no strangers here; only friends you haven't yet met'?", f: `${none('Yeats')} He won the Nobel Prize in 1923.` },
+  t25986: { q: "A saying often credited to Oscar Wilde goes: 'The smallest act of kindness is worth more than the grandest intention.' Meaning?", f: 'No one knows who said it first. Sayings like it were in print in France long before.' },
+  t25897: { q: "Who is often given the credit for saying: 'Opportunity is missed by most people because it is dressed in overalls and looks like work'?", f: 'No one has found proof that he said it. Edison did nap on a lab bench so that he could work day and night.' },
+  t25905: { q: 'Mark Twain once had to tell a newspaper that he was not dead.', f: "He wrote that 'the report of my death was an exaggeration'. A cousin of his had been ill." },
+  t26166: { q: "Which Harvard president is often given the credit for saying: 'If you think education is expensive, try ignorance'?", f: 'He said it was not his. It was in an American advertisement in 1974, and older versions go back to the early 1900s.' },
+  t26129: { q: "'You cannot teach a man anything; you can only help him find it within himself.' Who is often given the credit for saying this?", f: `${none('Galileo')} He did write his science as conversations, so that readers could think along.` },
+  t26296: { f: 'It is, but the British scientist J. B. S. Haldane had written almost the same thing in 1927.' },
+  t26117: { q: "In biology, to 'adapt' is to change to suit a place. The word comes from Latin roots meaning...?" },
+  t26230: { q: "Wordsworth wrote: 'Let Nature be your teacher.'" },
+  t25865: { q: "'A house without books is like a room without ___.' What completes this saying?", f: 'It is often credited to Horace Mann, who fought to give every American child a free school.' },
+  t26343: { f: 'It is in his essay Friendship, printed in 1841.' },
+  t26350: { f: 'It is in his essay On the Happy Life.' },
+  /* a clue or a fact line that was wrong */
+  t26317: { q: "A British knighthood given up in protest over Amritsar, a school founded at Santiniketan, and 'the bird that feels the light when the dawn is still dark' name whom?", f: 'Tagore gave up the knighthood in 1919. He also wrote the national anthems of two countries.' },
+  t26274: { q: "A Danish-born comic pianist, an escape to America in 1940, and a line calling laughter 'the shortest distance between two people' converge on whom?", f: 'His one-man Broadway show ran for 849 performances.' },
+  t26277: { q: 'A woman lecturing in Alexandria around 400 CE, an astrolabe she is said to have taught, and a father who edited Euclid name whom?', f: "Her father Theon's version of Euclid's Elements was used for well over a thousand years. None of her own words survive." },
+  t26319: { q: 'A single Bombay institute, an atomic energy program built from scratch, and a kind of particle scattering name whom?', f: 'Bhabha scattering is named for him. He worked it out as a young man at Cambridge.' },
+  t26077: { q: 'A codebreaker at Bletchley Park, a marathon runner good enough to nearly make the Olympics, and a 1936 paper on a machine that could compute anything point to which thinker?', f: 'Turing ran a marathon in 2 hours 46 minutes, only 11 minutes slower than the 1948 Olympic champion.' },
+  t26298: { q: 'A Bletchley Park hut, a 2:46 marathon time, and a test of whether a machine can pass for a person identify whom?' },
+  t26292: { q: "A pigeon-loving hotel resident, a Colorado lab that made its own lightning, and 'the future, for which I really worked, is mine' identify whom?" },
+  t26074: { f: 'Tesla liked to tell how one of his small machines had shaken a whole New York building.' },
+  t26275: { q: "Which rope-twirling stage comedian said: 'Everything is funny as long as it is happening to somebody else'?" },
+  t26193: { f: 'Degas made about 1,500 works showing dancers, many of them at rehearsal.' },
+  t26400: { q: "Hundreds of pictures of ballet dancers, wax figures found in his studio after he died, and 'Art is not what you see, but what you make others see', name whom?" },
+  t26234: { c: ['The Second Jungle Book', 'Just So Stories', 'Kim', "Puck of Pook's Hill"] },
+  t26239: { q: "In Portia's speech in The Merchant of Venice, mercy is called 'twice blest' because it blesses...?" },
+  t26163: { q: "Ray Bradbury wrote: 'Jump off the cliff and build your wings on the way down.'" },
+  t26175: { q: "Thomas Aquinas is said to have warned: 'Beware of the person of one ___.'" },
+  t26212: { q: "In a poem spoken by a cloud, Shelley wrote: 'I change, but I cannot ___.'" },
+  t26052: { f: "In 2018 he set out to play Bach's cello suites in 36 places on six continents." },
+  t26465: { f: "Levitt also made the word 'globalization' popular, in a famous article of 1983." },
+  t25790: { f: 'The word is Latin. It first meant a spirit that looks after a person.' },
+  t25857: { f: "John Lennon said that her book Grapefruit helped to inspire his song Imagine." },
+  t30513: { q: 'In 1942 an American writer made up a word for what he saw as smothering sentimentality about mothers. Which word?' },
+  t24978: { q: 'The name of Marmite, the salty, sticky spread, comes from a French word for a...?' },
+  t26836: { q: 'The stone temples by the sea at Mahabalipuram were built by which dynasty?', f: 'Some were built from blocks. Others were carved whole out of standing boulders, like giant models.' },
+  t11926: { f: 'The server gets two tries. Miss both, and the other player wins the point.' },
+  t8455: { q: 'Which element is named after the Earth, as selenium is named after the Moon?' },
+  t12117: { f: 'Hanif batted 970 minutes to save the match, the longest innings ever played in Test cricket.' },
+  t14015: { f: 'The Channel Tunnel between England and France has nearly 38 kilometres of its length under the sea.' },
+  t14838: { q: 'The Seikan Tunnel, one of the longest rail tunnels in the world, runs under the sea in which country?', f: 'About 23 kilometres of it is under the sea. The Channel Tunnel has more: nearly 38.' },
+  t14504: { q: "Which country's flag shows a famous temple, drawn in white on a red band?", f: 'The temple is Angkor Wat.' },
+  t19641: { q: "A painter's daughter admitted to Florence's drawing academy in 1616, life-size biblical heroines, and commissions from the Medici: which style of art did she paint in?", f: "She is Artemisia Gentileschi, the first woman admitted to Florence's Academy of Design." },
+  t29493: { q: 'The greetings on the Voyager golden record are in how many languages?', c: ['55', '1', '2', '12'] },
+  t2306: { q: 'The fastest gust ever recorded by a weather station was during what kind of storm?', f: 'It was 408 km/h, off Australia in 1996. Radar has measured faster winds inside tornadoes.' },
+  /* true once, and not any more */
+  t8567: { q: 'In April 2026, which mission carried people farther from Earth than anyone had been before?', c: ['Artemis II', 'Apollo 13', 'Apollo 11', 'Apollo 17'], f: 'Its crew of four got about 252,756 miles away. The old record had stood since 1970.' },
+  t8566: { f: 'They came home at about 39,900 kilometres an hour. Artemis II came close in 2026, but did not beat it.' },
+  t12960: { q: 'In 2019, which song set a new record with 19 weeks at number one on the US Billboard Hot 100?', f: 'Remixes kept it at the top all summer. The record has been broken since.' },
+  t12131: { q: "Which player holds the record for the most women's Grand Slam singles titles in tennis history?", f: 'Court won 11 of them at the Australian Open. Novak Djokovic reached the same total in the men’s game in 2023.' },
+  t24188: { f: 'It was the first film not made in English to win. Another Ghibli film, The Boy and the Heron, won in 2024.' },
+  t18670: { f: 'Saturn V stood taller than a 30-storey building. Nothing taller flew until Starship, in 2023.' },
+  t25753: { f: 'Gretzky scored 894 goals in the NHL, a record that stood until 2025.' },
+  t25893: { f: 'When he stopped playing in 1999, he held or shared 61 NHL records.' },
+  t1897: { f: 'By 2025 astronomers had counted 274 moons around Saturn, more than any other planet has.' },
+  t23532: { q: 'Which of these writers won both a Nobel Prize in Literature and an Academy Award?', f: "He won the Nobel in 1925 and an Oscar for the screenplay of 'Pygmalion' in 1939. Bob Dylan has won both since." },
+  t27301: { f: 'Mansur Ali Khan Pataudi led the side. He had become captain at 21, the youngest there had been in Test cricket.' }
+};
+exports.DROP = {
+  t23063: 'wrong credit: not in anything Twain wrote (t25639 says so)', t23568: 'wrong credit: calls Oscar Wilde American, and the line is not his', t23786: 'wrong credit: not in Aristotle’s works (t25733 says so)',
+  t23148: 'credit not confirmed: Dante', t25666: 'credit not confirmed: Phelps', t25958: 'credit not confirmed: Dhoni', t26122: 'credit not confirmed: Hopper; its fact line was wrong too',
+  t26084: 'wrong credit: the idea is J. B. S. Haldane’s (t26296 says so)', t26093: 'wrong credit: not in Kant’s works', t26137: 'wrong credit: no source ties the line to Bhabha', t26186: 'wrong credit: the line is credited to the historian David Hackett Fischer, not Lebowitz',
+  t29851: 'out of date: Artemis II passed Apollo 13 in April 2026 (t8567 asks it)', t31024: 'its fact line jokes about killing'
+};

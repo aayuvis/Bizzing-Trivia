@@ -131,7 +131,7 @@ BT_BANK.add("world-4",[
 {"id":"t14555","q":"To live a 'spartan' life is named after a city in which country?","c":["Greece","Italy","Turkey","Egypt"],"f":"Sparta's citizens were famous for plain food, hard training and few comforts."},
 {"id":"t14507","q":"Which country has a national anthem with no official words at all?","c":["Spain","Sweden","Chile","Egypt"],"f":"Crowds hum along to the Marcha Real, or simply chant 'lo-lo-lo'."},
 {"id":"t14559","q":"The Labrador retriever's name comes from a region of which country?","c":["Canada","Australia","Scotland","Norway"],"f":"Confusingly, the breed was developed from dogs of nearby Newfoundland."},
-{"id":"t14504","q":"Which country's flag is the only one to show a building?","c":["Cambodia","Cyprus","Nepal","Bhutan"],"f":"The building is Angkor Wat, drawn in white against a red band."},
+{"id":"t14504","q":"Which country's flag shows a famous temple, drawn in white on a red band?","c":["Cambodia","Cyprus","Nepal","Bhutan"],"f":"The temple is Angkor Wat."},
 {"id":"t14530","q":"There is a country that has territory on every continent except Antarctica.","c":["True","False"],"f":"France governs overseas regions in South America, Africa, Oceania and the Indian Ocean."},
 {"id":"t2425","q":"Which country's flag shows a red circle for the rising Sun on white?","c":["Japan","China","South Korea","Vietnam"],"f":"Japan is nicknamed the Land of the Rising Sun, and its flag shows that Sun!"},
 {"id":"t14580","q":"Which is usually counted as the highest mountain in Europe?","c":["Mount Elbrus","Mont Blanc","Matterhorn","Mount Olympus"],"f":"Elbrus, in Russia's Caucasus, is a dormant volcano with two snowy summits."},

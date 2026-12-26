@@ -29,7 +29,7 @@ BT_BANK.add("nflags-1",[
 {"id":"t14508","q":"Which country flies the oldest national flag still in use?","c":["Denmark","England","Netherlands","Austria"],"f":"The Dannebrog's red-and-white cross design goes back to at least the 1300s.","s":"world-4"},
 {"id":"t14505","q":"Which country's flag shows a map of the country itself?","c":["Cyprus","Kosovo","Cuba","Chile"],"f":"Kosovo's flag does too, making them a rare pair.","s":"world-4"},
 {"id":"t14506","q":"Which country's flag features a bird of paradise?","c":["Papua New Guinea","Fiji","Sri Lanka","Uganda"],"f":"It also shows the Southern Cross, the constellation used to find south.","s":"world-4"},
-{"id":"t14504","q":"Which country's flag is the only one to show a building?","c":["Cambodia","Cyprus","Nepal","Bhutan"],"f":"The building is Angkor Wat, drawn in white against a red band.","s":"world-4"},
+{"id":"t14504","q":"Which country's flag shows a famous temple, drawn in white on a red band?","c":["Cambodia","Cyprus","Nepal","Bhutan"],"f":"The temple is Angkor Wat.","s":"world-4"},
 {"id":"t2425","q":"Which country's flag shows a red circle for the rising Sun on white?","c":["Japan","China","South Korea","Vietnam"],"f":"Japan is nicknamed the Land of the Rising Sun, and its flag shows that Sun!","s":"world-4"},
 {"id":"t2426","q":"What is the main background color of Brazil's flag?","c":["Green","Red","Blue","Orange"],"f":"Brazil's green flag has a yellow diamond and a blue globe dotted with white stars!","s":"world-4"},
 {"id":"t27060","q":"Which official proportion is fixed for India's national flag?","c":["3:2","2:1","4:3","5:3"],"f":"The chakra must exactly fill the width of the white band, and the flag must be hand-spun khadi.","s":"india-4"},

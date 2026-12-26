@@ -333,7 +333,7 @@ BT_BANK.add("pool-tf-2",[
 {"id":"t3637","q":"The word 'jump' copies a real-life sound.","c":["False","True"],"f":"Crash, beep, and pop imitate real sounds — jump doesn't.","s":"words-2"},
 {"id":"t18659","q":"A glider has no engine and rises by riding warm air currents.","c":["True","False"],"f":"Skilled glider pilots have flown thousands of kilometres without an engine.","s":"machines-2"},
 {"id":"t28527","q":"In Spanish, a question can begin with an upside-down question mark.","c":["True","False"],"f":"Spanish puts one at the start and one at the end, so you know to raise your voice early.","s":"langs-2"},
-{"id":"t25893","q":"Hockey legend Wayne Gretzky is nicknamed 'The Great One.'","c":["True","False"],"f":"Gretzky holds or shares 61 NHL records — more than any other player.","s":"quotes-2"},
+{"id":"t25893","q":"Hockey legend Wayne Gretzky is nicknamed 'The Great One.'","c":["True","False"],"f":"When he stopped playing in 1999, he held or shared 61 NHL records.","s":"quotes-2"},
 {"id":"t19432","q":"Some paints glow brightly under ultraviolet 'black light'.","c":["True","False"],"f":"Fluorescent paints soak up invisible UV light and shine it back as bright color.","s":"art-2"},
 {"id":"t18694","q":"Canal locks need electric pumps to move water in and out.","c":["False","True"],"f":"Gravity does the work; the paddles simply let water flow the way it wants to.","s":"machines-2"},
 {"id":"t296","q":"True or False: It is almost impossible to tickle yourself.","c":["True","False"],"f":"Your brain knows the tickle is coming and cancels the surprise, so it does not work.","s":"body-2"},

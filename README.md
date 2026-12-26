@@ -1,6 +1,6 @@
 # Bizzing Trivia
 
-*Know what nobody else knows.* A trivia app for ages 6 to 14, one of the Bizzing family. 37,272 questions moved here from
+*Know what nobody else knows.* A trivia app for ages 6 to 14, one of the Bizzing family. 37,259 questions moved here from
 Bizzing Bee, each with a fact behind the answer, 83 niche topics cut from them, and 19 picture topics made from the family's own art.
 
 ```bash
@@ -21,7 +21,7 @@ npm run check      # the app in Chromium, four sizes, light and dusk, offline: a
 No accounts, ads, analytics or streaks. Nothing about a child leaves the device.
 
 `from-bee/` is Bee's Trivia and Hive Mind exactly as they were. It is the source record and never ships. How the bank was
-made, and every question held back with its reason: `tools/migrate-bank.cjs`, `docs/bank-report.json`.
+made, and every question held back with its reason: `tools/migrate-bank.cjs`, `tools/fact-fixes.cjs`, `docs/bank-report.json`.
 
 ## Pictures and what came from the family
 

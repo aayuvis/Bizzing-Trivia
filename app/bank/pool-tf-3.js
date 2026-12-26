@@ -365,7 +365,7 @@ BT_BANK.add("pool-tf-3",[
 {"id":"t17876","q":"The South Pole is colder than the North Pole.","c":["True","False"],"f":"The South Pole sits on a high, icy continent, while the North Pole floats on sea ice over ocean water.","s":"weather-3"},
 {"id":"t26031","q":"The word 'poet' comes from a Greek word meaning 'maker.'","c":["True","False"],"f":"From poietes — a poet literally 'makes' something new out of words.","s":"quotes-3"},
 {"id":"t9046","q":"Your left and right lungs contain different numbers of sections, or lobes.","c":["True","False"],"f":"Three on the right, two on the left, because the heart takes up room.","s":"body-3"},
-{"id":"t25905","q":"Mark Twain responded to a false rumor with the line: 'The reports of my death are greatly exaggerated.'","c":["True","False"],"f":"A newspaper had confused him with an ill cousin — Twain found it hilarious.","s":"quotes-3"},
+{"id":"t25905","q":"Mark Twain once had to tell a newspaper that he was not dead.","c":["True","False"],"f":"He wrote that 'the report of my death was an exaggeration'. A cousin of his had been ill.","s":"quotes-3"},
 {"id":"t21615","q":"The word 'plot' can mean both a story's events and a patch of ground.","c":["True","False"],"f":"One word, two lives — the story sense came later, from the idea of a mapped-out plan.","s":"story-3"},
 {"id":"t9698","q":"Transpiration is the loss of water vapor from a plant’s leaves.","c":["True","False"],"f":"Water evaporates from leaf pores called stomata during transpiration.","s":"plants-3"},
 {"id":"t3520","q":"Little Jack Horner pulls a cherry out of his pie.","c":["False","True"],"f":"He stuck in his thumb and pulled out a plum, and said, 'What a good boy am I!'","s":"story-3"},
