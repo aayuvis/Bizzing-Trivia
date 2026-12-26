@@ -17,7 +17,7 @@
     return top('Cards', wearing(k) || 'Hi, ' + k.name) + '<div class="home">' + BT_CARDS.view() + '<div class="doors">' +
       (due ? door('review', 'retry', 'Do you still know these?', S.plural(due, 'card') + ' to bring back', 'num', due) : '') +
       (nx ? '<button class="door sc"' + act('nav', 'topic/' + nx.th + (S.T[nx.th].more ? '' : '/' + nx.lv)) + ' style="--c:' + S.landColor(nx.th) + '">' + S.scene(S.plate(nx.th)) + '<span class="dt"><span>Next crown</span><b>' + esc(S.topic(nx.th)) + '</b><span>' + (nx.crown ? 'The crown quiz is open' : nx.n + ' of ' + nx.of + ' sets done') + '</span></span></button>' : '') +
-      '<button class="door sc"' + act('nav', 'buzz') + ' style="--c:' + st.c + '">' + S.scene(S.plate(st.art)) + '<span class="dt"><span>The Buzz, ' + esc(b.name) + '</span><b>' + esc(st.head) + '</b></span></button>' +
+      '<button class="door sc"' + act('nav', 'buzz') + ' style="--c:' + st.c + '">' + bigOf(st) + '<span class="dt"><span>The Buzz, ' + esc(b.name) + '</span><b>' + esc(st.head) + '</b></span></button>' +
       (k.pocket.length ? door('nav', 'heart', 'My pocket', S.plural(k.pocket.length, 'fact') + ' to tell people', 'arg', 'pocket') : '') + '</div></div>';
   }
   function door(a, icon, t, sub, kind, v) { return '<button class="door"' + act(a, kind === 'arg' ? v : null) + '><span class="dn">' + (kind === 'num' ? v : S.ic(icon, 28)) + '</span><span class="dt"><b>' + t + '</b><span>' + esc(sub) + '</span></span></button>'; }
@@ -65,11 +65,13 @@
   function crowns() { var k = S.kid(), l = Object.keys(k.crowns).sort(function (a, b) { return k.crowns[b] - k.crowns[a]; }); return h1('My crowns') + (l.length ? '<p class="note">Tap a crown to wear its title.</p><div class="crowns">' + l.map(function (sh) { var p = E.split(sh); return '<button' + act('title', sh) + ' aria-pressed="' + (k.title === sh) + '" style="--c:' + S.landColor(p.th) + '">' + S.mark(p.th) + '<b>' + esc(E.crownTitle(sh, S.topic(p.th))) + '</b><span>' + (k.title === sh ? 'Wearing' : 'Won ' + date(k.crowns[sh])) + '</span></button>'; }).join('') + '</div>' : '<p class="note">Finish the sets of a topic, then win its crown quiz. The crown and its title are yours for good.</p>' + btn('Pick a topic', 'nav', 'master')); }
 
   /* ------------------------------------------------------------------ The Buzz: this month's news worth knowing */
+  /* a story's own number, in place of a picture: news never carries a painting */
+  function bigOf(s) { return '<span class="big"><b>' + esc(s.big[0]) + '</b> ' + esc(s.big[1]) + '</span>'; }
   function buzz() {
     var k = S.kid(), id = S.ui.month || window.BT_BUZZ[0].id, b = window.BT_BUZZ.filter(function (x) { return x.id === id; })[0] || window.BT_BUZZ[0], best = k.buzz[b.id];
     var h = top('The Buzz', b.name) + (window.BT_BUZZ.length > 1 ? '<div class="pills">' + window.BT_BUZZ.map(function (x) { return '<button class="pill"' + act('set', 'month:' + x.id) + ' aria-pressed="' + (x === b) + '">' + esc(x.name) + '</button>'; }).join('') + '</div>' : '');
     h += '<section class="block now"><b class="num">' + (best == null ? '10' : best) + '</b><div class="bt"><b>' + (best == null ? 'The Buzz quiz' : best >= 8 ? 'Newshound' : 'Your best this month') + '</b><span>' + (best == null ? 'Every answer is in the stories below' : 'of 10. Eight wins the medal') + '</span></div>' + go(best == null ? 'Take the quiz' : 'Again', 'buzz', b.id) + '</section><div class="news">';
-    b.stories.forEach(function (s, i) { h += '<article class="' + (i === 0 ? 'first' : '') + '" style="--c:' + s.c + '">' + S.scene(S.plate(s.art)) + '<div><span class="ctag">' + esc(s.tag) + '</span><h2>' + esc(s.head) + '</h2><p>' + esc(s.text) + '</p><p class="wow">' + esc(s.wow) + '</p><p class="src">' + esc(s.on) + '. From ' + esc(s.from) + '</p></div></article>'; });
+    b.stories.forEach(function (s, i) { h += '<article class="' + (i === 0 ? 'first' : '') + '" style="--c:' + s.c + '">' + bigOf(s) + '<div><span class="ctag">' + esc(s.tag) + '</span><h2>' + esc(s.head) + '</h2><p>' + esc(s.text) + '</p><p class="wow">' + esc(s.wow) + '</p><p class="src">' + esc(s.on) + '. From ' + esc(s.from) + '</p></div></article>'; });
     return h + '</div>';
   }
 
@@ -157,9 +159,9 @@
 
   /* ------------------------------------------------------------------ the front door */
   function landing() {
-    var P = [['Cards', 'Turn over a fact you will want to tell somebody. ' + X.total.toLocaleString('en-US') + ' to find.', 'fair', '#FF8FC6'], ['Master', 'From animals to octopuses to secret codes. Win the crown and the title is yours.', 'climb', '#FFC233'], ['Buzz', 'The month’s news worth knowing, written for children.', 'news', '#5FD6C4'], ['Play', Object.keys(S.GAMES).length + ' games, from flags to spelling duels. Win coins and spend them.', 'stage', '#B9A0FF']];
+    var P = [['Cards', 'Turn over a fact you will want to tell somebody. ' + X.total.toLocaleString('en-US') + ' to find.', 'fair', '#FF8FC6'], ['Master', 'From animals to octopuses to secret codes. Win the crown and the title is yours.', 'climb', '#FFC233'], ['Buzz', 'The month’s news worth knowing, written for children.', '', '#5FD6C4'], ['Play', Object.keys(S.GAMES).length + ' games, from flags to spelling duels. Win coins and spend them.', 'stage', '#B9A0FF']];
     return '<div class="land"><header><span class="brand"><img src="faces/brainiac.webp" alt="" width="44" height="44">Bizzing Trivia</span><button class="btn"' + act('demo') + '><span>See a sample child</span></button></header><main id="main"><div class="land-h"><div class="land-w"><h1 class="big" tabindex="-1">Know what nobody else knows.</h1><p>Amazing facts for ages 6 to 14. Turn over a card, master a topic, beat your grown-ups.</p>' + '<button class="dark"' + act('setup') + '>Start your own</button></div>' + BT_CARDS.view() + '</div>' +
-      '<div class="land-t">' + P.map(function (p) { return '<section style="--c:' + p[3] + '">' + S.scene(p[2]) + '<h2>' + p[0] + '</h2><p>' + p[1] + '</p></section>'; }).join('') + '</div><footer><p>No ads, no accounts, nothing sent anywhere. <a href="privacy.html">Privacy</a></p></footer></main></div>';
+      '<div class="land-t">' + P.map(function (p) { return '<section style="--c:' + p[3] + '">' + (p[2] ? S.scene(p[2]) : bigOf({ big: [window.BT_BUZZ[0].stories.length, 'stories, ' + window.BT_BUZZ[0].name] })) + '<h2>' + p[0] + '</h2><p>' + p[1] + '</p></section>'; }).join('') + '</div><footer><p>No ads, no accounts, nothing sent anywhere. <a href="privacy.html">Privacy</a></p></footer></main></div>';
   }
   function setup() {
     var u = S.ui.new = S.ui.new || { step: 1, name: '', band: null, face: 'brainiac', faves: [] }, h = '<div class="setup">';
