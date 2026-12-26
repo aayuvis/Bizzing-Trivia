@@ -1,0 +1,1 @@
+{ "name": "bizzing-trivia", "private": true, "version": "1.0.0", "scripts": { "start": "python3 -m http.server 8080 -d app", "test": "node test/bank.cjs && node test/engine.cjs", "check": "node test/ui.cjs" } }
