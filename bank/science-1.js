@@ -38,7 +38,7 @@ BT_BANK.add("science-1",[
 {"id":"t15777","q":"Which body part pumps blood around your body?","c":["Heart","Lungs","Brain","Stomach"],"f":"Your heart beats about 100,000 times every day."},
 {"id":"t3332","q":"Listen to the riddle!","c":["Snow","Rain","Fog","Hail"],"f":"Every snowflake has six sides, and no two are exactly alike!","say":"I am white and cold, and I fall softly from winter clouds. What am I?","clip":"tq954.mp3"},
 {"id":"t1688","q":"Which of these gives Earth light and heat?","c":["The Sun","The Moon","A rock","A cloud"],"f":"The Sun is a giant ball of glowing gas about 150 million kilometres away."},
-{"id":"t15855","q":"What is the biggest animal in the ocean?","c":["The blue whale","The dolphin","The shark","The seal"],"f":"A blue whale's heart alone can be as big as a small car."},
+{"id":"t15855","q":"What is the biggest animal in the ocean?","c":["The blue whale","The dolphin","The shark","The seal"],"f":"A blue whale's heart weighs more than two grown men."},
 {"id":"t15883","q":"What do fireflies make in the dark?","c":["Light","Ice","Wind","Rain"],"f":"A firefly makes cold light inside its own body."},
 {"id":"t15848","q":"A whale is a fish.","c":["False","True"],"f":"A whale is a mammal; it breathes air and feeds its babies milk."},
 {"id":"t15888","q":"A young tree is called a...?","c":["Sapling","Seedling","Sprout","Stump"],"f":"A sapling is thin and bendy compared with a grown tree."},

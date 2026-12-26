@@ -96,7 +96,7 @@ BT_BANK.add("sports-1",[
 {"id":"t11290","q":"What color is a basketball most of the time?","c":["Orange","Blue","Green","Pink"],"f":"Basketballs are orange so players and fans can see them easily as they fly around the court."},
 {"id":"t11833","q":"The word 'goals' is the plural of 'goal'.","c":["True","False"],"f":"Most English words just add s to become plural: goal, goals; game, games."},
 {"id":"t11788","q":"What do skaters wear to protect their knees?","c":["Knee pads","Wool socks","Rubber boots","Oven mitts"],"f":"Pads on knees, elbows, and wrists let skaters try new tricks without getting scraped."},
-{"id":"t3904","q":"What is this?","c":["Skateboard","Curling","Boxing","Gymnastics"],"f":"Old Norse skata = skate + Old English bord = plank","v":"🛹"},
+{"id":"t3904","q":"What is this?","c":["Skateboard","Curling","Boxing","Gymnastics"],"f":"'Skate' comes from the Dutch word 'schaats'","v":"🛹"},
 {"id":"t1945","q":"In cricket, what do you score by running between the wickets?","c":["Runs","Goals","Points","Baskets"],"f":"Batters dash back and forth, and each completed length adds one run!"},
 {"id":"t11300","q":"In golf, what do you swing to hit the little white ball?","c":["A golf club","A tennis racket","A baseball bat","A fishing rod"],"f":"Golfers carry a whole bag of clubs, choosing long ones for far shots and short ones for close shots."},
 {"id":"t11828","q":"In archery you shoot arrows, and in bowling you roll a ball.","c":["True","False"],"f":"Both sports are about aiming carefully, one at a target and one at ten pins."},

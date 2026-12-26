@@ -125,7 +125,7 @@ BT_BANK.add("words-1",[
 {"id":"t22077","q":"Which little word sounds just like the insect 'bee'?","c":["Be","By","Bay","Boo"],"f":"'Be' and 'bee' are homophones, words that sound the same but are spelled differently."},
 {"id":"t22070","q":"A person who grows crops on a farm is a...?","c":["Farmer","Fisher","Florist","Forester"],"f":"'Farm' plus '-er' makes 'farmer,' the person who farms."},
 {"id":"t22078","q":"Which word sounds like the color 'blue' and tells what the wind did?","c":["Blew","Blow","Below","Black"],"f":"'The wind blew' and 'the sky is blue' sound alike but use different spellings."},
-{"id":"t22032","q":"What is a baby frog called?","c":["A tadpole","A froglet","A minnow","A polliwog puppy"],"f":"'Tadpole' comes from old words meaning 'toad head' because it looks like a big head with a tail."},
+{"id":"t22032","q":"What is a baby frog called when it first hatches from its egg?","c":["A tadpole","A froglet","A minnow","A polliwog puppy"],"f":"'Tadpole' comes from old words meaning 'toad head' because it looks like a big head with a tail."},
 {"id":"t22034","q":"One tooth, but a mouth full of...?","c":["Teeth","Tooths","Toothes","Teeths"],"f":"'Tooth' and 'foot' change their middle letters the very same way."},
 {"id":"t22066","q":"Which word do we use for a cat's happy rumbling sound?","c":["Purr","Growl","Cluck","Neigh"],"f":"'Purr' stretches out its R sound, a little like the sound itself."},
 {"id":"t22296","q":"Every word in a sentence needs a capital letter.","c":["False","True"],"f":"Only the first word, names, and a few special words get capitals."},

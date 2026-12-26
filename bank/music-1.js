@@ -78,7 +78,7 @@ BT_BANK.add("music-1",[
 {"id":"t12714","q":"The word 'drumstick' is made by joining which two words?","c":["Drum and stick","Drop and kick","Drama and trick","Drum and thick"],"f":"Two words joined into one make a compound word, like 'football' or 'sunshine.'"},
 {"id":"t1032","q":"How many keys does a full-size piano have?","c":["88","50","100","64"],"f":"A piano has 88 keys — 52 white ones and 36 black ones."},
 {"id":"t12736","q":"Which large instrument often plays in a church as a bride walks in?","c":["The organ","The banjo","The bongos","The kazoo"],"f":"A church organ can be as loud as a whole orchestra all by itself."},
-{"id":"t12491","q":"In 'Jingle Bells', what is dashing through the snow?","c":["A one-horse open sleigh","A reindeer sled","A snowmobile","A dog sled"],"f":"'Jingle Bells' was actually written for Thanksgiving, not Christmas!"},
+{"id":"t12491","q":"In 'Jingle Bells', what is dashing through the snow?","c":["A one-horse open sleigh","A reindeer sled","A snowmobile","A dog sled"],"f":"The words of 'Jingle Bells' never mention Christmas at all!"},
 {"id":"t1042","q":"You blow into a flute to make music.","c":["True","False"],"f":"Air blown across the flute's hole vibrates and makes the note."},
 {"id":"t12230","q":"Which instrument do you play by blowing while sliding it along your lips?","c":["Harmonica","Drum","Banjo","Triangle"],"f":"A harmonica is small enough to fit in your pocket, so cowboys loved carrying one."},
 {"id":"t12221","q":"In 'Baby Shark', which family member comes right after Mommy Shark?","c":["Daddy Shark","Grandpa Shark","Uncle Shark","Cousin Shark"],"f":"The 'Baby Shark' video became one of the most-watched videos ever on YouTube."},

@@ -90,7 +90,7 @@ BT_BANK.add("story-1",[
 {"id":"t3500","q":"Whose shadow scared Little Miss Muffet away?","c":["A spider","A bee","A bat","A mouse"],"f":"Miss Muffet was eating curds and whey — a lumpy, old-fashioned cheese snack!","v":"🕷️","sil":1},
 {"id":"t2077","q":"Who is Little Red Riding Hood bringing goodies to?","c":["Her grandmother","Her teacher","A king","A dragon"],"f":"The wolf sneaks ahead and dresses up in Grandma's clothes!"},
 {"id":"t21219","q":"Little Miss Muffet sits on her tuffet eating curds and what?","c":["Whey","Jam","Honey","Cream"],"f":"Curds and whey was a soft cheese snack, a bit like cottage cheese."},
-{"id":"t21229","q":"Which word rhymes with 'bear,' like the three in Goldilocks?","c":["Chair","Bed","Bowl","House"],"f":"Bear and chair rhyme even though they are spelled differently at the start."},
+{"id":"t21229","q":"Which word rhymes with 'bear,' like the three in Goldilocks?","c":["Chair","Bed","Bowl","House"],"f":"Bear and chair rhyme even though their endings are spelled differently."},
 {"id":"t21189","q":"Storybook dragons are most famous for breathing what?","c":["Fire","Bubbles","Snow","Music"],"f":"In old tales, dragons guard piles of gold and sleep on top of their treasure."},
 {"id":"t21160","q":"In Heidi, where does Heidi live with her grandfather?","c":["High in the mountains","By the seaside","In a big city","In a desert"],"f":"Heidi loves her grandfather's hut in the Alps, with goats to play with and hay to sleep on."},
 {"id":"t2068","q":"In Snow White, the queen gives her a poisoned what?","c":["Apple","Pear","Cake","Grape"],"f":"One bite of the poisoned apple sent Snow White into a deep, deep sleep."},

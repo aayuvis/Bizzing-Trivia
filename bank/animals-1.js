@@ -215,7 +215,7 @@ BT_BANK.add("animals-1",[
 {"id":"t4196","q":"Complete the simile: “charge like a ____”","c":["Bull","Boots","Magpie","Banshee"],"f":"to rush forward with unstoppable force"},
 {"id":"t16","q":"How many humps does a Bactrian camel have?","c":["Two","One","Three","Zero"],"f":"Camel humps store fat, not water, giving them energy in the desert."},
 {"id":"t3727","q":"What is this?","c":["Lion","Hippopotamus","Camel","Crocodile"],"v":"🦁"},
-{"id":"t2466","q":"A cow says 'moo'.","c":["True","False"],"f":"Cows even have accents, so their moos can sound different in different places."},
+{"id":"t2466","q":"A cow says 'moo'.","c":["True","False"],"f":"Every cow has her own voice, so farmers and calves can tell one moo from another."},
 {"id":"t5004","q":"Which bushy-tailed animal gathers nuts and hides them for winter?","c":["Squirrel","Rabbit","Frog","Fish"],"f":"Squirrels sometimes forget where they buried their nuts, and the leftover ones grow into new trees."},
 {"id":"t5133","q":"What do we call a big group of ants living together?","c":["A colony","A flock","A pride","A pod"],"f":"An ant colony works as one team, with every ant having its own special job."},
 {"id":"t5096","q":"What do we call the flat parts a fish uses to swim?","c":["Fins","Wings","Paws","Hooves"],"f":"A fish steers with its side fins and pushes forward with the big fin on its tail."},

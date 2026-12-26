@@ -56,7 +56,7 @@ BT_BANK.add("machines-1",[
 {"id":"t18435","q":"Which machine blows warm air to dry your hair?","c":["Hairdryer","Vacuum","Blender","Kettle"],"f":"A hairdryer is really a small fan blowing over a hot wire."},
 {"id":"t18440","q":"Which vehicle pulls a broken-down car away?","c":["Tow truck","School bus","Tram","Tractor"],"f":"Tow trucks use a winch, a motor that reels in a strong steel cable."},
 {"id":"t907","q":"True or false: A submarine can travel deep underwater.","c":["True","False"],"f":"Some submarines stay underwater for months without coming up."},
-{"id":"t18530","q":"Which machine lifts a car off the ground so someone can work underneath?","c":["Jack","Crane","Winch","Hoist"],"f":"A car jack uses a screw or oil pressure to turn a small push into a big lift."},
+{"id":"t18530","q":"Which small tool do you carry in a car to lift it up and change a wheel?","c":["Jack","Crane","Winch","Spanner"],"f":"A car jack uses a screw or oil pressure to turn a small push into a big lift."},
 {"id":"t902","q":"Which machine flies high in the sky carrying lots of people?","c":["An airplane","A boat","A train","A car"],"f":"Big jets cruise higher than the tallest mountains on Earth."},
 {"id":"t18439","q":"Which truck empties the rubbish bins on your street?","c":["Garbage truck","Tow truck","Fire engine","Ice cream van"],"f":"Many rubbish trucks squash the waste inside so they can carry much more."},
 {"id":"t18560","q":"What is the machine that carries you up a ski slope called?","c":["Ski lift","Escalator","Elevator","Conveyor"],"f":"A ski lift is a giant loop of cable pulled around by a motor at one end."},
