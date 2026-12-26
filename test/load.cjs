@@ -5,7 +5,7 @@ const APP = path.join(__dirname, '..', 'app'), read = (f) => fs.readFileSync(pat
 const W = { location: { search: '' }, JSON, Math, Date, Promise }; W.window = W;
 const mem = {}; W.localStorage = { getItem: (k) => (k in mem ? mem[k] : null), setItem: (k, v) => { mem[k] = String(v); }, removeItem: (k) => { delete mem[k]; } };
 W.crypto = require('crypto').webcrypto; const ctx = vm.createContext(W), run = (f) => vm.runInContext(read(f), ctx, { filename: f });
-['store.js', 'bank/index.js', 'bank.js', 'engine.js'].forEach(run);
+['bank/index.js', 'bank/niche.js', 'bank/visual.js', 'bank.js', 'engine.js', 'store.js', 'buzz.js'].forEach(run);
 let n = 0; const bad = [];
 function ok(v, msg) { n++; if (!v) bad.push(msg); }
 function done(name) { if (bad.length) { console.error(`${name}: ${bad.length} of ${n} checks FAILED`); bad.slice(0, +process.env.SHOW || 25).forEach((b) => console.error('  ✗ ' + b)); process.exit(1); } console.log(`${name}: ${n.toLocaleString('en-US')} checks pass`); }

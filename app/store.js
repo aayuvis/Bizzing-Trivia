@@ -5,7 +5,10 @@
   'use strict';
   var KEY = 'bt_household', DEMO = false;
   try { DEMO = /[?&]demo\b/.test(location.search); } catch (e) {}
-  var STEPS = [];                       /* STEPS[n] takes version n+1 to n+2 */
+  /* STEPS[n] takes version n+1 to n+2 */
+  var STEPS = [
+    function (b) { b.kids.forEach(function (k) { var n = window.BT_E.newKid('x', 'x', 0, 'brainiac', []); ['crowns', 'title', 'pocket', 'seen', 'flips', 'looks', 'look', 'helps', 'buzz'].forEach(function (p) { if (k && typeof k === 'object' && !(p in k)) k[p] = n[p]; }); }); return b; }   /* cards, crowns, the pocket, the shop (26 Dec 2026) */
+  ];
   var SCHEMA = STEPS.length + 1, readOnly = false, mem = null;
   function fresh() { return { sv: SCHEMA, kids: [], cur: null, pin: null, prefs: { look: 'auto', sound: true, read: 'auto' }, flags: [] }; }
   function ok(b) { return !!b && typeof b === 'object' && Array.isArray(b.kids) && +b.sv >= 1; }
@@ -18,8 +21,8 @@
   function erase() { mem = null; if (!DEMO) try { localStorage.removeItem(KEY); } catch (e) {} }
   /* a backup is the household without the PIN; a file that is not one of ours is refused */
   function backup(h) { return JSON.stringify(Object.assign({ app: 'bizzing-trivia' }, h, { pin: null })); }
-  function restore(text) { var b; try { b = JSON.parse(text); } catch (e) { return null; } if (!ok(b) || b.app !== 'bizzing-trivia' || +b.sv > SCHEMA || !b.kids.length || !b.kids.every(whole)) return null;
-    delete b.app; b = migrate(b); var f = fresh(); b.prefs = Object.assign(f.prefs, b.prefs); b.flags = Array.isArray(b.flags) ? b.flags : [];
+  function restore(text) { var b; try { b = JSON.parse(text); } catch (e) { return null; } if (!ok(b) || b.app !== 'bizzing-trivia' || +b.sv > SCHEMA || !b.kids.length) return null;
+    delete b.app; b = migrate(b); if (!b.kids.every(whole)) return null; var f = fresh(); b.prefs = Object.assign(f.prefs, b.prefs); b.flags = Array.isArray(b.flags) ? b.flags : [];
     if (!b.kids.some(function (k) { return k.id === b.cur; })) b.cur = b.kids[0].id; return b; }
   /* a child in a backup must have every part a new child has, each of the same kind, or the file is refused: half a child would break every page */
   function whole(k) { var n = window.BT_E.newKid('x', 'x', 0, 'brainiac', []); return !!k && typeof k === 'object' && !!window.BT_E.BANDS[k.band] && !!window.BT_E.FACES[k.face] && Object.keys(n).every(function (p) { return n[p] === null || (typeof k[p] === typeof n[p] && k[p] !== null && Array.isArray(k[p]) === Array.isArray(n[p])); }) && k.faves.every(function (t) { return !!window.BT_E.topicLand[t]; }); }

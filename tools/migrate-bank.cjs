@@ -58,8 +58,11 @@ function leaks(x) { if (x.c.length < 3) return false; const a = bare(x.c[0]); re
 /* ---- small text repairs, each one mechanical */
 const cap = (s) => s.replace(/^\p{Ll}/u, (m) => m.toUpperCase());
 const reworded = [];
+/* a fact that is simply wrong, put right: elephants are not the only animals that cannot jump */
+const FACTS = { t2458: "An elephant's trunk has no bones in it at all." };
 function fix(x) {
   const y = { ...x, c: x.c.map((c) => String(c).trim()) }, why = [];
+  if (FACTS[y.id]) { y.f = FACTS[y.id]; why.push('a wrong fact'); }
   if (/Bizzy's riddle/.test(y.q)) { y.q = y.q.replace(/Bizzy's riddle/, 'the riddle'); why.push('host'); }
   if (y.f && /[^.!?…”"')] Put the pieces together/.test(y.f)) { y.f = y.f.replace(/([^.!?…”"')]) Put the pieces together/, '$1. Put the pieces together'); why.push('full stop'); }
   else if (y.f && /[)] Put the pieces together/.test(y.f)) { y.f = y.f.replace(/[)] Put the pieces together/, '). Put the pieces together'); why.push('full stop'); }
@@ -121,4 +124,5 @@ for (const c of clips) fs.copyFileSync(path.join(BEE, 'voice', c), path.join(VO,
 
 const by = {}; for (const h of held) { const k = h.why.replace(/ as .*| for level.*|:.*/, ''); by[k] = (by[k] || 0) + 1; }
 fs.writeFileSync(path.join(ROOT, 'docs/bank-report.json'), JSON.stringify({ bee: sha, inBee: total, here: keep.length, heldBack: held.length, heldBy: by, held, reworded }, null, 1) + '\n');
+require('./niche.cjs');
 console.log({ bee: sha.slice(0, 9), inBee: total, here: keep.length, heldBack: held.length, by, reworded: reworded.length, clips: clips.length, pools });
