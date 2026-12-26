@@ -1,0 +1,7 @@
+The typefaces in this directory are redistributed under the SIL Open Font License 1.1:
+
+  Hanken Grotesk  — Alfredo Marco Pradil
+  Mukta           — Ek Type
+
+Full licence text: https://openfontlicense.org/open-font-license-official-text/
+Sources: https://fonts.google.com/

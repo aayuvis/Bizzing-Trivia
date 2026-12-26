@@ -1,0 +1,39 @@
+/* ============================================================
+   Bizzing India — design tokens (docs/33, THE LOOK)
+   A plain ground, solid blocks, one accent. The fifteen worlds set the colours at run time
+   (worlds.js works each one out from its accent, day and night, until every line of text reads);
+   the values here are what paints before that and what anything outside a world uses.
+   Components name a token, never a colour.
+   ============================================================ */
+:root {
+  --ground:#f4f5f7; --ground2:#f4f5f7; --card:#ffffff; --card2:#f0f1f4; --tint:#fdeccd; --mist:#dcdfe5;
+  --text:#15171b; --text2:#343a44; --muted:#596170;
+  --accent:#b4471f; --on-accent:#ffffff; --accent-soft:#f8e8e1; --accent-ink:#a03f1b;
+  --accent2:#e9a13b; --accent3:#2e7d6e; --festive:#2e7d6e; --lit:#e9a13b;
+  --good:#1b7a45; --good-soft:#dff3e6; --good-ink:#155f36; --bad:#b8322b; --bad-soft:#fde6e3; --bad-ink:#8f2620;
+  --line:rgba(21,23,27,.07); --line2:rgba(21,23,27,.15); --dot:transparent;
+
+  /* one family of type: Hanken Grotesk — 900 and tight for titles and numbers, 400–800 for the rest */
+  --body:'Hanken Grotesk','Segoe UI',system-ui,sans-serif; --display:var(--body); --num:var(--body); --mono:var(--body);
+  /* One token per script, never one stack for all of them. Gurmukhi is not Devanagari and
+     was being set in a Devanagari face until now; Tamil, Telugu, Bengali and the rest had no
+     face at all and fell back to whatever the device happened to have. Every stack ends in
+     the body family so Latin runs inside an Indian-script span stay in Hanken Grotesk —
+     the script families ship no Latin subset (tools/fonts.sh). */
+  --deva:'Mukta','Noto Sans Devanagari',var(--body);
+  --gurmukhi:'Mukta Mahee','Noto Sans Gurmukhi',var(--body);
+  --tamil:'Mukta Malar','Noto Sans Tamil',var(--body);
+  --gujarati:'Mukta Vaani','Noto Sans Gujarati',var(--body);
+  --bengali:'Noto Sans Bengali',var(--body);
+  --telugu:'Noto Sans Telugu',var(--body);
+  --kannada:'Noto Sans Kannada',var(--body);
+  --malayalam:'Noto Sans Malayalam',var(--body);
+  --odia:'Noto Sans Oriya',var(--body);
+  --urdu:'Noto Nastaliq Urdu',var(--body);
+
+  /* a shadow is for a thing that floats over the page (a menu, a sheet), never for a block on it */
+  --shadow:none; --shadow-lg:0 24px 70px rgba(10,12,20,.28);
+
+  --radius-sm:12px; --radius-md:16px; --radius-lg:20px; --radius-xl:22px; --radius-pill:999px;
+  --space-xs:4px; --space-sm:8px; --space-md:12px; --space-lg:14px; --space-xl:20px; --space-2xl:30px;
+}
