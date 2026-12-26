@@ -1,0 +1,1 @@
+(function(){var at=new URL('test-db.js',document.currentScript.src).href,db,f=window.fetch;window.HIVE_TEST=1;window.fetch=function(u,o){return typeof u==='string'&&u.indexOf('/api/')===0?(db=db||import(at)).then(function(m){return m.call(u,o)}):f.apply(window,arguments)}})();

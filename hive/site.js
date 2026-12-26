@@ -1,0 +1,7 @@
+/* two small helps; every page reads the same without them */
+(function () {
+  var o = document.querySelector('.opts'), y = document.getElementById('why'), c = document.getElementById('cover'), t = document.getElementById('tt');
+  if (o) o.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var ok = b.dataset.n === '56'; o.querySelectorAll('button').forEach(function (x) { x.className = x.dataset.n === '56' ? 'yes' : x === b ? 'no' : ''; }); y.textContent = (ok ? 'Yes, 56.' : 'It is 56.') + ' Five eights are 40, two more are 16, and 40 + 16 = 56. That works for the whole seven times table.'; });
+  if (c && t) { c.hidden = false; var word = c.textContent; c.addEventListener('click', function () { var on = t.classList.toggle('covered'); c.setAttribute('aria-pressed', on); c.textContent = on ? 'Show them all' : word; t.querySelectorAll('b').forEach(function (b) { b.classList.remove('seen'); if (on) { b.tabIndex = 0; b.setAttribute('role', 'button'); b.setAttribute('aria-label', 'Show the answer'); } else { b.removeAttribute('tabindex'); b.removeAttribute('role'); b.removeAttribute('aria-label'); } }); });
+    var show = function (e) { var p = e.target.closest('p'); if (!p || !t.classList.contains('covered') || (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ')) return; e.preventDefault(); var b = p.querySelector('b'); b.classList.add('seen'); b.removeAttribute('aria-label'); }; t.addEventListener('click', show); t.addEventListener('keydown', show); }
+})();
