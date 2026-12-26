@@ -56,7 +56,7 @@ Vanilla JS, **no build**: classic scripts on `window`, `state → HTML string`, 
 10. **Everything works by touch and by keys**: 1–4, Enter, Esc, ← →. No emoji in a control.
 11. **A painting says it is a painting.** Pictures are the family's own; India is the Survey of India's depiction; only the 195 are
     asked as countries; near-identical flags are never offered together. No deity is a quiz picture.
-12. **The Buzz**: at least two trusted sources a story, nothing frightening, and a grown-up reads an edition before it goes out.
+12. **The Buzz**: no pictures (owner, 26 Dec 2026: "they are wrong and out of context"; each story leads with a number of its own), at least two trusted sources a story, nothing frightening, and a grown-up reads an edition before it goes out.
 13. Never put a model identifier or a key in anything pushed.
 
 ## Open
