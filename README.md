@@ -1,6 +1,6 @@
 # Bizzing Trivia
 
-*Know what nobody else knows.* A trivia app for ages 6 to 14, one of the Bizzing family. 37,259 questions moved here from
+*Know what nobody else knows.* A trivia app for ages 6 to 14, one of the Bizzing family. 37,255 questions moved here from
 Bizzing Bee, each with a fact behind the answer, 83 niche topics cut from them, and 19 picture topics made from the family's own art.
 
 ```bash

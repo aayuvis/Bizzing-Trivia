@@ -1,7 +1,7 @@
 BT_BANK.add("ocean-1",[
 {"id":"t6812","q":"What do we call the far line where the sea seems to meet the sky?","c":["The horizon","The seabed","The shallows","The reef"],"f":"The horizon looks like a straight line, but it is really the gentle curve of the round Earth."},
 {"id":"t6826","q":"What helps keep a fish upright so it does not roll over?","c":["Its fins","Its fur","Its feathers","Its hooves"],"f":"Fins on the back and sides act like keels to keep a fish steady."},
-{"id":"t6857","q":"A shiny, round 'pearl' grows inside which sea animal?","c":["Oyster","Chicken egg","Apple","Acorn"],"f":"An oyster slowly coats a bit of grit with smooth layers to make a pearl."},
+{"id":"t6857","q":"A shiny, round 'pearl' grows inside which sea animal?","c":["Oyster","Chicken egg","Apple","Acorn"],"f":"An oyster coats an intruder, often a tiny parasite, with smooth layers to make a pearl."},
 {"id":"t6906","q":"Which of these is used to help a diver see underwater?","c":["A mask","A hat","An umbrella","A blanket"],"f":"A diving mask keeps a layer of air over your eyes and nose so you can see clearly."},
 {"id":"t6810","q":"An octopus has a soft body with no bones at all.","c":["True","False"],"f":"With no bones, an octopus can squeeze into surprisingly tight spaces."},
 {"id":"t6807","q":"Sea otters often rest among tall underwater plants called...?","c":["Kelp","Cactus","Bamboo","Ivy"],"f":"Kelp is a giant seaweed that grows in underwater 'forests' where otters like to float."},
@@ -96,7 +96,7 @@ BT_BANK.add("ocean-1",[
 {"id":"t3825","q":"What is this?","c":["Ship","Anchor","Seashell","Pufferfish"],"v":"🚢"},
 {"id":"t6854","q":"A 'sandcastle' at the beach is built from wet...?","c":["Sand","Snow","Mud bricks","Stone blocks"],"f":"Wet sand sticks together because thin films of water hold the grains in place."},
 {"id":"t1421","q":"What kind of water fills the ocean?","c":["Salt water","Fresh water","Soapy water","Sugar water"],"f":"The sea is so salty that you float in it more easily than in a pool."},
-{"id":"t4204","q":"Complete the simile: “as smooth as ____”","c":["Glass","Putty","Wormwood","Baby's bottom"],"f":"perfectly smooth and even"},
+{"id":"t4204","q":"Complete the simile: “as smooth as ____”","c":["Glass","Putty","Wormwood","Thunder"],"f":"perfectly smooth and even"},
 {"id":"t6927","q":"The 'captain' of a ship is the person who...?","c":["Is in charge","Cooks the meals","Cleans the deck","Paints the hull"],"f":"'Captain' comes from a Latin word for head, since the captain is head of the ship."},
 {"id":"t3197","q":"How many arms does a starfish usually have?","c":["Five","Three","Eight","Twelve"],"f":"Most starfish have five arms, but some kinds grow forty or more!"},
 {"id":"t6936","q":"A baby sea turtle is called a...?","c":["Hatchling","Cub","Lamb","Chick"],"f":"Hatchlings dig up out of the sand together, usually under cover of night."},

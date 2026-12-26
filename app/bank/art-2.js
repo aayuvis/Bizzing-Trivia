@@ -33,7 +33,7 @@ BT_BANK.add("art-2",[
 {"id":"t19421","q":"A quilt is a cozy blanket sewn together from many what?","c":["Fabric patches","Paper sheets","Plastic tiles","Wooden strips"],"f":"Classic quilt patterns have friendly names like 'log cabin' and 'flying geese'."},
 {"id":"t19464","q":"The folder or case where an artist keeps their best work is a?","c":["Portfolio","Cafeteria","Aquarium","Dictionary"],"f":"'Portfolio' comes from roots meaning 'to carry leaves' — pages carried around."},
 {"id":"t19453","q":"A line that curls around and around a center point is a?","c":["Spiral","Zigzag","Diagonal","Border"],"f":"Snail shells, cinnamon rolls and some galaxies are all natural spirals."},
-{"id":"t164","q":"The Sistine Chapel ceiling was painted by?","c":["Michelangelo","Leonardo da Vinci","Vincent van Gogh","Salvador Dali"],"f":"He painted it lying on his back on high scaffolding for years."},
+{"id":"t164","q":"The Sistine Chapel ceiling was painted by?","c":["Michelangelo","Leonardo da Vinci","Vincent van Gogh","Salvador Dali"],"f":"He painted it standing on high scaffolding, not lying down, for about four years."},
 {"id":"t19846","q":"A line that leans across a shape from corner to corner is?","c":["Diagonal","Horizontal","Vertical","Parallel"],"f":"Diagonal lines make a picture feel full of movement and energy."},
 {"id":"t19418","q":"What color are London's famous double-decker buses?","c":["Red","Yellow","Green","Blue"],"f":"London buses have been painted bright red for over 100 years."},
 {"id":"t19402","q":"Twisting a shirt tight with rubber bands before dyeing it creates which art?","c":["Tie-dye","Origami","Pottery","Mosaic"],"f":"The bands block the dye, leaving white sunbursts and spirals where they were tied."},

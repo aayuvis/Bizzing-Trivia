@@ -1,13 +1,13 @@
 {
  "bee": "eecba3cdd7b87d51fa0cde9b72d55814ac14f827",
  "inBee": 37637,
- "here": 37259,
- "heldBack": 378,
+ "here": 37255,
+ "heldBack": 382,
  "heldBy": {
   "the same question": 14,
   "the question prints its answer": 182,
   "too old": 26,
-  "fact check": 13,
+  "fact check": 17,
   "violence": 43,
   "stigma": 7,
   "insult": 24,
@@ -595,6 +595,14 @@
    "why": "the question prints its answer",
    "q": "A shape with four equal sides and four square corners is a…?",
    "a": "Square"
+  },
+  {
+   "id": "t2810",
+   "topic": "food",
+   "level": 2,
+   "why": "fact check: the same question as t701 once put right",
+   "q": "French fries were invented in France.",
+   "a": "False"
   },
   {
    "id": "t4086",
@@ -1515,6 +1523,14 @@
    "why": "the question prints its answer",
    "q": "“dekagrams” (plural of dekagram; units of mass each equal to ten grams, using the greek prefix deka- meaning ten.) came to English from which language?",
    "a": "Greek"
+  },
+  {
+   "id": "t4647",
+   "topic": "animals",
+   "level": 4,
+   "why": "fact check: The saying does not match its source, and the subject is a partner's cheating.",
+   "q": "What does the saying “to put rabbit ears on someone” mean?",
+   "a": "To cheat on or fool a partner (put horns on)"
   },
   {
    "id": "t5490",
@@ -2501,6 +2517,22 @@
    "a": "Maxim gun"
   },
   {
+   "id": "t31054",
+   "topic": "eponyms",
+   "level": 5,
+   "why": "fact check: not for children: an intimate part of the body",
+   "q": "There was a Danish anatomist. He described the pair of lubricating glands at the vaginal opening. Which word grew out of it?",
+   "a": "Bartholin"
+  },
+  {
+   "id": "t31055",
+   "topic": "eponyms",
+   "level": 5,
+   "why": "fact check: not for children: an intimate part of the body",
+   "q": "There was an English surgeon and anatomist. He described the pair of glands that secrete pre-ejaculatory fluid. Which word grew out of it?",
+   "a": "Cowper"
+  },
+  {
    "id": "w36",
    "topic": "wmeaning",
    "level": 5,
@@ -3047,8 +3079,32 @@
  ],
  "reworded": [
   [
+   "t280",
+   "fact check"
+  ],
+  [
+   "t667",
+   "fact check"
+  ],
+  [
+   "t779",
+   "fact check"
+  ],
+  [
+   "t793",
+   "fact check"
+  ],
+  [
+   "t2202",
+   "fact check"
+  ],
+  [
    "t2458",
    "a wrong fact"
+  ],
+  [
+   "t2466",
+   "fact check"
   ],
   [
    "t2538",
@@ -3065,6 +3121,10 @@
   [
    "t2664",
    "host"
+  ],
+  [
+   "t2666",
+   "fact check"
   ],
   [
    "t2736",
@@ -3123,6 +3183,10 @@
    "host"
   ],
   [
+   "t3256",
+   "fact check"
+  ],
+  [
    "t3260",
    "host"
   ],
@@ -3151,6 +3215,10 @@
    "host"
   ],
   [
+   "t3548",
+   "fact check"
+  ],
+  [
    "t3550",
    "host"
   ],
@@ -3163,7 +3231,183 @@
    "host"
   ],
   [
+   "t3904",
+   "fact check"
+  ],
+  [
+   "t4204",
+   "fact check"
+  ],
+  [
+   "t5933",
+   "fact check"
+  ],
+  [
+   "t5940",
+   "fact check"
+  ],
+  [
+   "t6267",
+   "fact check"
+  ],
+  [
+   "t6319",
+   "fact check"
+  ],
+  [
+   "t6857",
+   "fact check"
+  ],
+  [
+   "t7743",
+   "fact check"
+  ],
+  [
+   "t7761",
+   "fact check"
+  ],
+  [
+   "t7783",
+   "fact check"
+  ],
+  [
+   "t7839",
+   "fact check"
+  ],
+  [
+   "t8692",
+   "fact check"
+  ],
+  [
+   "t8737",
+   "fact check"
+  ],
+  [
+   "t9810",
+   "fact check"
+  ],
+  [
+   "t9824",
+   "fact check"
+  ],
+  [
+   "t10412",
+   "fact check"
+  ],
+  [
+   "t10481",
+   "fact check"
+  ],
+  [
+   "t12491",
+   "fact check"
+  ],
+  [
+   "t13206",
+   "fact check"
+  ],
+  [
+   "t13207",
+   "fact check"
+  ],
+  [
+   "t14007",
+   "fact check"
+  ],
+  [
    "t14015",
+   "fact check"
+  ],
+  [
+   "t14101",
+   "fact check"
+  ],
+  [
+   "t14126",
+   "fact check"
+  ],
+  [
+   "t15747",
+   "fact check"
+  ],
+  [
+   "t15855",
+   "fact check"
+  ],
+  [
+   "t17213",
+   "fact check"
+  ],
+  [
+   "t17231",
+   "fact check"
+  ],
+  [
+   "t17626",
+   "fact check"
+  ],
+  [
+   "t17633",
+   "fact check"
+  ],
+  [
+   "t17637",
+   "fact check"
+  ],
+  [
+   "t18530",
+   "fact check"
+  ],
+  [
+   "t20242",
+   "fact check"
+  ],
+  [
+   "t20329",
+   "fact check"
+  ],
+  [
+   "t20331",
+   "fact check"
+  ],
+  [
+   "t20333",
+   "fact check"
+  ],
+  [
+   "t21229",
+   "fact check"
+  ],
+  [
+   "t22032",
+   "fact check"
+  ],
+  [
+   "t22935",
+   "fact check"
+  ],
+  [
+   "t22959",
+   "fact check"
+  ],
+  [
+   "t22967",
+   "fact check"
+  ],
+  [
+   "t22990",
+   "fact check"
+  ],
+  [
+   "t22994",
+   "fact check"
+  ],
+  [
+   "t23001",
+   "fact check"
+  ],
+  [
+   "t23023",
    "fact check"
   ],
   [
@@ -3171,12 +3415,40 @@
    "capitals"
   ],
   [
+   "t23043",
+   "fact check"
+  ],
+  [
+   "t24724",
+   "fact check"
+  ],
+  [
+   "t24753",
+   "fact check"
+  ],
+  [
+   "t24803",
+   "fact check"
+  ],
+  [
+   "t25616",
+   "fact check"
+  ],
+  [
    "t25635",
+   "fact check"
+  ],
+  [
+   "t25671",
    "fact check"
   ],
   [
    "t25672",
    "capitals"
+  ],
+  [
+   "t25673",
+   "fact check"
   ],
   [
    "t25684",
@@ -3191,12 +3463,72 @@
    "fact check"
   ],
   [
+   "t26488",
+   "fact check"
+  ],
+  [
+   "t26548",
+   "fact check"
+  ],
+  [
+   "t26558",
+   "fact check"
+  ],
+  [
+   "t26582",
+   "fact check"
+  ],
+  [
+   "t26594",
+   "fact check"
+  ],
+  [
    "t28317",
    "full stops"
   ],
   [
    "t28418",
    "capitals"
+  ],
+  [
+   "t29158",
+   "fact check"
+  ],
+  [
+   "t29184",
+   "fact check"
+  ],
+  [
+   "t30772",
+   "fact check"
+  ],
+  [
+   "t33",
+   "fact check"
+  ],
+  [
+   "t164",
+   "fact check"
+  ],
+  [
+   "t701",
+   "fact check"
+  ],
+  [
+   "t1084",
+   "fact check"
+  ],
+  [
+   "t1862",
+   "fact check"
+  ],
+  [
+   "t2365",
+   "fact check"
+  ],
+  [
+   "t2370",
+   "fact check"
   ],
   [
    "t2481",
@@ -3219,12 +3551,16 @@
    "host"
   ],
   [
+   "t2617",
+   "fact check"
+  ],
+  [
    "t2680",
    "host"
   ],
   [
    "t2681",
-   "host"
+   "fact check, host"
   ],
   [
    "t2752",
@@ -3275,6 +3611,10 @@
    "host"
   ],
   [
+   "t3087",
+   "fact check"
+  ],
+  [
    "t3212",
    "host"
   ],
@@ -3289,6 +3629,14 @@
   [
    "t3280",
    "host"
+  ],
+  [
+   "t3285",
+   "fact check"
+  ],
+  [
+   "t3335",
+   "fact check"
   ],
   [
    "t3338",
@@ -3347,11 +3695,263 @@
    "full stops"
   ],
   [
+   "t4394",
+   "fact check"
+  ],
+  [
+   "t4395",
+   "fact check"
+  ],
+  [
+   "t4396",
+   "fact check"
+  ],
+  [
+   "t4399",
+   "fact check"
+  ],
+  [
+   "t4400",
+   "fact check"
+  ],
+  [
+   "t4401",
+   "fact check"
+  ],
+  [
+   "t4402",
+   "fact check"
+  ],
+  [
+   "t4403",
+   "fact check"
+  ],
+  [
+   "t4405",
+   "fact check"
+  ],
+  [
+   "t4406",
+   "fact check"
+  ],
+  [
+   "t4407",
+   "fact check"
+  ],
+  [
+   "t4521",
+   "fact check"
+  ],
+  [
+   "t5156",
+   "fact check"
+  ],
+  [
+   "t5189",
+   "fact check"
+  ],
+  [
+   "t5204",
+   "fact check"
+  ],
+  [
+   "t5306",
+   "fact check"
+  ],
+  [
+   "t6985",
+   "fact check"
+  ],
+  [
+   "t7022",
+   "fact check"
+  ],
+  [
+   "t7846",
+   "fact check"
+  ],
+  [
+   "t7868",
+   "fact check"
+  ],
+  [
+   "t7874",
+   "fact check"
+  ],
+  [
+   "t7945",
+   "fact check"
+  ],
+  [
+   "t7951",
+   "fact check"
+  ],
+  [
+   "t7958",
+   "fact check"
+  ],
+  [
+   "t7972",
+   "fact check"
+  ],
+  [
+   "t7976",
+   "fact check"
+  ],
+  [
+   "t8000",
+   "fact check"
+  ],
+  [
+   "t8751",
+   "fact check"
+  ],
+  [
+   "t8881",
+   "fact check"
+  ],
+  [
+   "t9594",
+   "fact check"
+  ],
+  [
+   "t9906",
+   "fact check"
+  ],
+  [
+   "t10648",
+   "fact check"
+  ],
+  [
+   "t11836",
+   "fact check"
+  ],
+  [
+   "t12536",
+   "fact check"
+  ],
+  [
    "t12806",
    "full stops"
   ],
   [
+   "t13259",
+   "fact check"
+  ],
+  [
+   "t13371",
+   "fact check"
+  ],
+  [
+   "t14170",
+   "fact check"
+  ],
+  [
+   "t14224",
+   "fact check"
+  ],
+  [
+   "t14238",
+   "fact check"
+  ],
+  [
+   "t14256",
+   "fact check"
+  ],
+  [
+   "t14283",
+   "fact check"
+  ],
+  [
+   "t14960",
+   "fact check"
+  ],
+  [
+   "t14964",
+   "fact check"
+  ],
+  [
+   "t15673",
+   "fact check"
+  ],
+  [
+   "t15696",
+   "fact check"
+  ],
+  [
+   "t15712",
+   "fact check"
+  ],
+  [
+   "t15721",
+   "fact check"
+  ],
+  [
+   "t15726",
+   "fact check"
+  ],
+  [
+   "t15947",
+   "fact check"
+  ],
+  [
+   "t16713",
+   "fact check"
+  ],
+  [
+   "t17297",
+   "fact check"
+  ],
+  [
+   "t17309",
+   "fact check"
+  ],
+  [
+   "t17730",
+   "fact check"
+  ],
+  [
+   "t17803",
+   "fact check"
+  ],
+  [
    "t18670",
+   "fact check"
+  ],
+  [
+   "t18732",
+   "fact check"
+  ],
+  [
+   "t20496",
+   "fact check"
+  ],
+  [
+   "t21335",
+   "fact check"
+  ],
+  [
+   "t21359",
+   "fact check"
+  ],
+  [
+   "t21371",
+   "fact check"
+  ],
+  [
+   "t21399",
+   "fact check"
+  ],
+  [
+   "t21409",
+   "fact check"
+  ],
+  [
+   "t21411",
+   "fact check"
+  ],
+  [
+   "t21422",
    "fact check"
   ],
   [
@@ -3360,6 +3960,14 @@
   ],
   [
    "t23069",
+   "fact check"
+  ],
+  [
+   "t23074",
+   "fact check"
+  ],
+  [
+   "t23081",
    "fact check"
   ],
   [
@@ -3379,8 +3987,44 @@
    "fact check"
   ],
   [
+   "t23147",
+   "fact check"
+  ],
+  [
+   "t23151",
+   "fact check"
+  ],
+  [
    "t23946",
    "full stops"
+  ],
+  [
+   "t24004",
+   "fact check"
+  ],
+  [
+   "t24017",
+   "fact check"
+  ],
+  [
+   "t24036",
+   "fact check"
+  ],
+  [
+   "t24906",
+   "fact check"
+  ],
+  [
+   "t24935",
+   "fact check"
+  ],
+  [
+   "t24941",
+   "fact check"
+  ],
+  [
+   "t24975",
+   "fact check"
   ],
   [
    "t24978",
@@ -3419,8 +4063,40 @@
    "fact check"
   ],
   [
+   "t26653",
+   "fact check"
+  ],
+  [
+   "t26738",
+   "fact check"
+  ],
+  [
    "t28485",
    "capitals"
+  ],
+  [
+   "t28505",
+   "fact check"
+  ],
+  [
+   "t28532",
+   "fact check"
+  ],
+  [
+   "t28544",
+   "fact check"
+  ],
+  [
+   "t29385",
+   "fact check"
+  ],
+  [
+   "t29391",
+   "fact check"
+  ],
+  [
+   "t29395",
+   "fact check"
   ],
   [
    "t30091",
@@ -3455,6 +4131,10 @@
    "capitals"
   ],
   [
+   "t30471",
+   "fact check"
+  ],
+  [
    "t30706",
    "capitals"
   ],
@@ -3473,6 +4153,10 @@
   [
    "t30736",
    "capitals"
+  ],
+  [
+   "t30742",
+   "fact check"
   ],
   [
    "t30751",
@@ -3500,7 +4184,7 @@
   ],
   [
    "t30806",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "t30810",
@@ -3509,6 +4193,66 @@
   [
    "t30823",
    "capitals"
+  ],
+  [
+   "t30824",
+   "fact check"
+  ],
+  [
+   "t30828",
+   "fact check"
+  ],
+  [
+   "t30840",
+   "fact check"
+  ],
+  [
+   "t328",
+   "fact check"
+  ],
+  [
+   "t450",
+   "fact check"
+  ],
+  [
+   "t720",
+   "fact check"
+  ],
+  [
+   "t721",
+   "fact check"
+  ],
+  [
+   "t980",
+   "fact check"
+  ],
+  [
+   "t1092",
+   "fact check"
+  ],
+  [
+   "t1114",
+   "fact check"
+  ],
+  [
+   "t1115",
+   "fact check"
+  ],
+  [
+   "t1229",
+   "fact check"
+  ],
+  [
+   "t1630",
+   "fact check"
+  ],
+  [
+   "t2145",
+   "fact check"
+  ],
+  [
+   "t2147",
+   "fact check"
   ],
   [
    "t2495",
@@ -3543,6 +4287,10 @@
    "host"
   ],
   [
+   "t2882",
+   "fact check"
+  ],
+  [
    "t2893",
    "host"
   ],
@@ -3557,6 +4305,10 @@
   [
    "t2964",
    "host"
+  ],
+  [
+   "t3027",
+   "fact check"
   ],
   [
    "t3034",
@@ -3577,6 +4329,10 @@
   [
    "t3219",
    "host"
+  ],
+  [
+   "t3220",
+   "fact check"
   ],
   [
    "t3226",
@@ -3615,6 +4371,14 @@
    "host"
   ],
   [
+   "t4144",
+   "fact check"
+  ],
+  [
+   "t4167",
+   "fact check"
+  ],
+  [
    "t4290",
    "full stops"
   ],
@@ -3623,16 +4387,252 @@
    "full stops"
   ],
   [
+   "t4393",
+   "fact check"
+  ],
+  [
+   "t4397",
+   "fact check"
+  ],
+  [
+   "t4398",
+   "fact check"
+  ],
+  [
+   "t4404",
+   "fact check"
+  ],
+  [
+   "t4408",
+   "fact check"
+  ],
+  [
+   "t4670",
+   "fact check"
+  ],
+  [
+   "t5314",
+   "fact check"
+  ],
+  [
+   "t5342",
+   "fact check"
+  ],
+  [
+   "t5358",
+   "fact check"
+  ],
+  [
+   "t5365",
+   "fact check"
+  ],
+  [
+   "t5368",
+   "fact check"
+  ],
+  [
+   "t5415",
+   "fact check"
+  ],
+  [
+   "t5460",
+   "fact check"
+  ],
+  [
+   "t5474",
+   "fact check"
+  ],
+  [
+   "t5483",
+   "fact check"
+  ],
+  [
+   "t6050",
+   "fact check"
+  ],
+  [
+   "t6060",
+   "fact check"
+  ],
+  [
+   "t6477",
+   "fact check"
+  ],
+  [
+   "t6508",
+   "fact check"
+  ],
+  [
+   "t6526",
+   "fact check"
+  ],
+  [
+   "t6531",
+   "fact check"
+  ],
+  [
+   "t6535",
+   "fact check"
+  ],
+  [
+   "t7181",
+   "fact check"
+  ],
+  [
+   "t7201",
+   "fact check"
+  ],
+  [
+   "t7207",
+   "fact check"
+  ],
+  [
+   "t7229",
+   "fact check"
+  ],
+  [
+   "t7260",
+   "fact check"
+  ],
+  [
+   "t7268",
+   "fact check"
+  ],
+  [
+   "t8069",
+   "fact check"
+  ],
+  [
+   "t8070",
+   "fact check"
+  ],
+  [
+   "t8090",
+   "fact check"
+  ],
+  [
+   "t8113",
+   "fact check"
+  ],
+  [
+   "t8145",
+   "fact check"
+  ],
+  [
+   "t8159",
+   "fact check"
+  ],
+  [
+   "t8165",
+   "fact check"
+  ],
+  [
+   "t8999",
+   "fact check"
+  ],
+  [
+   "t9038",
+   "fact check"
+  ],
+  [
+   "t9651",
+   "fact check"
+  ],
+  [
+   "t9678",
+   "fact check"
+  ],
+  [
+   "t9683",
+   "fact check"
+  ],
+  [
+   "t9690",
+   "fact check"
+  ],
+  [
+   "t10013",
+   "fact check"
+  ],
+  [
    "t10028",
    "capitals"
+  ],
+  [
+   "t10814",
+   "fact check"
+  ],
+  [
+   "t11403",
+   "fact check"
+  ],
+  [
+   "t11434",
+   "fact check"
   ],
   [
    "t11926",
    "fact check"
   ],
   [
+   "t12325",
+   "fact check"
+  ],
+  [
+   "t12347",
+   "fact check"
+  ],
+  [
+   "t12386",
+   "fact check"
+  ],
+  [
+   "t12597",
+   "fact check"
+  ],
+  [
    "t12832",
    "capitals"
+  ],
+  [
+   "t12849",
+   "fact check"
+  ],
+  [
+   "t13416",
+   "fact check"
+  ],
+  [
+   "t13500",
+   "fact check"
+  ],
+  [
+   "t13523",
+   "fact check"
+  ],
+  [
+   "t14335",
+   "fact check"
+  ],
+  [
+   "t14422",
+   "fact check"
+  ],
+  [
+   "t15588",
+   "fact check"
+  ],
+  [
+   "t15591",
+   "fact check"
+  ],
+  [
+   "t15655",
+   "fact check"
+  ],
+  [
+   "t17959",
+   "fact check"
   ],
   [
    "t18764",
@@ -3647,6 +4647,30 @@
    "capitals"
   ],
   [
+   "t18829",
+   "fact check"
+  ],
+  [
+   "t18850",
+   "fact check"
+  ],
+  [
+   "t19880",
+   "fact check"
+  ],
+  [
+   "t19893",
+   "fact check"
+  ],
+  [
+   "t21485",
+   "fact check"
+  ],
+  [
+   "t22525",
+   "fact check"
+  ],
+  [
    "t23237",
    "capitals"
   ],
@@ -3655,8 +4679,20 @@
    "capitals"
   ],
   [
+   "t23297",
+   "fact check"
+  ],
+  [
+   "t23378",
+   "fact check"
+  ],
+  [
    "t24119",
    "full stops"
+  ],
+  [
+   "t24148",
+   "fact check"
   ],
   [
    "t24188",
@@ -3667,8 +4703,24 @@
    "full stops"
   ],
   [
+   "t25011",
+   "fact check"
+  ],
+  [
    "t25023",
    "capitals"
+  ],
+  [
+   "t25024",
+   "fact check"
+  ],
+  [
+   "t25126",
+   "fact check"
+  ],
+  [
+   "t25158",
+   "fact check"
   ],
   [
    "t25896",
@@ -3691,6 +4743,10 @@
    "fact check"
   ],
   [
+   "t26016",
+   "fact check"
+  ],
+  [
    "t26044",
    "fact check"
   ],
@@ -3703,11 +4759,59 @@
    "fact check"
   ],
   [
+   "t26801",
+   "fact check"
+  ],
+  [
+   "t26817",
+   "fact check"
+  ],
+  [
+   "t26820",
+   "fact check"
+  ],
+  [
+   "t26825",
+   "fact check"
+  ],
+  [
    "t26836",
    "fact check"
   ],
   [
+   "t26900",
+   "fact check"
+  ],
+  [
+   "t26913",
+   "fact check"
+  ],
+  [
+   "t27752",
+   "fact check"
+  ],
+  [
+   "t27839",
+   "fact check"
+  ],
+  [
+   "t28624",
+   "fact check"
+  ],
+  [
+   "t28653",
+   "fact check"
+  ],
+  [
    "t29493",
+   "fact check"
+  ],
+  [
+   "t29562",
+   "fact check"
+  ],
+  [
+   "t29583",
    "fact check"
   ],
   [
@@ -3717,6 +4821,18 @@
   [
    "t30092",
    "capitals"
+  ],
+  [
+   "t30134",
+   "fact check"
+  ],
+  [
+   "t30143",
+   "fact check"
+  ],
+  [
+   "t30168",
+   "fact check"
   ],
   [
    "t30216",
@@ -3749,6 +4865,10 @@
   [
    "t30251",
    "capitals"
+  ],
+  [
+   "t30264",
+   "fact check"
   ],
   [
    "t30265",
@@ -3808,11 +4928,27 @@
   ],
   [
    "t30342",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "t30345",
    "capitals"
+  ],
+  [
+   "t30377",
+   "fact check"
+  ],
+  [
+   "t30400",
+   "fact check"
+  ],
+  [
+   "t30442",
+   "fact check"
+  ],
+  [
+   "t30684",
+   "fact check"
   ],
   [
    "t30696",
@@ -3995,6 +5131,10 @@
    "capitals"
   ],
   [
+   "t30952",
+   "fact check"
+  ],
+  [
    "t30955",
    "capitals"
   ],
@@ -4032,7 +5172,7 @@
   ],
   [
    "t30965",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "t30968",
@@ -4055,7 +5195,59 @@
    "capitals"
   ],
   [
+   "t31099",
+   "fact check"
+  ],
+  [
+   "t90",
+   "fact check"
+  ],
+  [
+   "t94",
+   "fact check"
+  ],
+  [
+   "t357",
+   "fact check"
+  ],
+  [
+   "t359",
+   "fact check"
+  ],
+  [
+   "t605",
+   "fact check"
+  ],
+  [
+   "t618",
+   "fact check"
+  ],
+  [
+   "t879",
+   "fact check"
+  ],
+  [
+   "t1519",
+   "fact check"
+  ],
+  [
    "t1897",
+   "fact check"
+  ],
+  [
+   "t2023",
+   "fact check"
+  ],
+  [
+   "t2036",
+   "fact check"
+  ],
+  [
+   "t2501",
+   "fact check"
+  ],
+  [
+   "t2502",
    "fact check"
   ],
   [
@@ -4067,8 +5259,16 @@
    "host"
   ],
   [
+   "t2639",
+   "fact check"
+  ],
+  [
    "t2705",
    "host"
+  ],
+  [
+   "t2769",
+   "fact check"
   ],
   [
    "t2777",
@@ -4083,8 +5283,20 @@
    "host"
   ],
   [
+   "t3109",
+   "fact check"
+  ],
+  [
    "t3112",
    "host"
+  ],
+  [
+   "t3232",
+   "fact check"
+  ],
+  [
+   "t3234",
+   "fact check"
   ],
   [
    "t3238",
@@ -4095,8 +5307,16 @@
    "host"
   ],
   [
+   "t3355",
+   "fact check"
+  ],
+  [
    "t3357",
    "host"
+  ],
+  [
+   "t3411",
+   "fact check"
   ],
   [
    "t3412",
@@ -4131,6 +5351,98 @@
    "full stops"
   ],
   [
+   "t5493",
+   "fact check"
+  ],
+  [
+   "t5504",
+   "fact check"
+  ],
+  [
+   "t5512",
+   "fact check"
+  ],
+  [
+   "t5519",
+   "fact check"
+  ],
+  [
+   "t5572",
+   "fact check"
+  ],
+  [
+   "t5573",
+   "fact check"
+  ],
+  [
+   "t5586",
+   "fact check"
+  ],
+  [
+   "t5587",
+   "fact check"
+  ],
+  [
+   "t5592",
+   "fact check"
+  ],
+  [
+   "t5640",
+   "fact check"
+  ],
+  [
+   "t5646",
+   "fact check"
+  ],
+  [
+   "t5650",
+   "fact check"
+  ],
+  [
+   "t7414",
+   "fact check"
+  ],
+  [
+   "t7441",
+   "fact check"
+  ],
+  [
+   "t7448",
+   "fact check"
+  ],
+  [
+   "t7470",
+   "fact check"
+  ],
+  [
+   "t8239",
+   "fact check"
+  ],
+  [
+   "t8282",
+   "fact check"
+  ],
+  [
+   "t8310",
+   "fact check"
+  ],
+  [
+   "t8327",
+   "fact check"
+  ],
+  [
+   "t8362",
+   "fact check"
+  ],
+  [
+   "t9245",
+   "fact check"
+  ],
+  [
+   "t9272",
+   "fact check"
+  ],
+  [
    "t9704",
    "capitals"
   ],
@@ -4151,6 +5463,10 @@
    "capitals"
   ],
   [
+   "t10108",
+   "fact check"
+  ],
+  [
    "t10119",
    "capitals"
   ],
@@ -4165,6 +5481,10 @@
   [
    "t10126",
    "capitals"
+  ],
+  [
+   "t10134",
+   "fact check"
   ],
   [
    "t10136",
@@ -4183,12 +5503,120 @@
    "capitals"
   ],
   [
+   "t10177",
+   "fact check"
+  ],
+  [
+   "t10898",
+   "fact check"
+  ],
+  [
+   "t11682",
+   "fact check"
+  ],
+  [
+   "t11688",
+   "fact check"
+  ],
+  [
+   "t11993",
+   "fact check"
+  ],
+  [
+   "t12428",
+   "fact check"
+  ],
+  [
+   "t12461",
+   "fact check"
+  ],
+  [
+   "t12638",
+   "fact check"
+  ],
+  [
+   "t12668",
+   "fact check"
+  ],
+  [
+   "t12899",
+   "fact check"
+  ],
+  [
+   "t13682",
+   "fact check"
+  ],
+  [
+   "t13712",
+   "fact check"
+  ],
+  [
+   "t13726",
+   "fact check"
+  ],
+  [
    "t14504",
+   "fact check"
+  ],
+  [
+   "t14528",
+   "fact check"
+  ],
+  [
+   "t14530",
+   "fact check"
+  ],
+  [
+   "t14581",
+   "fact check"
+  ],
+  [
+   "t14613",
+   "fact check"
+  ],
+  [
+   "t15571",
+   "fact check"
+  ],
+  [
+   "t16306",
+   "fact check"
+  ],
+  [
+   "t16425",
+   "fact check"
+  ],
+  [
+   "t16818",
+   "fact check"
+  ],
+  [
+   "t17392",
+   "fact check"
+  ],
+  [
+   "t17400",
+   "fact check"
+  ],
+  [
+   "t18040",
+   "fact check"
+  ],
+  [
+   "t18221",
    "fact check"
   ],
   [
    "t18953",
    "capitals"
+  ],
+  [
+   "t19025",
+   "fact check"
+  ],
+  [
+   "t19026",
+   "fact check"
   ],
   [
    "t19036",
@@ -4199,8 +5627,68 @@
    "capitals"
   ],
   [
+   "t19556",
+   "fact check"
+  ],
+  [
+   "t19571",
+   "fact check"
+  ],
+  [
+   "t20784",
+   "fact check"
+  ],
+  [
+   "t21639",
+   "fact check"
+  ],
+  [
+   "t21655",
+   "fact check"
+  ],
+  [
+   "t21660",
+   "fact check"
+  ],
+  [
+   "t21672",
+   "fact check"
+  ],
+  [
+   "t21682",
+   "fact check"
+  ],
+  [
+   "t21735",
+   "fact check"
+  ],
+  [
+   "t21736",
+   "fact check"
+  ],
+  [
+   "t21740",
+   "fact check"
+  ],
+  [
+   "t21749",
+   "fact check"
+  ],
+  [
+   "t21767",
+   "fact check"
+  ],
+  [
+   "t21772",
+   "fact check"
+  ],
+  [
    "t22222",
    "capitals"
+  ],
+  [
+   "t22685",
+   "fact check"
   ],
   [
    "t23386",
@@ -4235,6 +5723,10 @@
    "capitals"
   ],
   [
+   "t23496",
+   "fact check"
+  ],
+  [
    "t23532",
    "fact check"
   ],
@@ -4260,7 +5752,15 @@
   ],
   [
    "t24428",
-   "full stops"
+   "fact check, full stops"
+  ],
+  [
+   "t25310",
+   "fact check"
+  ],
+  [
+   "t25321",
+   "fact check"
   ],
   [
    "t25368",
@@ -4327,8 +5827,84 @@
    "fact check"
   ],
   [
+   "t27060",
+   "fact check"
+  ],
+  [
+   "t27112",
+   "fact check"
+  ],
+  [
+   "t27113",
+   "fact check"
+  ],
+  [
    "t27173",
    "capitals"
+  ],
+  [
+   "t27891",
+   "fact check"
+  ],
+  [
+   "t27896",
+   "fact check"
+  ],
+  [
+   "t27963",
+   "fact check"
+  ],
+  [
+   "t27991",
+   "fact check"
+  ],
+  [
+   "t28847",
+   "fact check"
+  ],
+  [
+   "t28889",
+   "fact check"
+  ],
+  [
+   "t29656",
+   "fact check"
+  ],
+  [
+   "t29661",
+   "fact check"
+  ],
+  [
+   "t29664",
+   "fact check"
+  ],
+  [
+   "t29667",
+   "fact check"
+  ],
+  [
+   "t29697",
+   "fact check"
+  ],
+  [
+   "t29725",
+   "fact check"
+  ],
+  [
+   "t29743",
+   "fact check"
+  ],
+  [
+   "t29759",
+   "fact check"
+  ],
+  [
+   "t29765",
+   "fact check"
+  ],
+  [
+   "t29806",
+   "fact check"
   ],
   [
    "t30081",
@@ -4339,12 +5915,36 @@
    "capitals"
   ],
   [
+   "t30111",
+   "fact check"
+  ],
+  [
    "t30117",
    "capitals"
   ],
   [
+   "t30154",
+   "fact check"
+  ],
+  [
+   "t30170",
+   "fact check"
+  ],
+  [
+   "t30172",
+   "fact check"
+  ],
+  [
+   "t30175",
+   "fact check"
+  ],
+  [
+   "t30258",
+   "fact check"
+  ],
+  [
    "t30272",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "t30276",
@@ -4487,6 +6087,10 @@
    "capitals"
   ],
   [
+   "t30421",
+   "fact check"
+  ],
+  [
    "t30458",
    "capitals"
   ],
@@ -4504,7 +6108,7 @@
   ],
   [
    "t30483",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "t30487",
@@ -4543,6 +6147,22 @@
    "capitals"
   ],
   [
+   "t30560",
+   "fact check"
+  ],
+  [
+   "t30561",
+   "fact check"
+  ],
+  [
+   "t30602",
+   "fact check"
+  ],
+  [
+   "t30616",
+   "fact check"
+  ],
+  [
    "t30694",
    "capitals"
   ],
@@ -4568,7 +6188,7 @@
   ],
   [
    "t30712",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "t30716",
@@ -4784,7 +6404,7 @@
   ],
   [
    "t30899",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "t30975",
@@ -4808,7 +6428,7 @@
   ],
   [
    "t30981",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "t30982",
@@ -4840,7 +6460,7 @@
   ],
   [
    "t30990",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "t30991",
@@ -4853,6 +6473,10 @@
   [
    "t30993",
    "capitals"
+  ],
+  [
+   "t30994",
+   "fact check"
   ],
   [
    "t30995",
@@ -4908,7 +6532,7 @@
   ],
   [
    "t31058",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "t31059",
@@ -4944,7 +6568,7 @@
   ],
   [
    "t31082",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "t31083",
@@ -4953,6 +6577,42 @@
   [
    "t31084",
    "capitals"
+  ],
+  [
+   "t375",
+   "fact check"
+  ],
+  [
+   "t376",
+   "fact check"
+  ],
+  [
+   "t512",
+   "fact check"
+  ],
+  [
+   "t880",
+   "fact check"
+  ],
+  [
+   "t890",
+   "fact check"
+  ],
+  [
+   "t898",
+   "fact check"
+  ],
+  [
+   "t1537",
+   "fact check"
+  ],
+  [
+   "t1669",
+   "fact check"
+  ],
+  [
+   "t2051",
+   "fact check"
   ],
   [
    "t2306",
@@ -4965,6 +6625,10 @@
   [
    "t2519",
    "host"
+  ],
+  [
+   "t2590",
+   "fact check"
   ],
   [
    "t2591",
@@ -4981,6 +6645,10 @@
   [
    "t2715",
    "host"
+  ],
+  [
+   "t2915",
+   "fact check"
   ],
   [
    "t3121",
@@ -5059,7 +6727,151 @@
    "full stops"
   ],
   [
+   "t4354",
+   "fact check"
+  ],
+  [
+   "t4355",
+   "fact check"
+  ],
+  [
+   "t4372",
+   "fact check"
+  ],
+  [
+   "t4389",
+   "fact check"
+  ],
+  [
+   "t5711",
+   "fact check"
+  ],
+  [
+   "t5779",
+   "fact check"
+  ],
+  [
+   "t5842",
+   "fact check"
+  ],
+  [
+   "t5843",
+   "fact check"
+  ],
+  [
+   "t5868",
+   "fact check"
+  ],
+  [
+   "t5884",
+   "fact check"
+  ],
+  [
+   "t6186",
+   "fact check"
+  ],
+  [
+   "t6190",
+   "fact check"
+  ],
+  [
+   "t6683",
+   "fact check"
+  ],
+  [
+   "t6723",
+   "fact check"
+  ],
+  [
+   "t6739",
+   "fact check"
+  ],
+  [
+   "t6779",
+   "fact check"
+  ],
+  [
+   "t6781",
+   "fact check"
+  ],
+  [
+   "t7500",
+   "fact check"
+  ],
+  [
+   "t7515",
+   "fact check"
+  ],
+  [
+   "t7591",
+   "fact check"
+  ],
+  [
+   "t7604",
+   "fact check"
+  ],
+  [
+   "t7618",
+   "fact check"
+  ],
+  [
+   "t7625",
+   "fact check"
+  ],
+  [
+   "t7645",
+   "fact check"
+  ],
+  [
+   "t7646",
+   "fact check"
+  ],
+  [
+   "t7651",
+   "fact check"
+  ],
+  [
+   "t8385",
+   "fact check"
+  ],
+  [
+   "t8392",
+   "fact check"
+  ],
+  [
+   "t8396",
+   "fact check"
+  ],
+  [
    "t8455",
+   "fact check"
+  ],
+  [
+   "t8460",
+   "fact check"
+  ],
+  [
+   "t8483",
+   "fact check"
+  ],
+  [
+   "t8503",
+   "fact check"
+  ],
+  [
+   "t8506",
+   "fact check"
+  ],
+  [
+   "t8507",
+   "fact check"
+  ],
+  [
+   "t8550",
+   "fact check"
+  ],
+  [
+   "t8558",
    "fact check"
   ],
   [
@@ -5071,12 +6883,76 @@
    "fact check"
   ],
   [
+   "t8586",
+   "fact check"
+  ],
+  [
+   "t9294",
+   "fact check"
+  ],
+  [
+   "t9373",
+   "fact check"
+  ],
+  [
+   "t9403",
+   "fact check"
+  ],
+  [
+   "t9411",
+   "fact check"
+  ],
+  [
+   "t9443",
+   "fact check"
+  ],
+  [
+   "t9457",
+   "fact check"
+  ],
+  [
+   "t9485",
+   "fact check"
+  ],
+  [
+   "t10202",
+   "fact check"
+  ],
+  [
+   "t10209",
+   "fact check"
+  ],
+  [
    "t10221",
    "capitals"
   ],
   [
+   "t10222",
+   "fact check"
+  ],
+  [
+   "t10227",
+   "fact check"
+  ],
+  [
    "t10250",
    "capitals"
+  ],
+  [
+   "t10254",
+   "fact check"
+  ],
+  [
+   "t10255",
+   "fact check"
+  ],
+  [
+   "t10259",
+   "fact check"
+  ],
+  [
+   "t10280",
+   "fact check"
   ],
   [
    "t10353",
@@ -5095,7 +6971,51 @@
    "capitals"
   ],
   [
+   "t11170",
+   "fact check"
+  ],
+  [
+   "t11742",
+   "fact check"
+  ],
+  [
+   "t11744",
+   "fact check"
+  ],
+  [
+   "t11748",
+   "fact check"
+  ],
+  [
+   "t11769",
+   "fact check"
+  ],
+  [
+   "t12049",
+   "fact check"
+  ],
+  [
+   "t12053",
+   "fact check"
+  ],
+  [
+   "t12057",
+   "fact check"
+  ],
+  [
+   "t12100",
+   "fact check"
+  ],
+  [
    "t12117",
+   "fact check"
+  ],
+  [
+   "t12120",
+   "fact check"
+  ],
+  [
+   "t12130",
    "fact check"
   ],
   [
@@ -5103,7 +7023,71 @@
    "fact check"
   ],
   [
+   "t12150",
+   "fact check"
+  ],
+  [
+   "t12156",
+   "fact check"
+  ],
+  [
+   "t12163",
+   "fact check"
+  ],
+  [
+   "t12939",
+   "fact check"
+  ],
+  [
+   "t12940",
+   "fact check"
+  ],
+  [
    "t12960",
+   "fact check"
+  ],
+  [
+   "t12969",
+   "fact check"
+  ],
+  [
+   "t13072",
+   "fact check"
+  ],
+  [
+   "t13081",
+   "fact check"
+  ],
+  [
+   "t13865",
+   "fact check"
+  ],
+  [
+   "t13872",
+   "fact check"
+  ],
+  [
+   "t13898",
+   "fact check"
+  ],
+  [
+   "t14676",
+   "fact check"
+  ],
+  [
+   "t14694",
+   "fact check"
+  ],
+  [
+   "t14699",
+   "fact check"
+  ],
+  [
+   "t14752",
+   "fact check"
+  ],
+  [
+   "t14770",
    "fact check"
   ],
   [
@@ -5111,16 +7095,304 @@
    "fact check"
   ],
   [
+   "t14839",
+   "fact check"
+  ],
+  [
+   "t14870",
+   "fact check"
+  ],
+  [
+   "t15378",
+   "fact check"
+  ],
+  [
+   "t15386",
+   "fact check"
+  ],
+  [
+   "t15411",
+   "fact check"
+  ],
+  [
+   "t15425",
+   "fact check"
+  ],
+  [
+   "t15439",
+   "fact check"
+  ],
+  [
+   "t15533",
+   "fact check"
+  ],
+  [
+   "t15534",
+   "fact check"
+  ],
+  [
+   "t16536",
+   "fact check"
+  ],
+  [
+   "t16595",
+   "fact check"
+  ],
+  [
+   "t16616",
+   "fact check"
+  ],
+  [
    "t16912",
    "capitals"
+  ],
+  [
+   "t17426",
+   "fact check"
+  ],
+  [
+   "t17442",
+   "fact check"
+  ],
+  [
+   "t17445",
+   "fact check"
+  ],
+  [
+   "t17517",
+   "fact check"
+  ],
+  [
+   "t18226",
+   "fact check"
+  ],
+  [
+   "t18245",
+   "fact check"
+  ],
+  [
+   "t18310",
+   "fact check"
+  ],
+  [
+   "t18334",
+   "fact check"
+  ],
+  [
+   "t18346",
+   "fact check"
+  ],
+  [
+   "t18416",
+   "fact check"
+  ],
+  [
+   "t18421",
+   "fact check"
+  ],
+  [
+   "t18424",
+   "fact check"
+  ],
+  [
+   "t19137",
+   "fact check"
+  ],
+  [
+   "t19144",
+   "fact check"
+  ],
+  [
+   "t19147",
+   "fact check"
+  ],
+  [
+   "t19177",
+   "fact check"
+  ],
+  [
+   "t19211",
+   "fact check"
+  ],
+  [
+   "t19219",
+   "fact check"
+  ],
+  [
+   "t19221",
+   "fact check"
+  ],
+  [
+   "t19281",
+   "fact check"
+  ],
+  [
+   "t19285",
+   "fact check"
+  ],
+  [
+   "t19633",
+   "fact check"
+  ],
+  [
+   "t19634",
+   "fact check"
+  ],
+  [
+   "t19635",
+   "fact check"
+  ],
+  [
+   "t19637",
+   "fact check"
+  ],
+  [
+   "t19639",
+   "fact check"
+  ],
+  [
+   "t19640",
+   "fact check"
   ],
   [
    "t19641",
    "fact check"
   ],
   [
+   "t19645",
+   "fact check"
+  ],
+  [
+   "t19648",
+   "fact check"
+  ],
+  [
+   "t19650",
+   "fact check"
+  ],
+  [
+   "t19651",
+   "fact check"
+  ],
+  [
+   "t19652",
+   "fact check"
+  ],
+  [
+   "t19657",
+   "fact check"
+  ],
+  [
+   "t19659",
+   "fact check"
+  ],
+  [
+   "t19699",
+   "fact check"
+  ],
+  [
+   "t20203",
+   "fact check"
+  ],
+  [
+   "t20204",
+   "fact check"
+  ],
+  [
+   "t20923",
+   "fact check"
+  ],
+  [
+   "t20980",
+   "fact check"
+  ],
+  [
+   "t21049",
+   "fact check"
+  ],
+  [
+   "t21056",
+   "fact check"
+  ],
+  [
+   "t21830",
+   "fact check"
+  ],
+  [
+   "t21831",
+   "fact check"
+  ],
+  [
+   "t21956",
+   "fact check"
+  ],
+  [
+   "t21969",
+   "fact check"
+  ],
+  [
+   "t21990",
+   "fact check"
+  ],
+  [
+   "t22729",
+   "fact check"
+  ],
+  [
+   "t22768",
+   "fact check"
+  ],
+  [
+   "t22785",
+   "fact check"
+  ],
+  [
+   "t22788",
+   "fact check"
+  ],
+  [
+   "t22824",
+   "fact check"
+  ],
+  [
+   "t22843",
+   "fact check"
+  ],
+  [
+   "t22877",
+   "fact check"
+  ],
+  [
    "t23606",
    "capitals"
+  ],
+  [
+   "t23611",
+   "fact check"
+  ],
+  [
+   "t23615",
+   "fact check"
+  ],
+  [
+   "t23617",
+   "fact check"
+  ],
+  [
+   "t23649",
+   "fact check"
+  ],
+  [
+   "t23654",
+   "fact check"
+  ],
+  [
+   "t23657",
+   "fact check"
+  ],
+  [
+   "t23661",
+   "fact check"
   ],
   [
    "t23664",
@@ -5143,12 +7415,68 @@
    "capitals"
   ],
   [
+   "t23732",
+   "fact check"
+  ],
+  [
+   "t23746",
+   "fact check"
+  ],
+  [
+   "t23749",
+   "fact check"
+  ],
+  [
    "t23763",
    "capitals"
   ],
   [
+   "t23780",
+   "fact check"
+  ],
+  [
+   "t23784",
+   "fact check"
+  ],
+  [
+   "t24526",
+   "fact check"
+  ],
+  [
+   "t24534",
+   "fact check"
+  ],
+  [
+   "t24550",
+   "fact check"
+  ],
+  [
+   "t24552",
+   "fact check"
+  ],
+  [
+   "t24568",
+   "fact check"
+  ],
+  [
+   "t24576",
+   "fact check"
+  ],
+  [
    "t24586",
    "full stops"
+  ],
+  [
+   "t24606",
+   "fact check"
+  ],
+  [
+   "t24675",
+   "fact check"
+  ],
+  [
+   "t24685",
+   "fact check"
   ],
   [
    "t25543",
@@ -5199,12 +7527,120 @@
    "fact check"
   ],
   [
+   "t27177",
+   "fact check"
+  ],
+  [
+   "t27226",
+   "fact check"
+  ],
+  [
+   "t27245",
+   "fact check"
+  ],
+  [
+   "t27250",
+   "fact check"
+  ],
+  [
    "t27301",
+   "fact check"
+  ],
+  [
+   "t27320",
+   "fact check"
+  ],
+  [
+   "t28092",
+   "fact check"
+  ],
+  [
+   "t28123",
+   "fact check"
+  ],
+  [
+   "t28135",
+   "fact check"
+  ],
+  [
+   "t28142",
+   "fact check"
+  ],
+  [
+   "t28155",
+   "fact check"
+  ],
+  [
+   "t28158",
+   "fact check"
+  ],
+  [
+   "t28167",
+   "fact check"
+  ],
+  [
+   "t29057",
+   "fact check"
+  ],
+  [
+   "t29098",
+   "fact check"
+  ],
+  [
+   "t29129",
+   "fact check"
+  ],
+  [
+   "t29849",
+   "fact check"
+  ],
+  [
+   "t29864",
+   "fact check"
+  ],
+  [
+   "t29880",
+   "fact check"
+  ],
+  [
+   "t29884",
+   "fact check"
+  ],
+  [
+   "t29958",
+   "fact check"
+  ],
+  [
+   "t29964",
+   "fact check"
+  ],
+  [
+   "t29992",
+   "fact check"
+  ],
+  [
+   "t30003",
+   "fact check"
+  ],
+  [
+   "t30018",
+   "fact check"
+  ],
+  [
+   "t30032",
+   "fact check"
+  ],
+  [
+   "t30057",
    "fact check"
   ],
   [
    "t30080",
    "capitals"
+  ],
+  [
+   "t30245",
+   "fact check"
   ],
   [
    "t30297",
@@ -5320,7 +7756,7 @@
   ],
   [
    "t30454",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "t30455",
@@ -5348,6 +7784,26 @@
   ],
   [
    "t30513",
+   "fact check"
+  ],
+  [
+   "t30571",
+   "fact check"
+  ],
+  [
+   "t30628",
+   "fact check"
+  ],
+  [
+   "t30647",
+   "fact check"
+  ],
+  [
+   "t30659",
+   "fact check"
+  ],
+  [
+   "t30661",
    "fact check"
   ],
   [
@@ -5532,7 +7988,7 @@
   ],
   [
    "t31010",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "t31011",
@@ -5575,6 +8031,10 @@
    "capitals"
   ],
   [
+   "t31022",
+   "fact check"
+  ],
+  [
    "t31023",
    "capitals"
   ],
@@ -5588,7 +8048,7 @@
   ],
   [
    "t31030",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "t31031",
@@ -5731,6 +8191,26 @@
    "capitals"
   ],
   [
+   "t31107",
+   "fact check"
+  ],
+  [
+   "t31109",
+   "fact check"
+  ],
+  [
+   "t31114",
+   "fact check"
+  ],
+  [
+   "t31116",
+   "fact check"
+  ],
+  [
+   "t31158",
+   "fact check"
+  ],
+  [
    "w2",
    "capitals, full stops"
   ],
@@ -5747,8 +8227,16 @@
    "full stops"
   ],
   [
+   "w7",
+   "fact check"
+  ],
+  [
    "w10",
    "capitals"
+  ],
+  [
+   "w12",
+   "fact check"
   ],
   [
    "w17",
@@ -5763,12 +8251,24 @@
    "capitals"
   ],
   [
+   "w23",
+   "fact check"
+  ],
+  [
    "w26",
    "capitals, full stops"
   ],
   [
    "w27",
-   "capitals, full stops"
+   "fact check"
+  ],
+  [
+   "w28",
+   "fact check"
+  ],
+  [
+   "w29",
+   "fact check"
   ],
   [
    "w31",
@@ -5824,7 +8324,7 @@
   ],
   [
    "w59",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w60",
@@ -5845,6 +8345,10 @@
   [
    "w65",
    "capitals, full stops"
+  ],
+  [
+   "w67",
+   "fact check"
   ],
   [
    "w68",
@@ -5936,7 +8440,11 @@
   ],
   [
    "w105",
-   "capitals"
+   "fact check, capitals"
+  ],
+  [
+   "w106",
+   "fact check"
   ],
   [
    "w109",
@@ -6008,7 +8516,7 @@
   ],
   [
    "w143",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w145",
@@ -6020,7 +8528,7 @@
   ],
   [
    "w151",
-   "capitals"
+   "fact check"
   ],
   [
    "w153",
@@ -6052,7 +8560,7 @@
   ],
   [
    "w163",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w165",
@@ -6095,8 +8603,16 @@
    "capitals, full stops"
   ],
   [
+   "w190",
+   "fact check"
+  ],
+  [
    "w192",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
+  ],
+  [
+   "w193",
+   "fact check"
   ],
   [
    "w195",
@@ -6157,6 +8673,10 @@
   [
    "w216",
    "capitals, full stops"
+  ],
+  [
+   "w217",
+   "fact check"
   ],
   [
    "w223",
@@ -6224,7 +8744,7 @@
   ],
   [
    "w254",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w255",
@@ -6236,7 +8756,7 @@
   ],
   [
    "w258",
-   "full stops"
+   "fact check, full stops"
   ],
   [
    "w259",
@@ -6265,6 +8785,10 @@
   [
    "w266",
    "capitals, full stops"
+  ],
+  [
+   "w273",
+   "fact check"
   ],
   [
    "w275",
@@ -6356,7 +8880,7 @@
   ],
   [
    "w324",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w325",
@@ -6404,7 +8928,7 @@
   ],
   [
    "w346",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w348",
@@ -6420,7 +8944,7 @@
   ],
   [
    "w354",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
   ],
   [
    "w355",
@@ -6440,7 +8964,7 @@
   ],
   [
    "w362",
-   "full stops"
+   "fact check, full stops"
   ],
   [
    "w363",
@@ -6452,7 +8976,7 @@
   ],
   [
    "w369",
-   "capitals, full stops"
+   "fact check, capitals"
   ],
   [
    "w371",
@@ -6472,7 +8996,7 @@
   ],
   [
    "w376",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w377",
@@ -6485,6 +9009,10 @@
   [
    "w379",
    "capitals, full stops"
+  ],
+  [
+   "w380",
+   "fact check"
   ],
   [
    "w381",
@@ -6524,7 +9052,11 @@
   ],
   [
    "w404",
-   "capitals, full stops"
+   "fact check"
+  ],
+  [
+   "w406",
+   "fact check"
   ],
   [
    "w409",
@@ -6615,6 +9147,10 @@
    "capitals"
   ],
   [
+   "w460",
+   "fact check"
+  ],
+  [
    "w461",
    "capitals, full stops"
   ],
@@ -6648,7 +9184,7 @@
   ],
   [
    "w479",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w480",
@@ -6731,6 +9267,10 @@
    "capitals, full stops"
   ],
   [
+   "w519",
+   "fact check"
+  ],
+  [
    "w521",
    "capitals, full stops"
   ],
@@ -6772,7 +9312,7 @@
   ],
   [
    "w545",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
   ],
   [
    "w546",
@@ -6812,7 +9352,7 @@
   ],
   [
    "w566",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
   ],
   [
    "w567",
@@ -6841,6 +9381,10 @@
   [
    "w577",
    "capitals, full stops"
+  ],
+  [
+   "w579",
+   "fact check"
   ],
   [
    "w580",
@@ -6884,7 +9428,7 @@
   ],
   [
    "w598",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w600",
@@ -7023,6 +9567,10 @@
    "capitals, full stops"
   ],
   [
+   "w657",
+   "fact check"
+  ],
+  [
    "w660",
    "capitals"
   ],
@@ -7040,7 +9588,7 @@
   ],
   [
    "w669",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "w671",
@@ -7052,7 +9600,7 @@
   ],
   [
    "w675",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w676",
@@ -7084,7 +9632,7 @@
   ],
   [
    "w684",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "w686",
@@ -7093,6 +9641,10 @@
   [
    "w687",
    "capitals, full stops"
+  ],
+  [
+   "w688",
+   "fact check"
   ],
   [
    "w695",
@@ -7104,11 +9656,15 @@
   ],
   [
    "w701",
-   "capitals, full stops"
+   "fact check"
+  ],
+  [
+   "w702",
+   "fact check"
   ],
   [
    "w703",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w706",
@@ -7200,7 +9756,7 @@
   ],
   [
    "w744",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w748",
@@ -7287,6 +9843,10 @@
    "capitals, full stops"
   ],
   [
+   "w801",
+   "fact check"
+  ],
+  [
    "w804",
    "capitals, full stops"
   ],
@@ -7301,6 +9861,10 @@
   [
    "w807",
    "capitals"
+  ],
+  [
+   "w808",
+   "fact check"
   ],
   [
    "w810",
@@ -7388,7 +9952,7 @@
   ],
   [
    "w843",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w849",
@@ -7441,6 +10005,10 @@
   [
    "w864",
    "capitals, full stops"
+  ],
+  [
+   "w865",
+   "fact check"
   ],
   [
    "w866",
@@ -7503,6 +10071,10 @@
    "capitals, full stops"
   ],
   [
+   "w893",
+   "fact check"
+  ],
+  [
    "w895",
    "capitals, full stops"
   ],
@@ -7525,6 +10097,10 @@
   [
    "w905",
    "capitals"
+  ],
+  [
+   "w906",
+   "fact check"
   ],
   [
    "w914",
@@ -7639,6 +10215,10 @@
    "capitals"
   ],
   [
+   "w967",
+   "fact check"
+  ],
+  [
    "w969",
    "capitals"
   ],
@@ -7648,7 +10228,7 @@
   ],
   [
    "w972",
-   "capitals"
+   "fact check"
   ],
   [
    "w974",
@@ -7656,7 +10236,7 @@
   ],
   [
    "w976",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w977",
@@ -7741,6 +10321,10 @@
   [
    "w1022",
    "capitals, full stops"
+  ],
+  [
+   "w1024",
+   "fact check"
   ],
   [
    "w1026",
@@ -7912,7 +10496,7 @@
   ],
   [
    "w1120",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w1123",
@@ -7929,6 +10513,10 @@
   [
    "w1135",
    "capitals"
+  ],
+  [
+   "w1136",
+   "fact check"
   ],
   [
    "w1137",
@@ -7959,6 +10547,10 @@
    "capitals, full stops"
   ],
   [
+   "w1152",
+   "fact check"
+  ],
+  [
    "w1155",
    "capitals"
   ],
@@ -7969,6 +10561,10 @@
   [
    "w1162",
    "capitals, full stops"
+  ],
+  [
+   "w1163",
+   "fact check"
   ],
   [
    "w1165",
@@ -7985,6 +10581,10 @@
   [
    "w1169",
    "capitals, full stops"
+  ],
+  [
+   "w1172",
+   "fact check"
   ],
   [
    "w1173",
@@ -8008,7 +10608,7 @@
   ],
   [
    "w1182",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w1183",
@@ -8111,6 +10711,10 @@
    "capitals, full stops"
   ],
   [
+   "w1235",
+   "fact check"
+  ],
+  [
    "w1236",
    "capitals, full stops"
   ],
@@ -8164,7 +10768,7 @@
   ],
   [
    "w1254",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w1258",
@@ -8239,6 +10843,10 @@
    "capitals, full stops"
   ],
   [
+   "w1302",
+   "fact check"
+  ],
+  [
    "w1304",
    "capitals, full stops"
   ],
@@ -8271,6 +10879,10 @@
    "capitals, full stops"
   ],
   [
+   "w1329",
+   "fact check"
+  ],
+  [
    "w1330",
    "capitals, full stops"
   ],
@@ -8300,7 +10912,7 @@
   ],
   [
    "w1343",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
   ],
   [
    "w1345",
@@ -8308,11 +10920,11 @@
   ],
   [
    "w1346",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w1348",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
   ],
   [
    "w1349",
@@ -8367,6 +10979,10 @@
    "capitals, full stops"
   ],
   [
+   "w1368",
+   "fact check"
+  ],
+  [
    "w1370",
    "capitals, full stops"
   ],
@@ -8412,7 +11028,7 @@
   ],
   [
    "w1401",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w1402",
@@ -8425,6 +11041,10 @@
   [
    "w1406",
    "capitals, full stops"
+  ],
+  [
+   "w1410",
+   "fact check"
   ],
   [
    "w1411",
@@ -8480,7 +11100,7 @@
   ],
   [
    "w1436",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
   ],
   [
    "w1439",
@@ -8489,6 +11109,10 @@
   [
    "w1441",
    "capitals, full stops"
+  ],
+  [
+   "w1444",
+   "fact check"
   ],
   [
    "w1445",
@@ -8500,7 +11124,7 @@
   ],
   [
    "w1450",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w1451",
@@ -8553,6 +11177,10 @@
   [
    "w1470",
    "capitals, full stops"
+  ],
+  [
+   "w1471",
+   "fact check"
   ],
   [
    "w1473",
@@ -8619,6 +11247,10 @@
    "capitals, full stops"
   ],
   [
+   "w1509",
+   "fact check"
+  ],
+  [
    "w1511",
    "capitals, full stops"
   ],
@@ -8639,6 +11271,10 @@
    "capitals, full stops"
   ],
   [
+   "w1523",
+   "fact check"
+  ],
+  [
    "w1524",
    "capitals, full stops"
   ],
@@ -8657,6 +11293,10 @@
   [
    "w1534",
    "capitals"
+  ],
+  [
+   "w1535",
+   "fact check"
   ],
   [
    "w1536",
@@ -8719,6 +11359,10 @@
    "capitals, full stops"
   ],
   [
+   "w1571",
+   "fact check"
+  ],
+  [
    "w1572",
    "capitals, full stops"
   ],
@@ -8756,7 +11400,7 @@
   ],
   [
    "w1594",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
   ],
   [
    "w1599",
@@ -8772,7 +11416,7 @@
   ],
   [
    "w1606",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w1609",
@@ -8887,6 +11531,10 @@
    "capitals, full stops"
   ],
   [
+   "w1665",
+   "fact check"
+  ],
+  [
    "w1667",
    "capitals, full stops"
   ],
@@ -8921,6 +11569,10 @@
   [
    "w1685",
    "capitals, full stops"
+  ],
+  [
+   "w1690",
+   "fact check"
   ],
   [
    "w1691",
@@ -9079,6 +11731,10 @@
    "capitals, full stops"
   ],
   [
+   "w1779",
+   "fact check"
+  ],
+  [
    "w1781",
    "capitals, full stops"
   ],
@@ -9109,6 +11765,10 @@
   [
    "w1792",
    "capitals"
+  ],
+  [
+   "w1794",
+   "fact check"
   ],
   [
    "w1796",
@@ -9247,6 +11907,10 @@
    "capitals, full stops"
   ],
   [
+   "w1867",
+   "fact check"
+  ],
+  [
    "w1869",
    "capitals, full stops"
   ],
@@ -9259,12 +11923,16 @@
    "capitals, full stops"
   ],
   [
+   "w1875",
+   "fact check"
+  ],
+  [
    "w1876",
    "capitals, full stops"
   ],
   [
    "w1879",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w1880",
@@ -9288,7 +11956,7 @@
   ],
   [
    "w1902",
-   "full stops"
+   "fact check, full stops"
   ],
   [
    "w1904",
@@ -9315,6 +11983,10 @@
    "capitals, full stops"
   ],
   [
+   "w1916",
+   "fact check"
+  ],
+  [
    "w1918",
    "capitals, full stops"
   ],
@@ -9324,7 +11996,7 @@
   ],
   [
    "w1920",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
   ],
   [
    "w1921",
@@ -9355,6 +12027,14 @@
    "capitals, full stops"
   ],
   [
+   "w1931",
+   "fact check"
+  ],
+  [
+   "w1932",
+   "fact check"
+  ],
+  [
    "w1938",
    "capitals, full stops"
   ],
@@ -9376,7 +12056,7 @@
   ],
   [
    "w1949",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w1953",
@@ -9384,7 +12064,7 @@
   ],
   [
    "w1955",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
   ],
   [
    "w1956",
@@ -9413,6 +12093,10 @@
   [
    "w1964",
    "capitals, full stops"
+  ],
+  [
+   "w1965",
+   "fact check"
   ],
   [
    "w1966",
@@ -9451,6 +12135,10 @@
    "capitals, full stops"
   ],
   [
+   "w1986",
+   "fact check"
+  ],
+  [
    "w1988",
    "capitals, full stops"
   ],
@@ -9461,6 +12149,10 @@
   [
    "w1990",
    "full stops"
+  ],
+  [
+   "w1991",
+   "fact check, capitals"
   ],
   [
    "w1994",
@@ -9523,6 +12215,10 @@
    "capitals, full stops"
   ],
   [
+   "w2021",
+   "fact check"
+  ],
+  [
    "w2022",
    "capitals, full stops"
   ],
@@ -9577,6 +12273,10 @@
   [
    "w2043",
    "capitals, full stops"
+  ],
+  [
+   "w2044",
+   "fact check"
   ],
   [
    "w2045",
@@ -9684,7 +12384,7 @@
   ],
   [
    "w2109",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "w2115",
@@ -9697,6 +12397,14 @@
   [
    "w2118",
    "capitals, full stops"
+  ],
+  [
+   "w2120",
+   "fact check"
+  ],
+  [
+   "w2122",
+   "fact check"
   ],
   [
    "w2123",
@@ -9764,11 +12472,15 @@
   ],
   [
    "w2157",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w2163",
    "capitals"
+  ],
+  [
+   "w2166",
+   "fact check"
   ],
   [
    "w2167",
@@ -9787,12 +12499,16 @@
    "capitals, full stops"
   ],
   [
+   "w2174",
+   "fact check"
+  ],
+  [
    "w2177",
-   "capitals"
+   "fact check, capitals"
   ],
   [
    "w2182",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w2183",
@@ -9821,6 +12537,10 @@
   [
    "w2199",
    "capitals, full stops"
+  ],
+  [
+   "w2200",
+   "fact check"
   ],
   [
    "w2203",
@@ -9872,7 +12592,7 @@
   ],
   [
    "w2242",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
   ],
   [
    "w2243",
@@ -9899,8 +12619,12 @@
    "capitals"
   ],
   [
+   "w2254",
+   "fact check"
+  ],
+  [
    "w2255",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w2258",
@@ -9941,6 +12665,10 @@
   [
    "w2290",
    "capitals, full stops"
+  ],
+  [
+   "w2291",
+   "fact check"
   ],
   [
    "w2294",
@@ -10005,6 +12733,10 @@
   [
    "w2325",
    "capitals, full stops"
+  ],
+  [
+   "w2326",
+   "fact check"
   ],
   [
    "w2330",
@@ -10144,7 +12876,7 @@
   ],
   [
    "w2407",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w2409",
@@ -10155,8 +12887,16 @@
    "capitals, full stops"
   ],
   [
+   "w2415",
+   "fact check"
+  ],
+  [
    "w2416",
    "capitals, full stops"
+  ],
+  [
+   "w2418",
+   "fact check"
   ],
   [
    "w2419",
@@ -10220,11 +12960,15 @@
   ],
   [
    "w2450",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w2453",
    "capitals, full stops"
+  ],
+  [
+   "w2454",
+   "fact check"
   ],
   [
    "w2458",
@@ -10265,6 +13009,14 @@
   [
    "w2480",
    "capitals"
+  ],
+  [
+   "w2483",
+   "fact check"
+  ],
+  [
+   "w2486",
+   "fact check"
   ],
   [
    "w2487",
@@ -10312,7 +13064,7 @@
   ],
   [
    "w2505",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w2506",
@@ -10323,8 +13075,12 @@
    "capitals, full stops"
   ],
   [
+   "w2510",
+   "fact check"
+  ],
+  [
    "w2511",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w2512",
@@ -10332,7 +13088,7 @@
   ],
   [
    "w2514",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w2515",
@@ -10355,6 +13111,10 @@
    "capitals"
   ],
   [
+   "w2522",
+   "fact check"
+  ],
+  [
    "w2529",
    "capitals, full stops"
   ],
@@ -10371,8 +13131,24 @@
    "capitals, full stops"
   ],
   [
+   "w2549",
+   "fact check"
+  ],
+  [
+   "w2551",
+   "fact check"
+  ],
+  [
+   "w2552",
+   "fact check"
+  ],
+  [
    "w2553",
    "capitals, full stops"
+  ],
+  [
+   "w2558",
+   "fact check"
   ],
   [
    "w2559",
@@ -10385,6 +13161,10 @@
   [
    "w2561",
    "capitals, full stops"
+  ],
+  [
+   "w2564",
+   "fact check"
   ],
   [
    "w2565",
@@ -10460,7 +13240,7 @@
   ],
   [
    "w2603",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w2611",
@@ -10535,6 +13315,10 @@
    "capitals, full stops"
   ],
   [
+   "w2643",
+   "fact check"
+  ],
+  [
    "w2644",
    "capitals, full stops"
   ],
@@ -10572,7 +13356,7 @@
   ],
   [
    "w2659",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w2662",
@@ -10629,6 +13413,10 @@
   [
    "w2684",
    "capitals"
+  ],
+  [
+   "w2685",
+   "fact check"
   ],
   [
    "w2687",
@@ -10729,6 +13517,10 @@
   [
    "w2740",
    "capitals, full stops"
+  ],
+  [
+   "w2741",
+   "fact check"
   ],
   [
    "w2743",
@@ -10856,7 +13648,7 @@
   ],
   [
    "w2822",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w2824",
@@ -10883,8 +13675,16 @@
    "capitals"
   ],
   [
+   "w2836",
+   "fact check"
+  ],
+  [
    "w2837",
    "capitals, full stops"
+  ],
+  [
+   "w2838",
+   "fact check"
   ],
   [
    "w2839",
@@ -10901,6 +13701,10 @@
   [
    "w2850",
    "capitals, full stops"
+  ],
+  [
+   "w2851",
+   "fact check"
   ],
   [
    "w2853",
@@ -10936,7 +13740,7 @@
   ],
   [
    "w2865",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w2866",
@@ -11011,12 +13815,20 @@
    "capitals, full stops"
   ],
   [
+   "w2896",
+   "fact check"
+  ],
+  [
    "w2897",
    "capitals, full stops"
   ],
   [
    "w2899",
    "capitals, full stops"
+  ],
+  [
+   "w2900",
+   "fact check"
   ],
   [
    "w2901",
@@ -11032,7 +13844,7 @@
   ],
   [
    "w2907",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w2910",
@@ -11056,7 +13868,7 @@
   ],
   [
    "w2924",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
   ],
   [
    "w2926",
@@ -11124,7 +13936,7 @@
   ],
   [
    "w2962",
-   "capitals"
+   "fact check"
   ],
   [
    "w2964",
@@ -11140,7 +13952,7 @@
   ],
   [
    "w2971",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
   ],
   [
    "w2974",
@@ -11195,6 +14007,10 @@
    "capitals, full stops"
   ],
   [
+   "w3001",
+   "fact check"
+  ],
+  [
    "w3002",
    "capitals, full stops"
   ],
@@ -11217,6 +14033,10 @@
   [
    "w3007",
    "capitals"
+  ],
+  [
+   "w3010",
+   "fact check"
   ],
   [
    "w3012",
@@ -11388,7 +14208,7 @@
   ],
   [
    "w3103",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w3106",
@@ -11427,6 +14247,10 @@
    "capitals, full stops"
   ],
   [
+   "w3123",
+   "fact check"
+  ],
+  [
    "w3125",
    "capitals, full stops"
   ],
@@ -11441,6 +14265,10 @@
   [
    "w3137",
    "capitals, full stops"
+  ],
+  [
+   "w3139",
+   "fact check"
   ],
   [
    "w3143",
@@ -11467,6 +14295,10 @@
    "capitals, full stops"
   ],
   [
+   "w3160",
+   "fact check"
+  ],
+  [
    "w3162",
    "capitals, full stops"
   ],
@@ -11480,7 +14312,11 @@
   ],
   [
    "w3170",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
+  ],
+  [
+   "w3177",
+   "fact check"
   ],
   [
    "w3178",
@@ -11508,7 +14344,7 @@
   ],
   [
    "w3190",
-   "capitals"
+   "fact check"
   ],
   [
    "w3191",
@@ -11535,6 +14371,10 @@
    "capitals, full stops"
   ],
   [
+   "w3206",
+   "fact check"
+  ],
+  [
    "w3209",
    "capitals"
   ],
@@ -11552,7 +14392,7 @@
   ],
   [
    "w3217",
-   "capitals"
+   "fact check"
   ],
   [
    "w3218",
@@ -11667,6 +14507,10 @@
    "capitals, full stops"
   ],
   [
+   "w3271",
+   "fact check"
+  ],
+  [
    "w3272",
    "capitals, full stops"
   ],
@@ -11684,7 +14528,7 @@
   ],
   [
    "w3289",
-   "capitals, full stops"
+   "fact check, capitals, full stops"
   ],
   [
    "w3291",
@@ -11697,6 +14541,10 @@
   [
    "w3293",
    "capitals, full stops"
+  ],
+  [
+   "w3295",
+   "fact check"
   ],
   [
    "w3296",
@@ -11756,7 +14604,7 @@
   ],
   [
    "w3329",
-   "capitals"
+   "fact check"
   ],
   [
    "w3331",
@@ -11772,7 +14620,7 @@
   ],
   [
    "w3337",
-   "capitals, full stops"
+   "fact check"
   ],
   [
    "w3339",
@@ -11804,7 +14652,11 @@
   ],
   [
    "w3357",
-   "capitals, full stops"
+   "fact check"
+  ],
+  [
+   "w3358",
+   "fact check"
   ],
   [
    "w3360",
@@ -11843,6 +14695,14 @@
    "capitals"
   ],
   [
+   "w3379",
+   "fact check"
+  ],
+  [
+   "w3380",
+   "fact check"
+  ],
+  [
    "w3381",
    "capitals"
   ],
@@ -11879,12 +14739,48 @@
    "capitals, full stops"
   ],
   [
+   "w3397",
+   "fact check, capitals"
+  ],
+  [
    "w3398",
    "capitals, full stops"
   ],
   [
+   "w3399",
+   "fact check"
+  ],
+  [
+   "w3404",
+   "fact check"
+  ],
+  [
+   "w3411",
+   "fact check"
+  ],
+  [
+   "w3461",
+   "fact check"
+  ],
+  [
+   "w3466",
+   "fact check"
+  ],
+  [
    "w3470",
    "capitals"
+  ],
+  [
+   "w3567",
+   "fact check"
+  ],
+  [
+   "w3632",
+   "fact check"
+  ],
+  [
+   "w3714",
+   "fact check"
   ],
   [
    "w3845",
@@ -11916,7 +14812,7 @@
   ],
   [
    "w3855",
-   "full stops"
+   "fact check, full stops"
   ],
   [
    "w3857",
@@ -11943,6 +14839,10 @@
    "capitals, full stops"
   ],
   [
+   "w3866",
+   "fact check"
+  ],
+  [
    "w3868",
    "capitals, full stops"
   ],
@@ -11957,6 +14857,10 @@
   [
    "w3880",
    "capitals, full stops"
+  ],
+  [
+   "w3881",
+   "fact check"
   ],
   [
    "w3885",
@@ -12011,48 +14915,368 @@
    "capitals, full stops"
   ],
   [
+   "w3948",
+   "fact check"
+  ],
+  [
    "w3954",
    "capitals"
+  ],
+  [
+   "w3955",
+   "fact check"
+  ],
+  [
+   "w3958",
+   "fact check"
   ],
   [
    "w3967",
    "capitals"
   ],
   [
+   "w4010",
+   "a meaning cut off"
+  ],
+  [
+   "w4012",
+   "fact check"
+  ],
+  [
    "w4015",
    "capitals"
+  ],
+  [
+   "w4035",
+   "fact check"
+  ],
+  [
+   "w4040",
+   "a meaning cut off"
+  ],
+  [
+   "w4045",
+   "fact check"
+  ],
+  [
+   "w4079",
+   "fact check"
+  ],
+  [
+   "w4084",
+   "a meaning cut off"
+  ],
+  [
+   "w4092",
+   "a meaning cut off"
+  ],
+  [
+   "w4120",
+   "a meaning cut off"
+  ],
+  [
+   "w4132",
+   "a meaning cut off"
+  ],
+  [
+   "w4135",
+   "a meaning cut off"
+  ],
+  [
+   "w4160",
+   "fact check"
+  ],
+  [
+   "w4166",
+   "fact check"
+  ],
+  [
+   "w4167",
+   "a meaning cut off"
+  ],
+  [
+   "w4181",
+   "fact check"
+  ],
+  [
+   "w4192",
+   "fact check"
+  ],
+  [
+   "w4195",
+   "a meaning cut off"
+  ],
+  [
+   "w4202",
+   "fact check"
   ],
   [
    "w4226",
    "capitals"
   ],
   [
+   "w4259",
+   "a meaning cut off"
+  ],
+  [
+   "w4264",
+   "fact check"
+  ],
+  [
+   "w4265",
+   "a meaning cut off"
+  ],
+  [
+   "w4276",
+   "fact check"
+  ],
+  [
+   "w4282",
+   "a meaning cut off"
+  ],
+  [
+   "w4287",
+   "fact check"
+  ],
+  [
    "w4310",
    "capitals"
+  ],
+  [
+   "w4312",
+   "a meaning cut off"
+  ],
+  [
+   "w4317",
+   "fact check"
+  ],
+  [
+   "w4325",
+   "fact check"
+  ],
+  [
+   "w4341",
+   "a meaning cut off"
+  ],
+  [
+   "w4353",
+   "a meaning cut off"
+  ],
+  [
+   "w4381",
+   "fact check"
+  ],
+  [
+   "w4395",
+   "a meaning cut off"
+  ],
+  [
+   "w4401",
+   "fact check"
+  ],
+  [
+   "w4410",
+   "a meaning cut off"
+  ],
+  [
+   "w4433",
+   "a meaning cut off"
+  ],
+  [
+   "w4434",
+   "fact check"
   ],
   [
    "w4435",
    "capitals"
   ],
   [
+   "w4442",
+   "fact check"
+  ],
+  [
    "w4461",
    "capitals"
+  ],
+  [
+   "w4470",
+   "a meaning cut off"
+  ],
+  [
+   "w4473",
+   "fact check"
+  ],
+  [
+   "w4490",
+   "fact check"
+  ],
+  [
+   "w4524",
+   "fact check"
+  ],
+  [
+   "w4548",
+   "fact check, a meaning cut off"
+  ],
+  [
+   "w4554",
+   "a meaning cut off"
+  ],
+  [
+   "w4556",
+   "a meaning cut off"
+  ],
+  [
+   "w4572",
+   "a meaning cut off"
+  ],
+  [
+   "w4574",
+   "a meaning cut off"
+  ],
+  [
+   "w4588",
+   "fact check"
+  ],
+  [
+   "w4596",
+   "fact check"
+  ],
+  [
+   "w4606",
+   "fact check"
+  ],
+  [
+   "w4658",
+   "a meaning cut off"
+  ],
+  [
+   "w4668",
+   "a meaning cut off"
   ],
   [
    "w4683",
    "capitals"
   ],
   [
+   "w4691",
+   "fact check"
+  ],
+  [
    "w4692",
    "capitals"
+  ],
+  [
+   "w4701",
+   "fact check"
+  ],
+  [
+   "w4712",
+   "fact check, a meaning cut off"
+  ],
+  [
+   "w4758",
+   "fact check"
+  ],
+  [
+   "w4763",
+   "fact check"
+  ],
+  [
+   "w4776",
+   "a meaning cut off"
+  ],
+  [
+   "w4794",
+   "fact check"
+  ],
+  [
+   "w4801",
+   "fact check"
+  ],
+  [
+   "w4815",
+   "fact check"
+  ],
+  [
+   "w4822",
+   "fact check"
+  ],
+  [
+   "w4836",
+   "fact check"
+  ],
+  [
+   "w4850",
+   "a meaning cut off"
+  ],
+  [
+   "w4854",
+   "fact check"
+  ],
+  [
+   "w4875",
+   "a meaning cut off"
   ],
   [
    "w4884",
    "capitals"
   ],
   [
+   "w4892",
+   "fact check"
+  ],
+  [
+   "w4896",
+   "fact check"
+  ],
+  [
+   "w4909",
+   "a meaning cut off"
+  ],
+  [
+   "w4917",
+   "a meaning cut off"
+  ],
+  [
+   "w4921",
+   "fact check"
+  ],
+  [
+   "w4927",
+   "fact check"
+  ],
+  [
+   "w4932",
+   "a meaning cut off"
+  ],
+  [
+   "w4978",
+   "a meaning cut off"
+  ],
+  [
+   "w4982",
+   "fact check"
+  ],
+  [
+   "w4994",
+   "a meaning cut off"
+  ],
+  [
    "w4996",
    "capitals"
+  ],
+  [
+   "w5016",
+   "a meaning cut off"
+  ],
+  [
+   "w5031",
+   "a meaning cut off"
+  ],
+  [
+   "w5048",
+   "fact check"
   ],
   [
    "w5049",
@@ -12063,16 +15287,92 @@
    "capitals"
   ],
   [
+   "w5069",
+   "fact check"
+  ],
+  [
+   "w5081",
+   "fact check"
+  ],
+  [
+   "w5082",
+   "fact check"
+  ],
+  [
+   "w5100",
+   "fact check"
+  ],
+  [
    "w5126",
    "capitals"
   ],
   [
    "w5132",
-   "capitals"
+   "fact check, capitals"
+  ],
+  [
+   "w5147",
+   "a meaning cut off"
+  ],
+  [
+   "w5179",
+   "fact check"
+  ],
+  [
+   "w5184",
+   "fact check"
+  ],
+  [
+   "w5200",
+   "fact check"
+  ],
+  [
+   "w5201",
+   "fact check"
+  ],
+  [
+   "w5219",
+   "a meaning cut off"
+  ],
+  [
+   "w5221",
+   "fact check"
+  ],
+  [
+   "w5229",
+   "fact check"
+  ],
+  [
+   "w5260",
+   "fact check, a meaning cut off"
+  ],
+  [
+   "w5271",
+   "fact check"
+  ],
+  [
+   "w5318",
+   "fact check"
+  ],
+  [
+   "w5331",
+   "a meaning cut off"
   ],
   [
    "w5377",
    "capitals"
+  ],
+  [
+   "w5391",
+   "fact check"
+  ],
+  [
+   "w5404",
+   "fact check"
+  ],
+  [
+   "w5416",
+   "fact check"
   ],
   [
    "w5426",
@@ -12233,6 +15533,10 @@
   [
    "w5548",
    "full stop"
+  ],
+  [
+   "w5552",
+   "a meaning cut off"
   ],
   [
    "w5558",
@@ -12427,6 +15731,10 @@
    "full stop"
   ],
   [
+   "w5685",
+   "fact check"
+  ],
+  [
    "w5689",
    "full stop"
   ],
@@ -12469,6 +15777,10 @@
   [
    "w5724",
    "full stop"
+  ],
+  [
+   "w5727",
+   "a meaning cut off"
   ],
   [
    "w5728",
@@ -12517,6 +15829,10 @@
   [
    "w5752",
    "full stop"
+  ],
+  [
+   "w5753",
+   "a meaning cut off"
   ],
   [
    "w5756",
@@ -12711,6 +16027,10 @@
    "full stop"
   ],
   [
+   "w5864",
+   "fact check"
+  ],
+  [
    "w5867",
    "full stop"
   ],
@@ -12725,6 +16045,10 @@
   [
    "w5873",
    "full stop"
+  ],
+  [
+   "w5874",
+   "a meaning cut off"
   ],
   [
    "w5875",
@@ -12755,6 +16079,10 @@
    "full stop"
   ],
   [
+   "w5888",
+   "fact check"
+  ],
+  [
    "w5889",
    "full stop"
   ],
@@ -12773,6 +16101,10 @@
   [
    "w5895",
    "full stop"
+  ],
+  [
+   "w5899",
+   "a meaning cut off"
   ],
   [
    "w5901",
@@ -12823,8 +16155,16 @@
    "full stop"
   ],
   [
+   "w5933",
+   "a meaning cut off"
+  ],
+  [
    "w5934",
    "full stop"
+  ],
+  [
+   "w5941",
+   "a meaning cut off"
   ],
   [
    "w5942",
@@ -12832,7 +16172,7 @@
   ],
   [
    "w5943",
-   "full stop"
+   "fact check"
   ],
   [
    "w5946",
@@ -12895,6 +16235,10 @@
    "full stop"
   ],
   [
+   "w5975",
+   "a meaning cut off"
+  ],
+  [
    "w5976",
    "full stop"
   ],
@@ -12943,6 +16287,10 @@
    "full stop"
   ],
   [
+   "w6001",
+   "fact check"
+  ],
+  [
    "w6003",
    "full stop"
   ],
@@ -12976,7 +16324,7 @@
   ],
   [
    "w6021",
-   "full stop"
+   "fact check"
   ],
   [
    "w6023",
@@ -13041,6 +16389,10 @@
   [
    "w6058",
    "full stop"
+  ],
+  [
+   "w6059",
+   "a meaning cut off"
   ],
   [
    "w6063",
@@ -13155,6 +16507,10 @@
    "full stop"
   ],
   [
+   "w6118",
+   "a meaning cut off"
+  ],
+  [
    "w6119",
    "full stop"
   ],
@@ -13184,7 +16540,7 @@
   ],
   [
    "w6139",
-   "full stop"
+   "fact check"
   ],
   [
    "w6141",
@@ -13205,6 +16561,10 @@
   [
    "w6146",
    "full stop"
+  ],
+  [
+   "w6148",
+   "a meaning cut off"
   ],
   [
    "w6152",
@@ -13251,6 +16611,10 @@
    "full stop"
   ],
   [
+   "w6170",
+   "fact check"
+  ],
+  [
    "w6171",
    "full stop"
   ],
@@ -13269,6 +16633,10 @@
   [
    "w6179",
    "full stop"
+  ],
+  [
+   "w6183",
+   "a meaning cut off"
   ],
   [
    "w6188",
@@ -13293,6 +16661,10 @@
   [
    "w6200",
    "full stop"
+  ],
+  [
+   "w6204",
+   "a meaning cut off"
   ],
   [
    "w6205",
@@ -13347,6 +16719,10 @@
    "full stop"
   ],
   [
+   "w6234",
+   "a meaning cut off"
+  ],
+  [
    "w6239",
    "full stop"
   ],
@@ -13373,6 +16749,10 @@
   [
    "w6247",
    "full stop"
+  ],
+  [
+   "w6248",
+   "a meaning cut off"
   ],
   [
    "w6252",
@@ -13435,6 +16815,10 @@
    "full stop"
   ],
   [
+   "w6283",
+   "a meaning cut off"
+  ],
+  [
    "w6289",
    "full stop"
   ],
@@ -13451,8 +16835,16 @@
    "full stop"
   ],
   [
+   "w6304",
+   "fact check"
+  ],
+  [
    "w6305",
    "full stop"
+  ],
+  [
+   "w6306",
+   "fact check"
   ],
   [
    "w6308",
@@ -13583,12 +16975,20 @@
    "full stop"
   ],
   [
+   "w6371",
+   "fact check"
+  ],
+  [
    "w6373",
    "full stop"
   ],
   [
    "w6374",
    "full stop"
+  ],
+  [
+   "w6380",
+   "a meaning cut off"
   ],
   [
    "w6381",
@@ -13613,6 +17013,10 @@
   [
    "w6394",
    "full stop"
+  ],
+  [
+   "w6395",
+   "fact check"
   ],
   [
    "w6398",
@@ -13643,6 +17047,14 @@
    "full stop"
   ],
   [
+   "w6416",
+   "a meaning cut off"
+  ],
+  [
+   "w6425",
+   "a meaning cut off"
+  ],
+  [
    "w6426",
    "full stop"
   ],
@@ -13655,8 +17067,20 @@
    "full stop"
   ],
   [
+   "w6431",
+   "a meaning cut off"
+  ],
+  [
    "w6437",
    "full stop"
+  ],
+  [
+   "w6438",
+   "a meaning cut off"
+  ],
+  [
+   "w6439",
+   "a meaning cut off"
   ],
   [
    "w6441",
@@ -13675,8 +17099,16 @@
    "full stop"
   ],
   [
+   "w6446",
+   "fact check"
+  ],
+  [
    "w6448",
    "full stop"
+  ],
+  [
+   "w6449",
+   "fact check"
   ],
   [
    "w6450",
@@ -13703,6 +17135,10 @@
    "full stop"
   ],
   [
+   "w6466",
+   "fact check"
+  ],
+  [
    "w6472",
    "full stop"
   ],
@@ -13713,6 +17149,10 @@
   [
    "w6477",
    "full stop"
+  ],
+  [
+   "w6479",
+   "fact check"
   ],
   [
    "w6480",
@@ -13739,12 +17179,20 @@
    "full stop"
   ],
   [
+   "w6505",
+   "fact check"
+  ],
+  [
    "w6506",
    "full stop"
   ],
   [
    "w6516",
    "full stop"
+  ],
+  [
+   "w6517",
+   "a meaning cut off"
   ],
   [
    "w6519",
@@ -13803,6 +17251,10 @@
    "full stop"
   ],
   [
+   "w6555",
+   "a meaning cut off"
+  ],
+  [
    "w6560",
    "full stop"
   ],
@@ -13839,6 +17291,10 @@
    "full stop"
   ],
   [
+   "w6575",
+   "a meaning cut off"
+  ],
+  [
    "w6576",
    "full stop"
   ],
@@ -13849,6 +17305,10 @@
   [
    "w6578",
    "full stop"
+  ],
+  [
+   "w6579",
+   "a meaning cut off"
   ],
   [
    "w6584",
@@ -13873,6 +17333,10 @@
   [
    "w6599",
    "full stop"
+  ],
+  [
+   "w6600",
+   "a meaning cut off"
   ],
   [
    "w6601",

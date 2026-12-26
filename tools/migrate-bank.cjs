@@ -57,12 +57,18 @@ function leaks(x) { if (x.c.length < 3) return false; const a = bare(x.c[0]); re
 
 /* ---- small text repairs, each one mechanical */
 const cap = (s) => s.replace(/^\p{Ll}/u, (m) => m.toUpperCase());
-const reworded = [], { PUT, DROP } = require('./fact-fixes.cjs');
+const reworded = [], A = require('./fact-fixes.cjs'), A2 = require('./fact-fixes-2.json');
+/* the first check's changes, then the full read's; the full read wins where both speak */
+const PUT = { ...A.PUT }, DROP = { ...A.DROP, ...A2.DROP };
+for (const [id, p] of Object.entries(A2.PUT)) PUT[id] = { ...PUT[id], ...p };
+/* a meaning Bee's list cut off at a name ("hymn to Apollo" became "hymn to"), whole again wherever it is a choice */
+const CLIPPED = { 'hymn to': 'hymn to Apollo', 'the mountain of': 'a holy mountain', 'city of': 'city of the gods', 'mineral from': 'mineral from Magnesia', 'temple of': 'temple of Jupiter', 'day of': 'day of the war god', 'seat of the': 'seat of the Muses', 'grove near': 'grove near Athens', 'to make one': "to make one's own", 'a flower sacred to': 'a flower sacred to Apollo', 'women of': 'women of a Greek town', 'title of': 'title of an emperor', 'daughter of': 'daughter of a sea god', 'surname of': 'surname of a mathematician', 'cloak of': 'cloak of wool', 'the art of the': 'the art of the Magi', 'title of a popular': 'title of a popular poem', 'from lin': 'flax' };
 /* a fact that is simply wrong, put right: elephants are not the only animals that cannot jump */
 const FACTS = { t2458: "An elephant's trunk has no bones in it at all." };
 function fix(x) {
   const y = { ...x, c: x.c.map((c) => String(c).trim()) }, why = [];
   if (PUT[y.id]) { Object.assign(y, PUT[y.id]); why.push('fact check'); }
+  if (/^w/.test(y.id) && y.c.some((c) => CLIPPED[c])) { y.c = y.c.map((c) => CLIPPED[c] || c); why.push('a meaning cut off'); }
   if (FACTS[y.id]) { y.f = FACTS[y.id]; why.push('a wrong fact'); }
   if (/Bizzy's riddle/.test(y.q)) { y.q = y.q.replace(/Bizzy's riddle/, 'the riddle'); why.push('host'); }
   if (y.f && /[^.!?…”"')] Put the pieces together/.test(y.f)) { y.f = y.f.replace(/([^.!?…”"')]) Put the pieces together/, '$1. Put the pieces together'); why.push('full stop'); }
@@ -79,7 +85,7 @@ function fix(x) {
 }
 
 /* ---- sort them */
-for (const id of [...Object.keys(PUT), ...Object.keys(DROP)]) if (!Q.some((x) => x.id === id)) throw new Error('fact-fixes.cjs names ' + id + ', which is not in the bank');
+for (const id of [...Object.keys(PUT), ...Object.keys(DROP)]) if (!Q.some((x) => x.id === id)) throw new Error('the fact fixes name ' + id + ', which is not in the bank');
 const held = [], keep = [], seen = new Map();
 const hold = (x, why) => held.push({ id: x.id, topic: x.th, level: x.lv, why, q: x.q, a: x.c[0] });
 for (const raw of Q) {

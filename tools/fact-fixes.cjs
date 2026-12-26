@@ -1,8 +1,8 @@
 /* fact-fixes.cjs — what the fact check of 26 December 2026 changed. migrate-bank.cjs reads it.
    PUT: a question put right, by Bee's own id: q, c (c[0] is right) and f replace what Bee had. DROP: a question held back.
    The check read every quotation question (932), every question about a record or a superlative (520), 411 about things that go
-   out of date, and 264 at random. It read them against general knowledge and looked up the doubtful ones; the rest of the bank
-   is NOT checked. A new line here needs a reason somebody can test. */
+   out of date, and 264 at random. It read them against general knowledge and looked up the doubtful ones; the rest
+   was read afterwards: fact-fixes-2.json. A new line here needs a reason somebody can test. */
 'use strict';
 const none = (who) => `No one has found it in anything ${who} wrote.`;
 exports.PUT = {

@@ -34,9 +34,11 @@ Vanilla JS, **no build**: classic scripts on `window`, `state → HTML string`, 
    `tools/visual.mjs`, then `npm test`. A question leaves only with a
    reason in `docs/bank-report.json`. Never loosen `test/bank.cjs`; fix the question.
 3. **The facts have no sources** and no second reader has checked them. Never claim otherwise. New questions need a source.
-   **The fact check of 26 Dec 2026** read about 2,100 of the 37,272: every quotation, every record, 411 that go out of date and 264
-   at random. 70 were put right and 13 held back (`tools/fact-fixes.cjs`, each with its reason; `test/bank.cjs` holds them). The
-   other 35,000 are unchecked. A saying nobody can trace is "often credited to", never "said". Records are dated ("in 2019…").
+   **The fact check of 26 Dec 2026** has now read every question once. First pass: every quotation, every record, 411 that go out of
+   date, 264 at random (70 put right, 13 held back: `tools/fact-fixes.cjs`). Second pass: the other 35,400 (`tools/fact-fixes-2.json`:
+   886 put right, 4 held back; the second file wins). The readers caught 50 of 51 mistakes planted among them, but the planted ones were
+   easy: subtle errors remain. They worked mostly from general knowledge, with about 100 look-ups. NOT read: the wrong choices of the
+   word-meaning questions. A saying nobody can trace is "often credited to", never "said". Records are dated ("in 2019…").
 4. **Known means right the first time. Won back means right on two later days** (after 1, then 3). True or False and the
    clock are never evidence that something is known, though their misses still come back.
    A card just turned over is a start, not knowledge (`learnCard`): it goes to Review, whatever was answered minutes later.
@@ -64,7 +66,7 @@ Vanilla JS, **no build**: classic scripts on `window`, `state → HTML string`, 
 - **A second reader** is still owed to Geography's landmarks and ages of the Earth, and so to the picture topics cut from them.
 - **December 2026's Buzz** had every claim checked again on 26 Dec against at least two outlets, through search summaries only (the pages
   themselves could not be opened from the build). A grown-up has not read it yet.
-- **The rest of the bank** wants the same read, the shelves with dates and firsts next (history, India, science, words' origins).
+- **A human second reader** for the bank; start with the shelves with the most errors (word origins, word meanings, space, books).
 - **Not built**: music, My Feed.
 - The right answer is the longest choice about 36% of the time (chance is 25%). Fixing it means rewriting choices.
 
