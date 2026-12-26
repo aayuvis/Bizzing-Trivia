@@ -1,0 +1,1213 @@
+/* Saga engine chrome — placeholder-friendly; final art replaces sprites, not this layout */
+/* every game's info bar sits on a light banner so stats stay readable over any art */
+.sg-hud{display:flex;align-items:center;gap:14px;justify-content:center;font:700 15px 'Sono',monospace;color:#241E33;background:rgba(255,255,255,.92);border:1px solid rgba(0,0,0,.08);border-radius:12px;padding:7px 14px;margin:0 auto 8px;max-width:1280px;box-shadow:0 3px 10px rgba(20,15,40,.15);backdrop-filter:blur(6px)}
+#sg-cv{display:block;margin:0 auto;border-radius:14px;border:2px solid var(--line);max-width:100%}
+#sg-card{display:none;position:fixed;inset:0;place-items:center;background:#0008;z-index:60}
+.sg-cardbox{background:var(--panel,#fff);border-radius:16px;padding:22px 26px;text-align:center;display:grid;gap:10px;min-width:260px;max-width:min(92vw,440px)}
+.sg-cardbox input{font:600 20px 'Sono',monospace;text-align:center;padding:8px;border:2px solid var(--honey,#F0B429);border-radius:10px;width:100%;min-width:0}
+.sg-cardbox b{overflow-wrap:anywhere}
+.sg-cardmean{font:600 13.5px var(--body,'Hanken Grotesk',sans-serif);color:var(--muted,#7A6E5C);line-height:1.4;max-width:340px;margin:2px auto 0;text-align:center}
+.sg-race-mean{font:600 13px var(--body,'Hanken Grotesk',sans-serif);color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.5);text-align:center;margin-top:6px;max-width:480px}
+/* Bee Grand Prix — how-to-play overlay */
+.sg-howto{position:absolute;inset:0;display:grid;place-items:center;background:rgba(20,26,40,.62);backdrop-filter:blur(3px);z-index:40;border-radius:14px;padding:12px}
+.sg-howto-card{background:var(--panel,#fff);border-radius:18px;padding:20px 22px;max-width:min(94vw,400px);box-shadow:0 12px 40px rgba(0,0,0,.35);text-align:left}
+.sg-howto-h{font:800 22px 'Fraunces',serif;color:var(--ink,#2B2117);text-align:center}
+.sg-howto-sub{font:600 13.5px var(--body,'Hanken Grotesk',sans-serif);color:var(--honey-d,#B8860B);text-align:center;margin:4px 0 12px}
+.sg-howto-steps{margin:0 0 14px;padding-left:20px;display:grid;gap:9px}
+.sg-howto-steps li{font:500 14px var(--body,'Hanken Grotesk',sans-serif);color:var(--ink,#2B2117);line-height:1.42}
+.sg-howto-go{width:100%;font-size:16px;padding:12px}
+.sg-pw-legend{list-style:none;margin-left:-20px;display:flex;flex-wrap:wrap;gap:5px 8px}
+.sg-pw-legend span{font:600 11.5px var(--body,'Hanken Grotesk',sans-serif);background:var(--surface2,#f3eee3);border-radius:99px;padding:2px 8px;color:var(--ink,#2B2117)}
+/* pseudo-3D racer chrome */
+.sg-race3d{position:relative;width:max-content;max-width:100%;margin:0 auto}
+/* a finger on the road is a steering input, never a scroll: without this the browser may
+   claim the gesture, fire pointercancel, and leave the wheel held */
+.sg-race3d canvas{touch-action:none;user-select:none;-webkit-user-select:none}
+.sg-pwtray{position:absolute;top:8px;left:0;right:0;display:flex;gap:8px;justify-content:center;pointer-events:none;flex-wrap:wrap;padding:0 8px}
+.sg-pw-next{font:800 12.5px var(--body,'Hanken Grotesk',sans-serif);color:#fff;background:rgba(20,26,40,.52);border-radius:99px;padding:4px 11px;text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.sg-pw-on{font-size:17px;background:rgba(255,255,255,.85);border-radius:99px;padding:1px 7px;line-height:1.5}
+.sg-steer{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:space-between;padding:0 10px;pointer-events:none}
+.sg-sbtn{pointer-events:auto;width:60px;height:60px;border-radius:50%;font-size:24px;background:rgba(255,255,255,.82);color:#2B2117;border:2px solid rgba(0,0,0,.12);box-shadow:0 3px 10px rgba(0,0,0,.25);touch-action:none;user-select:none}
+.sg-sbtn:active{background:var(--honey,#F0B429);transform:scale(.94)}
+/* In-game "hear the word" buttons match the word-card speaker: solid accent circle,
+   white icon, centred. (.sg-steer .sg-sbtn steering arrows keep their own look.) */
+.sg-cardw,.sg-rword .sg-sbtn,.ss-say{
+  width:46px;height:46px;min-width:46px;padding:0;border:none;border-radius:50%;
+  background:var(--accent,#6C4CE0);color:#fff;display:grid;place-items:center;
+  box-shadow:var(--edge,0 3px 10px rgba(0,0,0,.22));cursor:pointer;flex-shrink:0;font-size:0}
+.sg-cardw{margin:0 auto}
+.sg-cardw:active,.sg-rword .sg-sbtn:active,.ss-say:active{transform:scale(.93)}
+.sg-cardw svg,.sg-rword .sg-sbtn svg,.ss-say svg{width:20px;height:20px;display:block}
+.sg-hivestage{position:relative;border-radius:16px;overflow:hidden;padding:20px 10px;margin:12px auto;max-width:820px}
+.sg-hive-bg{position:absolute;inset:0;z-index:0}
+.sg-hive-bg .sg-plate{width:100%;height:100%;object-fit:cover;filter:brightness(.86)}
+.sg-bigword{position:relative;z-index:1;display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:0}
+.sg-tile{font:600 24px 'Sono',monospace;background:var(--hexfill,#F6E7BF);border:2px solid var(--honey,#F0B429);border-radius:10px;padding:6px 10px;box-shadow:0 3px 8px rgba(0,0,0,.3)}
+#sg-hi{display:block;margin:0 auto;font:600 18px 'Sono',monospace;text-align:center;padding:9px;border:2px solid var(--honey,#F0B429);border-radius:12px;width:min(90%,340px)}
+.sg-found{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:12px;max-width:640px;margin-inline:auto}
+.sg-fw{font:600 13px 'Sono',monospace;background:var(--tint,#FAF4E4);border:1px solid var(--line,#EADFC8);border-radius:999px;padding:3px 10px}
+.sg-race-word{position:sticky;bottom:8px;text-align:center;font:600 16px 'Sono',monospace;background:var(--panel,#fff);border:2px solid var(--honey,#F0B429);border-radius:12px;padding:8px;margin:8px auto 0;width:min(94%,420px)}
+.sg-target{display:flex;gap:5px;justify-content:center;margin:10px 0;flex-wrap:wrap;max-width:100%}
+.sg-tl{font:600 22px 'Sono',monospace;border-bottom:3px solid var(--line,#EADFC8);min-width:22px;text-align:center}
+.sg-tl.done{color:var(--honey,#F0B429);border-color:var(--honey,#F0B429)}
+.sg-tl.next{border-color:var(--deep,#4A32A8)}
+.sg-mothstage{position:relative;border-radius:16px;overflow:hidden;padding:16px;max-width:760px;margin:0 auto}
+.sg-moth-bg{position:absolute;inset:0;z-index:0}
+.sg-moth-bg .sg-plate{width:100%;height:100%;object-fit:cover;filter:saturate(.8) brightness(.9)}
+.sg-molegrid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:680px;margin:0 auto}
+.sg-cell{aspect-ratio:1;border-radius:16px;background:rgba(255,247,226,.55);border:2px solid rgba(240,180,41,.65);font-size:20px;cursor:pointer;position:relative;display:grid;place-items:center;backdrop-filter:blur(2px)}
+.sg-cell:empty{background:rgba(255,247,226,.14);border-style:dashed}
+.sg-moth{display:grid;place-items:center;width:100%;height:100%}
+.sg-mothimg{width:74%;height:74%;filter:drop-shadow(0 3px 5px rgba(0,0,0,.3))}
+.sg-moth b{position:absolute;inset:auto 0 4px;font:800 16px 'Sono',monospace;color:#2B2117;text-shadow:0 1px 2px rgba(255,255,255,.8)}
+.sg-moth.gold{filter:drop-shadow(0 0 8px gold)}
+.sg-boss{position:relative;display:grid;gap:14px;justify-items:center;padding:18px 10px;border-radius:16px;overflow:hidden;min-height:300px}
+.sg-boss-bg{position:absolute;inset:0;z-index:0}
+.sg-boss-bg .sg-plate{width:100%;height:100%;object-fit:cover;filter:saturate(.7) brightness(.82)}
+.sg-boss>*:not(.sg-boss-bg){position:relative;z-index:1}
+.sg-bossface{font-size:34px;text-align:center;animation:sg-hover 2.6s ease-in-out infinite}
+.sg-bossimg{width:150px;height:150px;filter:drop-shadow(0 8px 16px rgba(0,0,0,.4))}
+.sg-bossface.dive{animation:sg-dive .5s ease-in-out infinite}
+@keyframes sg-hover{50%{transform:translateY(-8px)}}
+@keyframes sg-dive{50%{transform:translateY(6px) scale(1.06)}}
+/* `.sg-shieldwall` is defined once, further down, with the drawn wall. The rule that
+   used to sit here was silently superseded by it, and `.sg-hex` styled the ⬡ glyph
+   the drawn `.sg-hexs` hexagon replaced — dead, and the kind of dead that gets edited
+   by mistake. */
+.sg-scramble{font:600 26px 'Sono',monospace;letter-spacing:.14em;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.55);word-break:break-word;overflow-wrap:anywhere;max-width:100%;line-height:1.25}
+.sg-duel{display:grid;gap:10px;justify-items:center;background:rgba(20,14,40,.55);padding:12px 14px;border-radius:14px;backdrop-filter:blur(3px)}
+#sg-di{font:600 20px 'Sono',monospace;text-align:center;padding:9px;border:2px solid var(--deep,#4A32A8);border-radius:12px}
+.sg-dtimer{font:600 20px 'Sono',monospace;color:var(--villain,#C43D5A)}
+@media (prefers-reduced-motion:reduce){.sg-bossface{animation:none}}
+.sg-overlay{position:fixed;inset:0;background:var(--bg,#FBF7EC);z-index:80;overflow:auto}
+.sg-top{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:2px solid var(--honey,#F0B429)}
+.sg-back{font:600 14px var(--body,'Hanken Grotesk',sans-serif);border:1px solid var(--line,#EADFC8);background:var(--panel,#fff);border-radius:999px;padding:6px 14px;cursor:pointer}
+.sg-brand{font:800 16px 'Fraunces',serif}
+.sg-body{max-width:1320px;margin:0 auto;padding:10px 8px}
+.sg-note{color:var(--muted,#7A6E5C);font-size:13px;text-align:center;margin-top:16px}
+.sg-dlg{display:grid;grid-template-columns:72px 1fr;gap:14px;align-items:start;margin-top:24px}
+.sg-dface{font-size:52px;line-height:1}
+.sg-dbox{background:var(--panel,#fff);border:2px solid var(--line,#EADFC8);border-radius:14px;padding:12px 16px}
+.sg-dbox b{font:600 13px 'Sono',monospace;color:var(--honey,#B8860B)}
+.sg-dbox p{margin:4px 0 0;font:400 17px/1.5 var(--body,'Hanken Grotesk',sans-serif)}
+.sg-next{grid-column:2;justify-self:end;font-size:22px;border:none;background:var(--honey,#F0B429);color:#2B2117;border-radius:999px;width:44px;height:44px;cursor:pointer;margin-top:8px}
+.sg-gamehost{padding-top:8px}
+.sg-stage{position:relative;background:rgba(20,15,38,.5);border-radius:16px;padding:26px 12px;max-width:1240px;min-height:max(360px,calc(100vh - 250px));margin:0 auto;overflow:hidden;display:grid;align-content:center}
+.sg-stage-bg{position:absolute;inset:0;z-index:0}
+.sg-stage-bg .sg-plate{width:100%;height:100%;object-fit:cover;opacity:.9}
+.sg-stage>*:not(.sg-stage-bg){position:relative;z-index:1}
+/* capped tile size + centred grid — 8 tiles must fit ONE screen, not 300px monsters */
+.sg-tiles{display:grid;grid-template-columns:repeat(4,minmax(64px,108px));gap:10px;justify-content:center}
+.sg-stile{aspect-ratio:1;font:800 24px 'Sono',monospace;background:#2A2244;color:#8F86B8;border:2px solid #3A3160;border-radius:12px;cursor:pointer}
+.sg-stile.lit{background:#F0B429;color:#2B2117;border-color:#FFE28A;box-shadow:0 0 18px #F0B42999}
+.sg-simonprompt{text-align:center;font:600 15px var(--body,'Hanken Grotesk',sans-serif);padding:10px;color:var(--muted,#7A6E5C)}
+.sg-sky{position:relative;background:linear-gradient(rgba(16,26,56,.5),rgba(30,42,92,.5));border-radius:16px;padding:22px 12px;max-width:1080px;min-height:max(360px,calc(100vh - 250px));margin:0 auto;overflow:hidden;display:grid;align-content:center}
+.sg-sky-bg{position:absolute;inset:0;z-index:0}
+.sg-sky-bg .sg-plate{width:100%;height:100%;object-fit:cover}
+/* soft centre scrim so decorative plate text/signage recedes and the gold letters pop */
+.sg-sky::before{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:radial-gradient(85% 52% at 50% 40%,rgba(8,6,26,.62),rgba(8,6,26,.32) 42%,rgba(8,6,26,0) 72%)}
+.sg-sky>*:not(.sg-sky-bg){position:relative;z-index:2}
+.sg-stars{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;min-height:64px}
+.sg-star{width:52px;height:52px;font:800 20px 'Sono',monospace;background:radial-gradient(circle at 35% 30%,#FFF3C8,#F0B429);color:#2B2117;border:none;border-radius:50%;cursor:pointer;box-shadow:0 0 12px #F0B42966}
+.sg-star.set{opacity:.15}
+.sg-star.no{transform:translateX(3px);background:#C43D5A;color:#fff}
+.sg-star.lit{box-shadow:0 0 22px #FFF3C8;transform:scale(1.15)}
+.sg-answer{display:flex;gap:6px;justify-content:center;margin-top:18px}
+.sg-slot{width:34px;height:40px;border-bottom:3px solid #8FA0F5;font:800 22px 'Sono',monospace;color:#EAF0FF;text-align:center}
+.sg-slot.fill{border-color:#F0B429}
+.sg-hintbtn{font:600 14px var(--body,'Hanken Grotesk',sans-serif);background:var(--panel,#fff);border:2px solid var(--honey,#F0B429);border-radius:999px;padding:7px 16px;cursor:pointer}
+
+/* ===== Claude Design saga-art layer (registries via saga-art-dom.js) ===== */
+.sg-grey{filter:saturate(.12) brightness(1.05)}
+/* full-bleed world plate behind a game screen */
+.sg-gameframe{position:relative;border-radius:18px;overflow:hidden;min-height:360px;padding:10px 0}
+.sg-gameframe > .sg-plate{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.sg-gameframe::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,rgba(20,15,38,.10),rgba(20,15,38,.28));pointer-events:none}
+.sg-gameframe > .sg-gamehost{position:relative;z-index:1}
+/* dialogue scene banner */
+.sg-scenebanner{position:relative;height:150px;border-radius:16px;overflow:hidden;margin-top:6px;box-shadow:inset 0 -40px 60px -30px rgba(20,15,38,.6)}
+.sg-scenebanner .sg-plate{position:absolute;inset:0;width:100%;height:100%}
+/* dialogue portrait sprite */
+.sg-dface.has-art{font-size:0}
+.sg-dface .sg-portrait{width:72px;height:72px;display:block;filter:drop-shadow(0 2px 6px rgba(40,30,60,.25))}
+/* map act banner */
+.sg-actbanner{position:relative;border-radius:18px;overflow:hidden;margin:4px 0 14px;min-height:132px;display:flex;align-items:flex-end}
+.sg-actbanner .sg-plate{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.sg-actbanner-in{position:relative;z-index:1;padding:16px 18px;color:#fff;text-shadow:0 2px 10px rgba(20,15,38,.85);width:100%;background:linear-gradient(180deg,transparent,rgba(20,15,38,.55))}
+.sg-actkick{font:600 12px 'Sono',monospace;letter-spacing:.14em;color:#FFE28A}
+.sg-actbanner-in h3{margin:2px 0;font:800 24px 'Fraunces',serif;color:#fff}
+.sg-actbanner-in p{margin:2px 0 0;font:400 14px var(--body,'Hanken Grotesk',sans-serif);color:#F3ECFF;opacity:.95}
+.sg-actgem{position:absolute;right:16px;bottom:14px;display:flex;align-items:center;gap:6px}
+.sg-actgem .sg-sprite{width:30px;height:30px}
+.sg-actgem b{font:800 18px 'Sono',monospace;color:#FFE28A}
+/* music toggle in the saga top bar */
+.sg-music{margin-left:auto;font-size:18px;line-height:1;border:1px solid var(--line,#EADFC8);background:var(--panel,#fff);border-radius:999px;width:40px;height:40px;cursor:pointer;display:grid;place-items:center}
+.sg-music.off{opacity:.55}
+
+/* ===== Cinematic story scene (big backdrop + large character + speech bubble) ===== */
+.sg-scene{position:relative;height:min(74vh,600px);border-radius:20px;overflow:hidden;margin-top:8px;box-shadow:0 10px 30px rgba(20,15,38,.28)}
+.sg-scene-bg{position:absolute;inset:0}
+.sg-scene-bg .sg-plate{position:absolute;inset:0;width:100%;height:100%}
+.sg-scene-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,15,38,0) 45%,rgba(20,15,38,.35) 100%)}
+.sg-scene-char{position:absolute;left:5%;bottom:20%;height:52%;display:flex;align-items:flex-end;z-index:2;filter:drop-shadow(0 10px 18px rgba(20,15,38,.45));animation:sg-char-in .45s cubic-bezier(.2,.9,.3,1.2) both}
+.sg-scene-char svg{height:100%;width:auto;max-width:46vw}
+.sg-scene-char.narrator{display:none}
+.sg-scene-emoji{font-size:88px;line-height:1}
+@keyframes sg-char-in{from{opacity:0;transform:translateY(18px) scale(.92)}to{opacity:1;transform:none}}
+.sg-bubble{position:absolute;left:5%;right:5%;bottom:5%;z-index:3;background:rgba(255,255,255,.97);border-radius:20px;padding:16px 18px 14px;box-shadow:0 10px 28px rgba(20,15,38,.4);animation:sg-bubble-in .3s ease both}
+@keyframes sg-bubble-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.sg-bubble b{display:block;font:600 12px 'Sono',monospace;letter-spacing:.04em;text-transform:uppercase;color:var(--honey,#B8860B);margin-bottom:3px}
+.sg-bubble p{margin:0;font:400 18px/1.5 var(--body,'Hanken Grotesk',sans-serif);color:#241E33}
+.sg-bubble .sg-next{position:absolute;right:14px;bottom:-22px;font-size:22px;border:none;background:var(--honey,#F0B429);color:#2B2117;border-radius:999px;width:46px;height:46px;cursor:pointer;box-shadow:0 4px 0 #C8891B}
+@media(max-width:520px){ .sg-scene{height:66vh} .sg-scene-char{height:44%;bottom:24%} .sg-scene-emoji{font-size:64px} }
+
+/* ===== Spell Scene — the unified, fluid story spelling game ===== */
+.ss-wrap{position:relative;height:min(80vh,660px);display:flex;flex-direction:column;border-radius:20px;overflow:hidden;box-shadow:0 12px 32px rgba(20,15,38,.3)}
+.ss-bg{position:absolute;inset:0;transition:filter 1.1s ease}
+.ss-bg .sg-plate{position:absolute;inset:0;width:100%;height:100%}
+.ss-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,15,38,0) 42%,rgba(20,15,38,.5))}
+.ss-stage{position:relative;flex:1;min-height:150px;z-index:1}
+.ss-hero,.ss-foe{position:absolute;bottom:4%;height:46%;filter:drop-shadow(0 10px 16px rgba(20,15,38,.45))}
+.ss-hero svg,.ss-foe svg,.ss-hero img,.ss-foe img{height:100%;width:auto;object-fit:contain}
+.ss-hero{left:4%;animation:ss-bob 2.8s ease-in-out infinite}
+.ss-foe{right:4%;animation:ss-hover 3.4s ease-in-out infinite}
+.ss-emoji{font-size:80px;line-height:1}
+@keyframes ss-bob{50%{transform:translateY(-9px)}}
+@keyframes ss-hover{50%{transform:translateY(-7px) rotate(-2deg)}}
+.ss-foe.recoil{animation:ss-recoil .6s ease}
+@keyframes ss-recoil{30%{transform:translateX(46px) scale(.84) rotate(9deg);opacity:.65}100%{transform:none}}
+.ss-foe.gloat{animation:ss-gloat .4s ease}
+@keyframes ss-gloat{50%{transform:translateX(-18px) scale(1.09)}}
+.ss-burst{position:absolute;inset:-10%;background:radial-gradient(circle,rgba(255,214,110,.95),transparent 62%);animation:ss-bst .72s ease forwards;pointer-events:none}
+@keyframes ss-bst{0%{transform:scale(.4);opacity:1}100%{transform:scale(1.7);opacity:0}}
+.ss-meterwrap{position:relative;display:flex;align-items:center;gap:9px;padding:9px 13px;z-index:2}
+.ss-meter{flex:1;height:13px;border-radius:99px;background:rgba(20,15,38,.35);overflow:hidden;box-shadow:inset 0 1px 3px rgba(0,0,0,.3)}
+.ss-meter-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#F0B429,#FFD86E);transition:width .6s cubic-bezier(.2,.9,.3,1.1);box-shadow:0 0 10px #F0B42999}
+.ss-mlbl{font:700 12px 'Sono',monospace;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.ss-lives{font-size:14px;letter-spacing:2px;color:#FF6B8B;text-shadow:0 1px 4px rgba(0,0,0,.6);margin-left:8px}
+.ss-skip{margin-left:auto;padding:8px 13px;border-radius:99px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.10);
+  color:#fff;font-weight:800;font-size:12.5px;cursor:pointer;white-space:nowrap}
+.ss-skip:active{transform:scale(.95)}
+.ss-panel{position:relative;z-index:2;background:rgba(255,255,255,.97);border-radius:20px 20px 0 0;padding:12px 14px 14px;box-shadow:0 -6px 20px rgba(20,15,38,.25)}
+.ss-prompt{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+/* .ss-say styling is unified with the card speaker above (accent circle, white icon) */
+.ss-hint{font:400 14px/1.35 var(--body,'Hanken Grotesk',sans-serif);color:#4A4359}
+.ss-slots{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:4px 0 12px}
+.ss-slots.shake{animation:ss-shake .4s}
+@keyframes ss-shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.ss-slot{width:30px;height:42px;border-bottom:3px solid #C9BFEA;font:800 23px 'Sono',monospace;color:#241E33;display:grid;place-items:center;transition:.15s}
+.ss-slot.fill{border-color:var(--honey,#F0B429);animation:ss-pop .18s ease}
+.ss-slot.wrong{border-color:#C43D5A;color:#C43D5A}
+@keyframes ss-pop{0%{transform:scale(.55)}100%{transform:scale(1)}}
+.ss-key{display:flex;flex-direction:column;gap:5px;align-items:center}
+.ss-krow{display:flex;gap:4px;justify-content:center}
+.ss-kb{min-width:27px;height:38px;padding:0 5px;border-radius:8px;border:1px solid var(--line,#EADFC8);background:#fff;font:700 15px var(--body,'Hanken Grotesk',sans-serif);color:#241E33;cursor:pointer;text-transform:uppercase}
+.ss-kb:active{background:var(--honey,#F0B429);transform:translateY(1px)}
+.ss-kwide{min-width:66px}
+.ss-kgo{background:var(--honey,#F0B429);border-color:#C8901B}
+@media(max-width:520px){ .ss-wrap{height:82vh} .ss-hero,.ss-foe{height:38%} .ss-kb{min-width:24px;height:34px;font-size:14px} }
+
+/* On-screen D-pad — tablet controls for movement games */
+.sg-dpad{display:flex;flex-direction:column;align-items:center;gap:6px;margin:14px auto 0;width:fit-content;user-select:none;touch-action:none}
+.sg-dmid{display:flex;gap:6px}
+.sg-dbtn{width:54px;height:54px;border-radius:14px;border:none;background:var(--honey,#F0B429);color:#2B2117;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 3px 0 #C8901B;display:grid;place-items:center;-webkit-tap-highlight-color:transparent}
+.sg-dbtn:active{transform:translateY(2px);box-shadow:0 1px 0 #C8901B}
+/* Honeycomb Run on the arcade stage (spec §4.6): the maze fills the play area, the D-pad is
+   centred in the controls row with its bottom row on screen, and on a touch screen a spell
+   card swaps the pad for the on-screen keys */
+.hc-wrap{position:relative;width:100%;height:100%;display:grid;place-items:center}
+.hc-wrap canvas{display:block;border-radius:12px;box-shadow:0 10px 36px rgba(0,0,0,.4)}
+.hc-cardhost{position:absolute;inset:0;z-index:10;display:none;place-items:center;padding:10px;background:rgba(16,10,34,.5)}
+.hc-card{box-sizing:border-box;width:min(420px,100%);min-width:0;background:color-mix(in srgb,var(--bg2,#FFFBF2) 95%,transparent);color:var(--text,#241E33)}
+.hc-later{justify-self:center;background:none;border:0;color:var(--muted,#7A6E5C);font:700 13px var(--sans,inherit);text-decoration:underline;min-height:44px;cursor:pointer}
+.hc-dpad{margin:0 auto}
+.hc-dpad .sg-dbtn{color:#2B2117}
+.hc-lives{gap:2px}
+.hc-keys{width:100%;display:flex;justify-content:center}
+.hc-keys:empty{display:none}
+
+/* Bee Grand Prix — spell-to-nitro race controls (keyboard + tablet) */
+.sg-race-word{display:flex;gap:6px;align-items:center;width:100%;max-width:520px;margin:0 auto}
+.sg-rin{flex:1;min-width:0;font:600 16px 'Sono',ui-monospace,monospace;padding:9px 12px;border:2px solid var(--honey,#F0B429);border-radius:12px;text-align:center;background:#FFFDF8;color:#2B2117;outline:none}
+.sg-rin:focus{border-color:#36D1FF;box-shadow:0 0 0 3px rgba(54,209,255,.25)}
+.sg-rbtn{flex:none;border:none;background:var(--honey,#F0B429);color:#2B2117;font-weight:800;font-size:15px;border-radius:12px;padding:9px 13px;cursor:pointer;box-shadow:0 3px 0 #C8901B;-webkit-tap-highlight-color:transparent}
+.sg-rbtn:active{transform:translateY(2px);box-shadow:0 1px 0 #C8901B}
+.sg-rbtn.boost{background:#36D1FF;box-shadow:0 3px 0 #1B9FC7}
+.sg-rbtn.boost:active{box-shadow:0 1px 0 #1B9FC7}
+.sg-lanebtns{display:flex;gap:10px;justify-content:center;margin-top:10px}
+
+/* Inline input + submit button row — tablet-friendly spelling submit */
+.sg-inrow{display:flex;gap:6px;align-items:stretch;width:100%;max-width:420px;margin:6px auto 0}
+.sg-inrow input{flex:1;min-width:0}
+.sg-inrow .sg-rbtn{flex:none;white-space:nowrap}
+
+/* ===== ENGINE K · Stage Rhythm ===== */
+.sg-rhythm{position:relative;height:max(340px,calc(100vh - 320px));max-width:900px;margin:0 auto;background:rgba(20,15,38,.55);border-radius:16px;overflow:hidden}
+.sg-rhythm-bg{position:absolute;inset:0;z-index:0}
+.sg-rhythm-bg .sg-plate{width:100%;height:100%;object-fit:cover;opacity:.85}
+.sg-rlanes{position:absolute;inset:0;z-index:1;display:grid;grid-template-columns:repeat(4,1fr)}
+.sg-rlane{position:relative;border-left:1px solid rgba(255,255,255,.10);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.sg-rlane:first-child{border-left:none}
+.sg-rlane:active{background:rgba(240,180,41,.10)}
+.sg-rkey{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);font:800 13px 'Sono',monospace;color:rgba(255,255,255,.5);background:rgba(0,0,0,.35);border-radius:8px;padding:2px 9px;pointer-events:none}
+.sg-rhit{position:absolute;left:0;right:0;bottom:34px;height:56px;z-index:1;border-top:2px dashed rgba(240,180,41,.75);border-bottom:2px dashed rgba(240,180,41,.75);background:rgba(240,180,41,.08);pointer-events:none}
+.sg-rhit.pulse{animation:sgRhitPulse .5s ease-out}
+@keyframes sgRhitPulse{0%{background:rgba(240,180,41,.28)}100%{background:rgba(240,180,41,.08)}}
+.sg-rnote{position:absolute;z-index:2;transform:translateX(-50%);width:44px;height:44px;display:grid;place-items:center;font:800 21px 'Sono',monospace;color:#2B2117;background:radial-gradient(circle at 32% 30%,#FFE28A,#F0B429 68%);border-radius:50%;box-shadow:0 3px 10px rgba(0,0,0,.35),inset 0 -3px 0 rgba(0,0,0,.12);pointer-events:none}
+.sg-rnote.pop{animation:sgNotePop .18s ease-out forwards}
+@keyframes sgNotePop{to{transform:translateX(-50%) scale(1.7);opacity:0}}
+.sg-rnote.bad{background:radial-gradient(circle at 32% 30%,#FF9F9F,#E5484D 68%);color:#fff;animation:sgNoteBad .22s ease-in forwards}
+@keyframes sgNoteBad{to{transform:translateX(-50%) scale(.4) rotate(-18deg);opacity:0}}
+.sg-rword{display:flex;gap:10px;align-items:center;justify-content:center;margin:12px auto 4px;flex-wrap:wrap}
+.sg-rword .sg-slot{width:30px;height:36px}
+.sg-slot.next{border-color:#36D1FF;box-shadow:0 3px 0 -1px rgba(54,209,255,.5)}
+
+/* ===== ENGINE L · Constellation Connect ===== */
+.sg-consky{position:relative;height:max(330px,calc(100vh - 330px));max-width:1000px;margin:0 auto;background:#141031;border-radius:16px;overflow:hidden}
+.sg-consky-bg{position:absolute;inset:0}
+.sg-consky-bg .sg-plate{width:100%;height:100%;object-fit:cover;opacity:.9}
+.sg-consky.lit .sg-conlayer polyline{stroke:#FFE28A;filter:drop-shadow(0 0 6px #F0B429)}
+.sg-conlayer{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.sg-conlayer polyline{fill:none;stroke:#8FA0F5;stroke-width:.8;stroke-linecap:round;stroke-linejoin:round;opacity:.95;transition:stroke .4s}
+.sg-constar{position:absolute;z-index:2;transform:translate(-50%,-50%);width:46px;height:46px;border:none;background:transparent;display:grid;place-items:center;font:800 19px 'Sono',monospace;color:#EAF0FF;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.sg-conglow{position:absolute;inset:8px;border-radius:50%;background:radial-gradient(circle,#EAF0FF 0%,#8FA0F599 40%,transparent 70%);opacity:.8;transition:.25s}
+.sg-constar.on{color:#2B2117}
+.sg-constar.on .sg-conglow{inset:4px;background:radial-gradient(circle,#FFE28A 0%,#F0B429 55%,transparent 78%);opacity:1}
+.sg-constar.shake{animation:sgStarShake .35s}
+@keyframes sgStarShake{25%{transform:translate(-58%,-50%)}50%{transform:translate(-42%,-50%)}75%{transform:translate(-54%,-50%)}}
+.sg-constar.hintpulse .sg-conglow{animation:sgHintGlow .8s ease-in-out 2}
+@keyframes sgHintGlow{50%{inset:-2px;background:radial-gradient(circle,#7CF29C 0%,#3CBF66aa 55%,transparent 80%)}}
+
+/* ===== The arcade games on the shared stage (games spec §5.0) =====
+   SGUI.stage is fitted between the app's own bar and tab bar; an arcade game lives in its own
+   full-screen overlay with its own bar, so there the stage simply fills the overlay's host. */
+.arc-play-host>.sb-stage{position:absolute;inset:0;top:0!important;bottom:0!important}
+/* a game overlay owns the screen like a stage does: the page under it does not scroll, and the
+   tab bar it covers is not there to be measured or reached */
+:root:has(>body>.arc-play){overflow:hidden;overscroll-behavior:none}
+body:has(>.arc-play){min-height:100dvh;overscroll-behavior:none}   /* never overflow:hidden on body: see .sb-stage-on */
+body:has(>.arc-play) .sb-tabbar{display:none}
+body:has(>.arc-play) #root{height:0;min-height:0;overflow:hidden}   /* the screen under the game is covered; it must not make the page scroll */
+/* ===== ENGINE M · Type Blaster (Spell Scene merged in) ===== */
+.tb-wrap{position:relative;width:100%;height:100%;display:grid;place-items:center}
+.tb-scene{position:relative;height:100%;aspect-ratio:4/3;max-width:100%;overflow:hidden;border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+@media (max-width:640px){ .tb-scene{width:100%;border-radius:0;box-shadow:none} }
+.tb-grey,.tb-reg{position:absolute;inset:0;background-size:cover;background-position:center}
+.tb-grey.tb-filter{filter:grayscale(1) brightness(.82) contrast(.92)}
+.tb-reg{opacity:0;filter:brightness(1.7) saturate(1.5);transition:opacity .9s ease,filter 1.2s ease}
+.tb-reg.on,.tb-scene.tb-restored .tb-reg{opacity:1;filter:none}
+.tb-line{position:absolute;left:5%;right:5%;top:80%;z-index:2;border-top:3px solid rgba(54,209,255,.8);box-shadow:0 0 14px rgba(54,209,255,.55);border-radius:99px;pointer-events:none}
+.tb-foes{position:absolute;inset:0;z-index:3}
+.tb-foe{position:absolute;top:0;left:50%;transform:translate(-50%,0);display:grid;justify-items:center;gap:2px;background:none;border:0;padding:0;cursor:pointer;
+  filter:drop-shadow(0 4px 10px rgba(0,0,0,.5));will-change:transform;-webkit-tap-highlight-color:transparent}
+.tb-glitch{width:clamp(56px,9vw,84px);height:clamp(56px,9vw,84px);object-fit:contain;animation:sgGlitchBob 1.8s ease-in-out infinite;pointer-events:none}
+@keyframes sgGlitchBob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(5px) rotate(2deg)}}
+.tb-ftag{display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:99px;background:rgba(20,14,40,.75);color:#FFF6E0;font:800 12px/1 var(--display,serif)}
+.tb-ftag i{font-style:normal}
+.tb-foe.on .tb-ftag{background:var(--honey,#F0B429);color:#2B2117}
+.tb-foe.on::before{content:'';position:absolute;left:50%;top:40%;width:118%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:3px dashed rgba(255,214,90,.92);animation:tbSpin 6s linear infinite;pointer-events:none}
+@keyframes tbSpin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.tb-foe.frozen .tb-glitch{animation:none;filter:grayscale(.6) brightness(1.2)}
+.tb-foe.boom{animation:tbBoom .55s forwards;pointer-events:none}
+@keyframes tbBoom{30%{filter:brightness(2.4)}100%{opacity:0;filter:brightness(3) blur(3px)}}
+.tb-beam{position:absolute;z-index:4;height:6px;margin-top:-3px;transform-origin:0 50%;border-radius:4px;background:linear-gradient(90deg,#36D1FF,#EAF0FF);box-shadow:0 0 12px #36D1FF;opacity:0;pointer-events:none}
+.tb-beam.fire{animation:tbBeam .28s ease-out}
+@keyframes tbBeam{0%{opacity:1}100%{opacity:0}}
+.tb-cannon{position:absolute;left:50%;bottom:2%;transform:translateX(-50%);z-index:4;width:76px;height:72px;display:grid;place-items:end center}
+.tb-barrel{position:absolute;left:50%;bottom:40px;width:16px;height:44px;margin-left:-8px;border-radius:8px 8px 4px 4px;transform-origin:50% 100%;
+  background:linear-gradient(90deg,#3A3360,#8C83C9 45%,#3A3360);box-shadow:0 0 0 2px rgba(255,255,255,.25)}
+.tb-pilot{position:relative;width:56px;height:56px;border-radius:50%;overflow:hidden;display:grid;place-items:center;
+  background:radial-gradient(circle at 40% 35%,#FFE7A6,#F0B429 60%,#B47C0B);box-shadow:0 0 0 3px #2A2350,0 6px 16px rgba(0,0,0,.45)}
+.tb-pilot img,.tb-pilot svg{width:100%;height:100%;object-fit:cover}
+.tb-scene.tb-danger{animation:sgTbShake .28s linear infinite}
+.tb-scene.tb-danger::after{content:'';position:absolute;inset:0;z-index:5;pointer-events:none;box-shadow:inset 0 0 60px 6px rgba(214,69,61,.55);animation:sgTbAlarm .55s ease-in-out infinite}
+.tb-scene.breach{animation:sgBreach .5s}
+@keyframes sgTbAlarm{0%,100%{opacity:.4}50%{opacity:.95}}
+@keyframes sgTbShake{0%,100%{transform:translateX(0)}25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+@keyframes sgBreach{0%,60%{box-shadow:inset 0 0 0 4px #E5484D}100%{box-shadow:none}}
+/* the controls are the word being typed (and Fire on a desktop) above the keys; the clue rides
+   the top of the scene, so a phone's controls stay inside the bottom 38% */
+.tb-entry{width:min(100%,560px);display:grid;grid-template-columns:96px minmax(0,1fr) 96px;gap:8px;align-items:center}
+.tb-entry.nofire{grid-template-columns:44px minmax(0,1fr) 44px}
+.tb-entry .tb-say{width:100%}
+.tb-clue{position:absolute;left:8px;right:8px;top:8px;z-index:2;display:flex;align-items:center;gap:8px;min-width:0;min-height:40px;padding:4px 12px;border-radius:12px;background:rgba(20,14,40,.66);color:#FFF6E0}
+.tb-clue:has(.tb-mean:empty){background:none}
+.tb-clue .sg-cardmean{color:#FFF6E0;font-size:13px;line-height:1.35;margin:0;max-width:none;text-align:left;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.tb-mean{min-width:0}
+.tb-say{flex:none;width:44px;height:44px;border-radius:12px;border:0;background:var(--honey,#F0B429);color:#2B2117;display:grid;place-items:center;cursor:pointer}
+.tb-typed{display:flex;gap:4px;justify-content:center;flex-wrap:wrap;min-height:44px;align-items:center;padding:4px 8px;border-radius:12px;background:rgba(20,14,40,.66)}
+.tb-typed .sg-slot{width:24px;height:30px;font-size:18px;line-height:30px;color:#FFF6E0}
+.tb-fire{min-height:44px;padding:0 12px}
+.tb-keys{width:100%;display:flex;justify-content:center}
+.tb-keys:empty{display:none}
+@media (prefers-reduced-motion:reduce){ .tb-scene.tb-danger,.tb-glitch,.tb-foe.on::before{animation:none} .tb-reg{transition:none} }
+
+/* Long Sky v3: pot progress bar with the gate at the end */
+.sg-flyprog{position:relative;flex:1;min-width:70px;max-width:180px;height:12px;border-radius:99px;background:rgba(255,255,255,.25);border:1px solid rgba(255,255,255,.4);overflow:visible}
+.sg-flyprog i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,#FFE28A,#F0B429);width:0;transition:width .5s}
+.sg-flyprog b{position:absolute;right:-7px;top:-7px;font-size:15px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.4))}
+
+/* ===== Bee Grand Prix v2: readable light HUD + live position bar + held power-up ===== */
+.sg-racehud{background:rgba(255,255,255,.92);border:1px solid rgba(0,0,0,.08);border-radius:14px;padding:8px 12px;margin:0 auto 8px;max-width:1280px;box-shadow:0 3px 10px rgba(20,15,40,.15);backdrop-filter:blur(6px)}
+.sg-rh-row{display:flex;align-items:center;gap:12px}
+.sg-rh-place{font:800 20px 'Fraunces',serif;color:#241E33;white-space:nowrap}
+.sg-rh-place i{font:700 13px var(--body,'Hanken Grotesk',sans-serif);color:#8A7F70;font-style:normal}
+.sg-rh-spd{font:800 13px 'Sono',monospace;color:#5C5140;white-space:nowrap;min-width:64px;text-align:right}
+.sg-posbar{position:relative;flex:1;height:26px;min-width:120px}
+.sg-pb-road{position:absolute;left:0;right:14px;top:50%;height:8px;transform:translateY(-50%);border-radius:99px;background:linear-gradient(90deg,#E8E2D4,#D8D0BE);border:1px solid rgba(0,0,0,.1)}
+.sg-pb-flag{position:absolute;right:-4px;top:50%;transform:translateY(-50%);font-size:16px}
+.sg-pb-dot{position:absolute;top:50%;transform:translate(-50%,-50%);width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.3);transition:left .3s linear}
+.sg-pb-dot.me{width:26px;height:26px;font-size:15px;background:#FFD34D;border:3px solid #fff;box-shadow:0 0 0 2px #F0B429,0 2px 6px rgba(0,0,0,.35);z-index:2;overflow:hidden}
+.sg-pb-av{width:100%;height:100%;display:grid;place-items:center}
+.sg-pb-av svg,.sg-pb-av img{width:24px;height:24px;object-fit:cover;border-radius:50%}
+.sg-hold{position:absolute;right:10px;top:10px;z-index:5;width:58px;height:58px;border-radius:16px;background:rgba(255,255,255,.92);border:2px solid rgba(0,0,0,.12);box-shadow:0 3px 10px rgba(20,15,40,.25);display:grid;place-items:center;padding:7px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.sg-hold svg{width:100%;height:100%}
+.sg-hold-empty{font:800 24px 'Fraunces',serif;color:#C9C0AE}
+.sg-hold.ready{border-color:#F0B429;animation:sgHoldPulse 1.2s ease-in-out infinite}
+@keyframes sgHoldPulse{50%{box-shadow:0 0 0 6px rgba(240,180,41,.25),0 3px 10px rgba(20,15,40,.25)}}
+.sg-rh-lap{font:800 13px var(--body,'Hanken Grotesk',sans-serif);color:#5C5140;background:rgba(240,180,41,.18);border:1px solid rgba(240,180,41,.45);border-radius:99px;padding:3px 10px;white-space:nowrap}
+
+/* ===== Evolution system — chip in the HUD, "Evolved!" toast, endpoint finish button ===== */
+.sg-evochip{display:inline-flex;align-items:center;gap:5px;font:800 13px var(--body,'Hanken Grotesk',sans-serif);color:#2E6E2C;background:rgba(120,200,120,.22);border:1px solid rgba(120,200,120,.5);border-radius:999px;padding:3px 11px;white-space:nowrap}
+.sg-evochip b{font-weight:800}
+.sg-evochip.pop{animation:sgEvoPop .5s cubic-bezier(.2,1.6,.4,1)}
+@keyframes sgEvoPop{0%{transform:scale(.6);opacity:.4}100%{transform:scale(1);opacity:1}}
+.sg-evotoast{position:absolute;left:50%;top:22%;transform:translateX(-50%);z-index:30;display:grid;justify-items:center;gap:2px;background:rgba(20,15,38,.82);color:#fff;border-radius:16px;padding:12px 22px;box-shadow:0 12px 40px rgba(0,0,0,.4);animation:sgEvoToast 1.7s ease both;pointer-events:none}
+.sg-evotoast-ic{font-size:38px;line-height:1}
+.sg-evotoast b{font:800 13px 'Fraunces',serif;color:#FFD98A;letter-spacing:.06em}
+.sg-evotoast i{font:700 16px var(--body,'Hanken Grotesk',sans-serif);font-style:normal}
+@keyframes sgEvoToast{0%{transform:translateX(-50%) scale(.5) translateY(10px);opacity:0}15%{transform:translateX(-50%) scale(1.08) translateY(0);opacity:1}80%{transform:translateX(-50%) scale(1);opacity:1}100%{transform:translateX(-50%) scale(.95) translateY(-8px);opacity:0}}
+.sg-finishbtn{position:absolute;right:12px;bottom:12px;z-index:25;font:800 14px var(--body,'Hanken Grotesk',sans-serif);color:#241E33;background:linear-gradient(135deg,#FFD24D,#F0A93C);border:none;border-radius:999px;padding:11px 20px;cursor:pointer;box-shadow:0 5px 16px rgba(240,169,60,.55);animation:sgEvoPop .5s cubic-bezier(.2,1.6,.4,1)}
+
+/* ---- chapter hardness picker (4 levels) ---- */
+.sg-diffpick{max-width:560px;margin:0 auto;text-align:center;padding:8px 6px}
+.sg-diffpick h3{font-family:var(--display,serif);font-weight:800;font-size:26px;margin:6px 0 6px;color:var(--ink,#2B2117)}
+.sg-diffpick>p{font-size:14px;color:var(--muted,#7A6E5C);line-height:1.5;margin:0 auto 18px;max-width:44ch}
+.sg-diffgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(max-width:520px){.sg-diffgrid{grid-template-columns:1fr}}
+.sg-diff{display:flex;flex-direction:column;align-items:center;gap:3px;background:var(--panel,#fff);border:2px solid var(--line,#EADFC8);border-radius:16px;padding:16px 12px 14px;cursor:pointer;transition:transform .12s ease,border-color .12s ease,box-shadow .12s ease}
+.sg-diff:hover,.sg-diff:focus{transform:translateY(-3px);border-color:var(--honey,#F0B429);box-shadow:0 8px 22px rgba(200,150,30,.22);outline:none}
+.sg-diff-stars{font-size:19px;letter-spacing:1px;color:#F0B429;line-height:1}
+.sg-diff-stars i{color:#D9C79A;font-style:normal}
+.sg-diff b{font-family:var(--display,serif);font-weight:800;font-size:18px;color:var(--ink,#2B2117);margin-top:4px}
+.sg-diff-sub{font-size:12px;color:var(--muted,#7A6E5C);font-weight:600}
+.sg-diff-tag{margin-top:6px;font-size:11px;font-weight:800;letter-spacing:.03em;padding:3px 10px;border-radius:999px;background:var(--chip,#FBEFCF);color:var(--honey-deep,#8A5B00)}
+.sg-diff.cleared{border-color:#7ED9A6}
+.sg-diff.cleared .sg-diff-tag{background:#E4F7EC;color:#1F8A52}
+.sg-diff-back{margin:18px auto 4px;display:block;background:none;border:0;color:var(--muted,#7A6E5C);font-weight:700;font-size:13px;cursor:pointer}
+
+/* ---- The saga is a fixed-light stage ----------------------------------------------------
+   Every panel, plate, hex and card in Bizzy & the Great Unspelling is drawn on parchment and
+   stays parchment in Dusk — the artwork does not have a night variant. But the ink was still
+   following the app palette, so in Dusk it flipped to white and vanished on its own light
+   background. Re-pin the light tokens on the overlay and they cascade to everything inside:
+   elements that name var(--text)/var(--ink) get dark ink back, and bare <b>/<i>/<p> inherit
+   the dark `color` set here instead of the white one from <body>. */
+[data-mode="dusk"] .sg-overlay{
+  --tint:#F0EDF8; --tint-deep:#E4E0F0; --paper:#FFFFFF; --line:#E9E5F0;
+  --ink:#241E33; --muted:#6A6478; --text:#241E33;
+  --bg:#FBF7EC; --bg1:#F0EDF8; --bg2:#FFFFFF; --bg3:#E4E0F0;
+  --panel:#FFFFFF; --honey:#F0B429; --honey-d:#B8860B;
+  --surface:rgb(36 30 51 / .04); --surface2:rgb(36 30 51 / .07);
+  --treasure-tint:#FFF3D6; --treasure-deep:#8A5B00;
+  --mastered-tint:#E4F3EA; --fix-tint:#FBE7E7;
+  color:#241E33;
+}
+/* the word card is portalled to <body>, so it needs the same pinning on its own */
+[data-mode="dusk"] #sg-card{
+  --paper:#FFFFFF; --panel:#FFFFFF; --line:#E9E5F0; --ink:#241E33; --muted:#6A6478; --text:#241E33;
+  --surface2:rgb(36 30 51 / .07); --honey:#F0B429;
+  color:#241E33;
+}
+
+/* ================= the saga's painted boards =================
+   The chapter select was a stack of rectangular buttons. It is now the World
+   Atlas treatment: an act picker of painted cards, then one bird's-eye board per
+   act with the chapters walked along the road the painter drew. */
+.sg-picker{max-width:1080px;margin:0 auto}
+.sg-pickhead{text-align:center;margin:2px 0 20px}
+.sg-pickhead h2{font:800 30px 'Fraunces',serif;margin:0;color:var(--ink,#241E33)}
+.sg-pickhead p{margin:5px 0 0;font:600 13.5px var(--body,'Hanken Grotesk',sans-serif);color:var(--muted,#7A6E5C)}
+.sg-actgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.sg-actcard{display:flex;flex-direction:column;text-align:left;padding:0;border:0;border-radius:20px;overflow:hidden;
+  background:var(--panel,#fff);box-shadow:0 0 0 1px rgba(40,28,80,.10),0 10px 26px rgba(30,20,60,.16);
+  cursor:pointer;transition:transform .18s ease,box-shadow .18s ease}
+.sg-actcard:hover{transform:translateY(-4px);box-shadow:0 0 0 1px rgba(40,28,80,.12),0 18px 36px rgba(30,20,60,.26)}
+.sg-actcard.locked{cursor:default;filter:grayscale(.75) brightness(.94);opacity:.62}
+.sg-actcard.locked:hover{transform:none}
+.sg-actcard.here{box-shadow:0 0 0 3px #F0B429,0 12px 30px rgba(30,20,60,.24)}
+.sg-actcard-art{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#241E33}
+.sg-actcard-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.sg-actcard-art:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,10,34,.30) 0%,rgba(16,10,34,0) 46%,rgba(16,10,34,.44) 100%)}
+.sg-actcard-lock{position:absolute;inset:0;z-index:2;display:grid;place-items:center;font-size:30px;background:rgba(16,10,34,.34)}
+.sg-actcard-here{position:absolute;top:9px;left:10px;z-index:2;font:800 10px var(--body,'Hanken Grotesk',sans-serif);letter-spacing:.12em;
+  text-transform:uppercase;color:#3A2504;background:linear-gradient(160deg,#FFE49B,#E8A81C);border-radius:99px;padding:3px 10px}
+.sg-actcard-in{display:flex;flex-direction:column;gap:4px;padding:12px 15px 14px;flex:1}
+.sg-actcard-in .sg-actkick{font:800 10px var(--body,'Hanken Grotesk',sans-serif);letter-spacing:.18em;color:var(--honey-d,#B8860B)}
+.sg-actcard-in b{font:800 18px 'Fraunces',serif;line-height:1.12;color:var(--ink,#241E33)}
+.sg-actcard-in i{font:400 12.5px/1.42 var(--body,'Hanken Grotesk',sans-serif);font-style:normal;color:var(--muted,#7A6E5C)}
+.sg-actbar{display:block;height:5px;border-radius:99px;background:rgba(120,100,170,.18);overflow:hidden;margin-top:6px}
+.sg-actbar s{display:block;height:100%;border-radius:99px;text-decoration:none;background:linear-gradient(90deg,#8B6BD6,#F0B429)}
+.sg-actmeta{display:flex;align-items:center;gap:7px;margin-top:2px}
+.sg-actmeta em{font:700 11.5px var(--body,'Hanken Grotesk',sans-serif);font-style:normal;color:var(--muted,#7A6E5C)}
+
+/* ---- the board ---- */
+.sg-boardwrap{max-width:1080px;margin:0 auto}
+.sg-boardtop{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.sg-tolink{background:rgba(120,100,170,.12);border:1px solid rgba(120,100,170,.24);color:var(--ink,#241E33);
+  border-radius:99px;padding:7px 14px;font:800 13px var(--body,'Hanken Grotesk',sans-serif);cursor:pointer;min-height:36px}
+.sg-tolink:hover{background:rgba(120,100,170,.22)}
+.sg-boardkick{font:800 17px 'Fraunces',serif;color:var(--ink,#241E33)}
+.sg-boardcount{margin-left:auto;font:800 12px var(--body,'Hanken Grotesk',sans-serif);color:#8A5B00;
+  background:rgba(240,180,41,.16);border:1px solid rgba(240,180,41,.34);border-radius:99px;padding:5px 12px}
+.sg-pan{border-radius:22px;overflow:hidden;box-shadow:0 0 0 1px rgba(40,28,80,.12),0 14px 32px rgba(26,18,54,.22)}
+.sg-board{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;width:100%}
+.sg-boardart{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block}
+/* the road, stroked over the painting so the walk is visible */
+.sg-road{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.sg-road path{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.sg-road-b{stroke:rgba(20,12,40,.34);stroke-width:9}
+.sg-road-f{stroke:rgba(255,247,224,.60);stroke-width:4;stroke-dasharray:2 7}
+/* chapter medallions: HTML pins over the painting, so they keep a real size at
+   every board width instead of scaling with the picture */
+.sg-pin{position:absolute;transform:translate(-50%,-50%);z-index:var(--pz,3);background:none;border:0;padding:0;
+  cursor:pointer;line-height:0;transition:transform .16s ease}
+.sg-pin:hover:not([disabled]),.sg-pin:focus-visible{transform:translate(-50%,-50%) scale(1.12);z-index:8}
+.sg-pin[disabled]{cursor:default}
+.sg-pind{display:grid;place-items:center;border-radius:50%;border:2.5px solid rgba(255,251,239,.92);
+  font:800 15px 'Fraunces',serif;line-height:1;box-shadow:0 4px 12px rgba(10,6,26,.48)}
+.sg-pin.now .sg-pind{border-width:3px;border-color:#F0B429;animation:sg-pulse 2.4s ease-in-out infinite}
+.sg-pin.on .sg-pind{box-shadow:0 0 0 3px #F0B429,0 6px 16px rgba(10,6,26,.55)}
+.sg-pin.locked .sg-pind{border-color:rgba(255,251,239,.55);box-shadow:0 3px 9px rgba(10,6,26,.35)}
+.sg-pin.boss .sg-pind{border-color:#E0553C;box-shadow:0 0 0 4px rgba(224,85,60,.22),0 5px 14px rgba(10,6,26,.5)}
+.sg-pin.finale .sg-pind{border-color:#8B6BD6;box-shadow:0 0 0 4px rgba(139,107,214,.26),0 5px 14px rgba(10,6,26,.5)}
+@keyframes sg-pulse{0%,100%{box-shadow:0 0 0 0 rgba(240,180,41,.55),0 4px 12px rgba(10,6,26,.48)}
+  50%{box-shadow:0 0 0 9px rgba(240,180,41,0),0 4px 12px rgba(10,6,26,.48)}}
+.sg-pinstars{position:absolute;left:50%;bottom:-14px;transform:translateX(-50%);white-space:nowrap;
+  font-size:9px;line-height:1;color:#FFD24D;text-shadow:0 1px 3px rgba(8,5,22,.85);pointer-events:none}
+.sg-rider{position:absolute;left:50%;top:-7px;transform:translate(-50%,-100%);width:34px;height:36px;display:block;
+  pointer-events:none;filter:drop-shadow(0 3px 6px rgba(8,5,22,.5));animation:sg-bob 2.8s ease-in-out infinite}
+@keyframes sg-bob{0%,100%{transform:translate(-50%,-100%) translateY(0)}50%{transform:translate(-50%,-100%) translateY(-5px)}}
+/* the chapter card under the board */
+.sg-chcard{display:flex;gap:14px;align-items:stretch;margin-top:14px;border-radius:18px;overflow:hidden;
+  background:var(--panel,#fff);box-shadow:0 0 0 1px rgba(40,28,80,.10),0 8px 20px rgba(30,20,60,.14)}
+.sg-chcard.locked{opacity:.72}
+.sg-chcard-art{position:relative;flex:0 0 150px;overflow:hidden;background:#241E33}
+.sg-chcard-art .sg-plate{position:absolute;inset:0;width:100%;height:100%}
+.sg-chcard-in{display:flex;flex-direction:column;gap:5px;justify-content:center;padding:14px 16px;flex:1;min-width:0}
+.sg-chkick{font:800 10px var(--body,'Hanken Grotesk',sans-serif);letter-spacing:.16em;text-transform:uppercase;color:var(--honey-d,#B8860B)}
+.sg-chcard-in b{font:800 20px 'Fraunces',serif;line-height:1.14;color:var(--ink,#241E33)}
+.sg-chgo{margin-top:5px}
+.sg-chgo em{font:600 13px var(--body,'Hanken Grotesk',sans-serif);font-style:normal;color:var(--muted,#7A6E5C)}
+.sg-play{min-height:44px;padding:11px 22px;border:0;border-radius:99px;cursor:pointer;
+  font:800 15px 'Fraunces',serif;color:#3A2504;background:linear-gradient(160deg,#FFE49B,#E8A81C);
+  box-shadow:0 6px 16px rgba(240,180,41,.34);transition:transform .15s ease}
+.sg-play:hover{transform:translateY(-2px)}
+@media (max-width:640px){
+  .sg-actgrid{grid-template-columns:1fr}
+  .sg-pickhead h2{font-size:24px}
+  .sg-board{aspect-ratio:4/3}
+  .sg-pind{width:30px !important;height:30px !important;font-size:13px;border-width:2px}
+  .sg-pin.now .sg-pind{width:36px !important;height:36px !important}
+  .sg-rider{width:26px;height:28px;top:-4px}
+  .sg-chcard{flex-direction:column}
+  .sg-chcard-art{flex:0 0 108px}
+  .sg-boardkick{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  .sg-pin.now .sg-pind,.sg-rider{animation:none}
+}
+
+/* ---- the act's painting behind the dialogue, the difficulty dial and the round ----
+   One art language from the board to the round: the child walks a painted map
+   and then plays inside the same painting, rather than stepping from an oil
+   painting onto a flat vector plate. */
+.sg-actbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:0}
+.sg-actbg.sg-grey{filter:saturate(.14) brightness(.92)}
+.sg-actbg-scrim{position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(18,11,36,.42) 0%,rgba(18,11,36,.20) 40%,rgba(18,11,36,.62) 100%)}
+.sg-scene-bg .sg-actbg-scrim{background:linear-gradient(180deg,rgba(18,11,36,.24) 0%,rgba(18,11,36,0) 40%,rgba(18,11,36,.52) 100%)}
+.sg-gameframe > .sg-actbg,.sg-gameframe > .sg-actbg-scrim{border-radius:18px}
+/* the difficulty dial now sits on the painting rather than on the page */
+.sg-diffpick{position:relative;max-width:none;padding:0;border-radius:20px;overflow:hidden;
+  box-shadow:0 10px 30px rgba(20,15,38,.28)}
+.sg-diffpick-in{position:relative;z-index:1;max-width:620px;margin:0 auto;text-align:center;padding:30px 18px 26px;color:#FFF6E4}
+.sg-diffkick{display:block;font:800 10px var(--body,'Hanken Grotesk',sans-serif);letter-spacing:.2em;text-transform:uppercase;color:#FFD24D}
+.sg-diffpick-in h3{margin:4px 0 8px;font:800 26px 'Fraunces',serif;color:#FFF6E4;text-shadow:0 2px 12px rgba(10,6,26,.7)}
+.sg-diffpick-in p{margin:0 auto 18px;max-width:52ch;font:500 13.5px/1.5 var(--body,'Hanken Grotesk',sans-serif);color:#E4DAF4;
+  text-shadow:0 1px 8px rgba(10,6,26,.7)}
+.sg-diffpick-in p b{color:#FFD24D}
+.sg-diffpick-in .sg-diff-back{margin-top:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);
+  color:#FFF6E4;border-radius:99px;padding:9px 18px;font:800 13px var(--body,'Hanken Grotesk',sans-serif);cursor:pointer;min-height:40px}
+.sg-diffpick-in .sg-diff-back:hover{background:rgba(255,255,255,.22)}
+
+/* ==========================================================================
+   SGUI — the screens around the game. Shared by every engine so a fix to how a
+   result reads fixes it everywhere, instead of in the one engine that grew its
+   own copy. Tokens only: these sit on world plates that range from a bright
+   meadow to a night sky, so nothing here may assume a light ground.
+   ========================================================================== */
+.sg-rstars{display:flex;gap:6px;justify-content:center;margin:2px 0 6px}
+.sg-rstar{opacity:0;transform:scale(.4) rotate(-22deg);animation:sg-star-pop .42s cubic-bezier(.2,1.5,.4,1) forwards}
+@keyframes sg-star-pop{to{opacity:1;transform:none}}
+.sg-rstar.won{filter:drop-shadow(0 2px 5px rgba(240,180,41,.5))}
+
+/* the draining ring: shape first, number second, red and pulsing at the end */
+.sg-ring{display:block}
+.sg-ss-timer{position:relative;display:grid;place-items:center;width:62px;height:62px;margin:0 auto 2px;color:var(--text,#2B2117)}
+.sg-ring-n{position:absolute;font:800 20px/1 var(--display,serif);font-variant-numeric:tabular-nums;color:var(--text,#2B2117)}
+.sg-ring-n.hot{color:#E8458C}
+.sg-ring.hot{animation:sg-ring-pulse .85s ease-in-out infinite}
+@keyframes sg-ring-pulse{50%{transform:scale(1.07)}}
+
+/* the result screen's word list — the thing none of these games used to show */
+.sg-end-h{font:800 24px/1.15 var(--display,serif);margin-bottom:2px;text-wrap:balance}
+.sg-end-score{font:800 30px/1 var(--display,serif);font-variant-numeric:tabular-nums;margin:2px 0 10px}
+.sg-end-score span{font:600 12px/1 var(--sans,inherit);letter-spacing:.09em;text-transform:uppercase;
+  color:var(--muted,#7A6E5C);margin-left:7px}
+.sg-wordsum{width:100%;max-width:380px;margin:0 auto 12px}
+.sg-wordsum-h{font:700 12px/1 var(--sans,inherit);letter-spacing:.06em;text-transform:uppercase;
+  color:var(--muted,#7A6E5C);margin-bottom:7px}
+.sg-wordrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.sg-wchip{font:600 13px/1 var(--mono,ui-monospace,monospace);padding:6px 10px;border-radius:8px;
+  border:1px solid var(--line,#EADFC8);background:var(--panel,#fff);color:var(--text,#2B2117);cursor:pointer}
+.sg-wchip.ok{border-color:#2FB39E;background:color-mix(in srgb,#2FB39E 13%,transparent)}
+.sg-wchip.no{border-color:#E8458C;background:color-mix(in srgb,#E8458C 13%,transparent);
+  text-decoration:line-through;text-decoration-color:#E8458C}
+.sg-wchip:hover{border-color:var(--honey,#F0B429)}
+.sg-end-btns{max-width:340px;margin:0 auto}
+
+/* ===== THE ENGINE KIT (saga2.js, games spec §1.5 · §1.6 · §4.0 · §5.0) ===== */
+/* THE STAGE: fixed between the shell bar and the tab bar (stageFit writes top/bottom in #root's
+   own pixels), the painted plate edge to edge, rows auto 1fr auto. */
+.sb-stage{position:fixed;left:0;right:0;top:64px;bottom:0;z-index:5;display:grid;grid-template-rows:auto minmax(0,1fr) auto;
+  container-type:size;container-name:sgstage;overflow:hidden;color:var(--text);
+  background:var(--sg-plate-d,none) center/cover no-repeat,linear-gradient(180deg,var(--tint,#FFF4DC),var(--bg2,#FBE7BE));
+  --sg-gut:clamp(10px,2.4cqw,28px)}
+:root[data-mode="dusk"] .sb-stage{background-image:var(--sg-plate-n,none),linear-gradient(180deg,var(--tint-deep,#251F42),var(--tint,#2E2750))}
+/* every plate wears the kit's paper grain (under every panel): a compressed painting's calm centre is
+   smooth enough to read as one flat colour, and on a phone the crop enlarges it — the grain is the
+   gouache paper the plates are painted to look like, and no region of a stage is a flat fill (T14).
+   Mock Bee found it first (.mb-stage); it is the default now. Reduced motion: it never moves anyway. */
+.sb-stage::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.7;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .4 0 0 0 0 .2 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E")}
+/* a stage owns the screen: nothing under it scrolls, and the shell's own padding is not a page.
+   ON AN IPHONE THE BODY CUTS THE STAGE (owner, 25 Dec 2026: "no game is loading" — a blank screen with 4px of the game on top). The stage is
+   position:fixed, but WebKit paints it inside #root's own layer, and a body with overflow:hidden clips that layer to the body's box — which is
+   4px tall here, since everything in it but the stage is taken away. So only the ROOT hides its overflow (that one is the window's, and holds the
+   page still), and the body is never shorter than the window. Chromium does neither, so no picture taken there can show it: tools/webkit-shot.py
+   draws a page in the iPhone's engine. Guard: tests/stage-uncut.cjs. */
+:root.sb-stage-on{overflow:hidden;overscroll-behavior:none}
+:root.sb-stage-on body{min-height:100dvh;overscroll-behavior:none}
+/* the world's animated decoration is entirely covered by a stage or a game overlay, and under a
+   4x CPU throttle it was what made the frames 50-150ms instead of 16.7ms: switch it off there */
+:root.sb-stage-on .w4-bg{display:none}
+body:has(>.arc-play) .w4-bg,body:has(>.bz-play) .w4-bg{display:none}   /* its own rule: a browser without :has drops only this one */
+:root.sb-stage-on .sb-content{min-height:0}
+/* #root's first child is min-height:100dvh INSIDE #root's 1.09 zoom — 9% taller than the window,
+   so every screen scrolled ~70px; under a stage the shell is only a header, so let it be short */
+:root.sb-stage-on #root div[style*="min-height:100dvh"]{min-height:0!important}
+:root.sb-stage-on .sb-content{padding-bottom:0!important}
+.sg-panel,.sg-st-title,:is(.sb-stage,.arc-play,.arc-menu)[data-look]{--sg-grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .4 0 0 0 0 .2 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E")}
+.sg-panel{background:var(--sg-grain),color-mix(in srgb,var(--paper,#fff) 84%,transparent);-webkit-backdrop-filter:blur(8px) saturate(1.1);backdrop-filter:blur(8px) saturate(1.1);
+  border:1px solid color-mix(in srgb,var(--line,#E9E5F0) 70%,transparent);border-radius:16px;box-shadow:0 6px 22px rgba(40,24,6,.12)}
+/* HUD: equal-width stats mirrored round a centred title */
+.sg-st-hud{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;padding:10px var(--sg-gut) 6px}
+.sg-st-side{display:flex;min-width:0}
+.sg-st-side.l{justify-content:flex-start}.sg-st-side.r{justify-content:flex-end}
+.sg-st-stat{width:min(100%,232px);min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;font-weight:800;font-size:13px;line-height:1.15}
+.sg-st-side.r .sg-st-stat{flex-direction:row-reverse;text-align:right}
+.sg-st-ic{flex:none;display:grid;place-items:center;color:var(--treasure-deep,#8A5B00)}
+:root[data-mode="dusk"] .sg-st-ic{color:var(--treasure,#F0B429)}
+.sg-st-n{font-family:var(--display);font-size:18px;font-variant-numeric:tabular-nums}
+.sg-st-t{min-width:0;font-size:11.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis}
+.sg-st-c{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;max-width:44cqw;text-align:center}
+.sg-st-title{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(18px,3.4cqw,26px);line-height:1.1;padding:7px 16px;border-radius:14px;
+  background:var(--sg-grain),color-mix(in srgb,var(--paper,#fff) 84%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* PLAY: content centred on the vertical axis; desktop a centred 4:3 region with the plate behind */
+.sg-st-play{min-height:0;display:grid;place-items:center;padding:6px var(--sg-gut);container-type:size;container-name:sgplay}
+.sg-st-region{position:relative;width:min(100cqw,133.333cqh);height:min(100cqh,75cqw);display:grid;place-items:center;min-height:0}
+.sb-stage.free .sg-st-region{width:100%;height:100%;place-items:stretch}
+.sg-st-ctl{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px;padding:6px var(--sg-gut) 10px}
+.sg-st-ctl:empty{display:none}
+@container sgstage (max-width:640px){
+  .sg-st-region{width:100%;height:100%}
+  .sg-st-ctl{max-height:38cqh}
+  .sg-st-hud{gap:6px}
+  .sg-st-stat{width:auto;min-width:64px;padding:5px 10px;gap:5px;justify-content:center}
+  .sg-st-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .sg-st-c{max-width:62cqw}
+  .sg-st-title{font-size:18px;padding:7px 12px}
+}
+@media (prefers-reduced-motion:reduce){ .sb-stage,.sb-stage *{animation:none!important;transition:none!important} }
+:root[data-motion="off"] .sb-stage,:root[data-motion="off"] .sb-stage *{animation:none!important;transition:none!important}
+.sg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* JUICE (road to 4.5, P3.14): ONE answer at a time — a question card turns in, a right pick pops, a miss gives one
+   calm shake, a finished round lifts in. Never a run: no meter, no count, nothing that grows with answers in a row.
+   A game puts a class on only in the render straight after the moment (so a redraw never replays it), and both
+   Reduce motion settings take every one of them away (the .sb-stage rules above, and these for off-stage hosts). */
+@keyframes sg-fx-in{from{opacity:.2;transform:perspective(900px) rotateX(-16deg) translateY(8px)}to{opacity:1;transform:none}}
+@keyframes sg-fx-pop{0%{transform:scale(1)}40%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes sg-fx-shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-5px)}45%{transform:translateX(4px)}70%{transform:translateX(-2px)}}
+@keyframes sg-fx-done{0%{transform:scale(.94);opacity:.3}65%{transform:scale(1.02);opacity:1}100%{transform:none;opacity:1}}
+.sg-fx-in{animation:sg-fx-in .34s cubic-bezier(.2,.8,.2,1) both;transform-origin:50% 0}
+.sg-fx-pop{animation:sg-fx-pop .36s ease-out both}
+.sg-fx-shake{animation:sg-fx-shake .4s ease-in-out both}
+.sg-fx-done{animation:sg-fx-done .5s cubic-bezier(.2,.8,.2,1) both}
+@media (prefers-reduced-motion:reduce){.sg-fx-in,.sg-fx-pop,.sg-fx-shake,.sg-fx-done{animation:none!important}}
+:root[data-motion="off"] .sg-fx-in,:root[data-motion="off"] .sg-fx-pop,:root[data-motion="off"] .sg-fx-shake,:root[data-motion="off"] .sg-fx-done{animation:none!important}
+/* P3.8: a screen the child asked for fades in (app3 _screenTop). Opacity only — a transform here would become the
+   containing block of the kit's fixed stage and move it */
+@keyframes sb-enter{from{opacity:.5}to{opacity:1}}
+.sb-content.sb-enter{animation:sb-enter .16s ease-out}
+@media (prefers-reduced-motion:reduce){.sb-content.sb-enter{animation:none!important}}
+:root[data-motion="off"] .sb-content.sb-enter{animation:none!important}
+
+/* THE HUB: a symmetric grid of mode tiles — three across, two on a phone, a short row centred */
+.sg-hub .sg-st-play{place-items:stretch}
+.sg-hub-grid{--cols:3;--gap:clamp(10px,1.8cqw,18px);display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:var(--gap);
+  width:min(100%,980px);height:100%;margin:0 auto;overflow-y:auto;overscroll-behavior:contain;padding:2px}
+.sg-hub-grid.n4{--cols:2}
+.sg-hub-tile{position:relative;box-sizing:border-box;width:calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols));
+  height:calc((100% - (var(--rd,2) - 1) * var(--gap)) / var(--rd,2));max-height:260px;
+  display:flex;flex-direction:column;border-radius:18px;overflow:hidden;min-height:0}
+.sg-hub-go{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:12px 12px 4px;
+  background:transparent;border:0;color:inherit;text-align:center;cursor:pointer;font:inherit}
+.sg-hub-go::after{content:"";position:absolute;inset:0;border-radius:18px}
+.sg-hub-go:focus-visible{outline:none}
+.sg-hub-go:focus-visible::after{box-shadow:inset 0 0 0 3px var(--accent)}
+.sg-hub-tile:hover{box-shadow:0 10px 28px rgba(40,24,6,.2)}
+.sg-hub-art{width:min(100%,clamp(44px,14cqh,112px));aspect-ratio:1;display:grid;place-items:center;border-radius:16px;overflow:hidden;flex:none;
+  background:color-mix(in srgb,var(--treasure,#F0B429) 16%,transparent)}
+.sg-hub-art>img,.sg-hub-art>svg{width:100%;height:100%;object-fit:cover;display:block}
+.sg-hub-art.none{background:none}
+.sg-hub-name{font-family:var(--display);font-weight:800;font-size:16px;line-height:1.15;display:inline-flex;align-items:center;gap:6px}
+.sg-hub-new{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent);flex:none}
+.sg-hub-promise{font-size:12.5px;line-height:1.35;color:var(--muted);max-width:30ch;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sg-hub-meta{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 8px;padding:4px 10px 12px;font-size:12px;font-weight:700;color:var(--muted)}
+.sg-hub-lvl{padding:4px 10px;border-radius:999px;background:var(--chip);color:var(--accent);font-weight:800}
+.sg-hub-lastmark{position:absolute;z-index:2;pointer-events:none;top:8px;right:8px;padding:2px 8px;border-radius:999px;font-size:10.5px;background:var(--chip);border:1.5px dashed color-mix(in srgb,var(--accent) 60%,transparent);color:var(--accent);font-weight:800}
+.sg-hub-tile.last{box-shadow:0 0 0 2.5px color-mix(in srgb,var(--accent) 55%,transparent),0 6px 22px rgba(40,24,6,.12)}
+/* On a phone a tile's share of the grid is its FLOOR, never its ceiling (P0.17): Word Lore's seven modes
+   make four rows, a quarter of a phone's play area is ~140px, and a tile held to exactly that clipped its
+   promise under the level chip ("Word to meaning, an…" cut mid-line). Now a tile grows to hold its words,
+   the art steps down as the rows go up so four rows still fit a 390×844 phone, and if a text size or a
+   short screen needs more, the grid scrolls (`safe` keeps the first row reachable) — words are never cut.
+   Guard: tests/mobile-layout.cjs (every hub, every tile's name, promise and chip inside its own tile). */
+@container sgstage (max-width:640px){
+  .sg-hub-grid{--cols:2;align-content:safe center}
+  .sg-hub-tile{height:auto;max-height:none;min-height:calc((100% - (var(--rp,3) - 1) * var(--gap)) / var(--rp,3))}
+  .sg-hub-go{flex:1 0 auto}
+  .sg-hub-art{width:clamp(30px,calc(20cqh / var(--rp,3)),64px);border-radius:12px}
+  .sg-hub-meta{padding:2px 6px 8px;font-size:11px}
+  .sg-hub-name{font-size:14.5px}
+  .sg-hub-promise{font-size:11.5px}
+  .sg-hub-go{padding:8px 8px 2px;gap:3px}
+  /* an odd tile out takes the whole last row: "Against the Clock" stays one line and the row one tile tall */
+  .sg-hub-grid:is(.n3,.n5,.n7,.n9) .sg-hub-tile:last-child{width:100%}
+}
+
+/* THE MISS CARD: the letters, the word again, the note for THIS error, Continue */
+.sg-misswrap{position:absolute;inset:0;z-index:30;display:grid;place-items:center;padding:12px;background:rgba(20,12,4,.38);animation:sb-fade .18s ease both}
+.sg-misswrap.fixed{position:fixed;z-index:80}
+.sg-misscard{width:min(460px,100%);max-height:100%;overflow:auto;box-sizing:border-box;text-align:left;padding:16px 18px;border-radius:18px;
+  background:var(--paper,#fff);color:var(--text);border:1.5px solid var(--line);box-shadow:0 18px 50px rgba(20,12,4,.35)}
+.sg-miss-h{font-family:var(--display);font-weight:800;font-size:17px;margin-bottom:10px}
+.sg-mdiff{display:flex;flex-direction:column;gap:5px}
+.sg-mrow{display:flex;align-items:flex-start;gap:8px}
+.sg-mlbl{flex:none;width:3.6em;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);line-height:1.9em}
+.sg-mlet{display:flex;flex-wrap:wrap;gap:3px 2px;font-family:var(--mono,ui-monospace,monospace);font-weight:800;font-size:clamp(18px,4.6vw,24px)}
+.sg-mc{position:relative;display:grid;place-items:center;min-width:1.1em;height:1.5em;padding:0 2px;border-radius:5px;color:var(--muted)}
+.sg-mc.bad{color:var(--bad);background:color-mix(in srgb,var(--bad) 16%,transparent);text-decoration:line-through 2.5px}
+.sg-mc.good{color:var(--good);background:color-mix(in srgb,var(--good) 18%,transparent);box-shadow:inset 0 -3px 0 currentColor}
+.sg-mc.good::before{content:"";position:absolute;top:-7px;left:50%;margin-left:-4px;border:4px solid transparent;border-bottom:5px solid currentColor;border-top:0}
+.sg-mc.gap{border:2px dashed color-mix(in srgb,var(--bad) 70%,var(--line));min-width:.9em}
+.sg-mrow.w .sg-mc.gap{border-color:var(--line)}
+.sg-mtools{display:flex;gap:8px;margin-top:10px}
+.sg-msay{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:12px;background:var(--surface2);border:1px solid var(--line);color:var(--text);font-weight:800;font-size:13.5px;cursor:pointer}
+.sg-mwhy{display:flex;gap:9px;align-items:flex-start;margin-top:12px;padding-top:11px;border-top:1px solid var(--line);font-size:14px;line-height:1.5}
+.sg-mwhy-ic{flex:none;color:var(--treasure-deep,#8A5B00);margin-top:2px}
+:root[data-mode="dusk"] .sg-mwhy-ic{color:var(--treasure,#F0B429)}
+.sg-mrule{display:block;margin-top:5px;color:var(--muted);font-size:13px}
+.sg-mq{font-weight:700;font-size:15px;line-height:1.45;margin-bottom:10px}
+.sg-mans{display:flex;flex-direction:column;gap:7px}
+.sg-mopt{display:flex;align-items:center;gap:8px;padding:9px 12px;border-radius:12px;font-size:15px}
+.sg-mopt .sg-mlbl{line-height:1.2}
+.sg-mopt.bad{background:color-mix(in srgb,var(--bad) 12%,transparent);color:var(--bad)}
+.sg-mopt.good{background:color-mix(in srgb,var(--good) 14%,transparent);color:var(--good);box-shadow:inset 3px 0 0 currentColor}
+.sg-mopt-ic{flex:none;display:grid;place-items:center}
+.sg-miss-go{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin-top:14px;position:sticky;bottom:0}
+.sg-kbd{font-size:13px;font-weight:800;letter-spacing:.04em;padding:2px 6px;border-radius:6px;border:1px solid currentColor;opacity:.7}
+@media (pointer:coarse){ .sg-kbd{display:none} }
+
+/* THE ON-SCREEN KEYBOARD: touch only, ≥40px keys at 390px, centred and mirrored */
+.sg-keys{display:flex;flex-direction:column;gap:5px;width:100%;max-width:640px;margin:0 auto;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.sg-krow{display:flex;justify-content:center;gap:5px}
+.sg-key{flex:1 1 0;min-width:0;max-width:62px;height:44px;border-radius:10px;border:1px solid color-mix(in srgb,var(--line) 80%,transparent);
+  background:color-mix(in srgb,var(--paper,#fff) 90%,transparent);color:var(--text);font:800 19px/1 var(--display);display:grid;place-items:center;
+  box-shadow:0 2px 0 color-mix(in srgb,var(--line) 90%,#000 8%);cursor:pointer;padding:0}
+.sg-keys.qwerty .sg-key{max-width:52px}
+.sg-key.back,.sg-key.enter{background:color-mix(in srgb,var(--chip,#F3EEFF) 92%,transparent);color:var(--accent)}
+.sg-key.down{transform:translateY(2px);box-shadow:none;background:var(--chip)}
+
+/* Spell Shield */
+.sg-ss-hud{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 4px 6px}
+.sg-ss-phase{font:700 12px/1 var(--sans,inherit);letter-spacing:.07em;text-transform:uppercase;color:var(--muted,#7A6E5C)}
+.sg-ss-combo{font:800 13px/1 var(--display,serif);color:var(--honey,#F0B429)}
+.sg-shieldwall{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;color:var(--muted,#7A6E5C)}
+.sg-hexs{transition:transform .22s cubic-bezier(.2,1.5,.4,1)}
+.sg-hexs.up{animation:sg-hex-forge .42s cubic-bezier(.2,1.6,.4,1)}
+@keyframes sg-hex-forge{0%{transform:scale(.3) rotate(-30deg);opacity:0}60%{transform:scale(1.18)}100%{transform:none;opacity:1}}
+.sg-bossface.hurt{animation:sg-boss-hurt .34s ease-out}
+@keyframes sg-boss-hurt{0%,100%{transform:none}25%{transform:translateX(-7px) rotate(-3deg)}60%{transform:translateX(6px) rotate(2deg)}}
+.sg-scramble.byear{letter-spacing:.14em;text-transform:uppercase;font-size:15px;color:var(--muted,#7A6E5C)}
+@media (prefers-reduced-motion:reduce){
+  .sg-rstar,.sg-hexs.up,.sg-bossface.hurt,.sg-ring.hot{animation:none;opacity:1;transform:none}
+}
+
+/* Type Blaster — HUD in drawn marks and tabular figures, not emoji */
+.sg-tb-hud{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.sg-tb-wave{font:800 19px/1 var(--display,serif);font-variant-numeric:tabular-nums}
+.sg-tb-wave i{font:600 12px/1 var(--sans,inherit);font-style:normal;color:var(--muted,#7A6E5C);margin-left:1px}
+.sg-tb-shield{display:inline-flex;gap:3px;align-items:center;color:var(--muted,#7A6E5C)}
+.sg-pip{transition:transform .2s}
+.sg-pip.up{filter:drop-shadow(0 1px 3px rgba(47,179,158,.45))}
+.sg-tb-combo{font:800 14px/1 var(--display,serif);color:var(--honey,#F0B429);min-width:2.2em;text-align:center}
+.sg-tb-score{font:800 19px/1 var(--display,serif);font-variant-numeric:tabular-nums;margin-left:auto}
+@media (prefers-reduced-motion:reduce){ .sg-pip{transition:none} }
+.sg-clue{display:inline-block;vertical-align:-2px;margin-right:5px;color:var(--honey,#F0B429);flex:0 0 auto}
+
+/* ---- Bee Grand Prix: the two controls and the one HUD mark that were glyphs ----
+   The steer buttons hold a drawn chevron (SGUI.chev) and the position bar a drawn
+   chequered flag (GP_FLAG). Grid-centred with line-height:0 so an inline <svg>
+   cannot sit on a text baseline inside a 60px round button, and the chevron takes
+   the button's own currentColor so :active still flips it to honey. */
+.sg-steer .sg-sbtn{display:grid;place-items:center;line-height:0}
+.sg-steer .sg-sbtn svg{width:26px;height:26px;display:block}
+.sg-pb-flag{line-height:0}
+.sg-pbflag-i{display:block;filter:drop-shadow(0 1px 1px rgba(0,0,0,.35))}
+
+/* ---- the clue on a DARK panel ----
+   .sg-cardmean is authored for the light spell card and takes --muted (#7A6E5C).
+   Spell Shield draws it inside .sg-duel, a near-black scrim, where that brown is
+   barely there — and the clue is the one thing on that panel a child has to be
+   able to read, because the scramble deliberately tells them nothing. */
+.sg-duel .sg-cardmean{color:#F3ECDF;text-shadow:0 1px 4px rgba(0,0,0,.55)}
+.sg-duel .sg-clue{color:var(--honey,#F0B429)}
+.sg-end-sub{font:600 13px var(--body,'Hanken Grotesk',sans-serif);color:var(--muted,#7A6E5C);margin:-2px 0 2px;text-align:center}
+
+/* THE BRAKE PAIRS WITH THE RIGHT-HAND CONTROL, not the middle of the bar. Centred it
+   sat directly under the kart, which both hid it and put a tap target on top of the
+   one thing the player is watching. Here it is a thumb's width from Steer Right and
+   nowhere near the car. */
+.sg-steer-r{pointer-events:none;display:flex;gap:12px;align-items:center}
+.sg-steer-r>*{pointer-events:auto}
+/* On a phone the kart is ~19% of the road and the road is wider than the screen, so a kart
+   near the right kerb drove UNDER a brake button sitting beside Steer Right. Stack the
+   brake above the arrow there: the right-hand cluster keeps to the edge, the middle of
+   the screen belongs to the kart, and the brake is still one thumb-slide from Right. */
+@media (max-width:640px){
+  .sg-steer{align-items:flex-end}
+  .sg-steer-r{flex-direction:column;align-items:flex-end;gap:10px}
+  .sg-steer-r .sg-brake{width:52px;height:52px}
+}
+.sg-brake{opacity:.94}
+.sg-brake:active{background:#E0553C;color:#fff;transform:scale(.94)}
+
+/* ===== The Grand Prix on a phone: sideways AND upright (4 Oct: the turn-your-phone card is gone) ===== */
+/* the race itself, sideways: the HUD floats over the sky, the controls live in the gutters
+   either side of the road (--sg-gut is set by the engine), the right-hand pair stacks */
+.sg-land{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.sg-land .sg-racehud{position:absolute;top:6px;left:calc(var(--sg-gut,0px) + 8px);right:calc(var(--sg-gut,0px) + 78px);z-index:6;margin:0;padding:4px 10px;max-width:none}
+.sg-land .sg-rh-place{font-size:16px}
+.sg-land .sg-steer{left:calc(-1 * var(--sg-gut,0px));right:calc(-1 * var(--sg-gut,0px));bottom:12px;padding:0 14px;align-items:flex-end}
+.sg-land .sg-steer-r{flex-direction:column;align-items:center;gap:12px}
+.sg-land .sg-sbtn{width:64px;height:64px}
+.sg-land .sg-steer-r .sg-brake{width:54px;height:54px}
+/* the spelling card sits at the TOP: the keyboard will take the bottom half of the screen */
+.sg-land #sg-card{place-items:start center;padding-top:6px}
+.sg-land .sg-cardbox{padding:12px 18px;gap:6px}
+/* the race itself, UPRIGHT: the road is the top ~60% at the full width (the engine sizes
+   it), the HUD floats over its sky, and everything a thumb presses lives in the zone BELOW
+   the road (--sg-ctl tall, set by the engine): Steer Left · Brake · Steer Right on one row
+   at 60% of the zone's height, the power-up slot over the brake. Nothing sits on the road. */
+.sg-port .sg-racehud{position:absolute;top:6px;left:8px;right:8px;z-index:6;margin:0;padding:4px 10px;max-width:none}
+.sg-port .sg-rh-row{gap:8px}
+.sg-port .sg-rh-place{font-size:16px}
+.sg-port .sg-rh-spd{min-width:0}
+.sg-port .sg-posbar{min-width:90px}
+.sg-port .sg-race3d{margin:0 auto}
+.sg-port .sg-race3d canvas{display:block}
+.sg-port #sg-cv{border:0;border-radius:0 0 18px 18px;max-width:none}   /* edge to edge: Wd is the screen's width */
+.sg-port .sg-steer{top:calc(100% + var(--sg-ctl,240px) * .6 - 44px);bottom:auto;height:88px;padding:0 16px;align-items:center}
+.sg-port .sg-steer-r{display:contents}
+.sg-port .sg-steer .sg-sbtn{width:112px;height:88px;border-radius:44px}
+.sg-port .sg-steer .sg-sbtn svg{width:34px;height:34px}
+.sg-port .sg-steer .sg-brake{width:72px;height:72px;border-radius:50%}
+.sg-port .sg-hold{top:calc(100% + var(--sg-ctl,240px) * .6 - 112px);right:auto;left:50%;margin-left:-29px}
+.sg-port #sg-card{place-items:start center;padding-top:6px}
+.sg-port .sg-cardbox{padding:12px 18px;gap:6px}
+
+/* ===== Bee Grand Prix — power-ups, the box card, the miss card, the finish, the garage (games spec §2) ===== */
+/* the slot shows a GHOST of what the next box gives (shape, not just colour); a full-strength one wears a ring */
+.sg-hold.ghost{border-style:dashed;border-color:rgba(0,0,0,.22)}
+.gp-ghost{display:block;width:100%;height:100%;opacity:.38;filter:grayscale(.35)}
+.gp-ghost svg{width:100%;height:100%}
+.sg-hold{position:absolute}
+.sg-hold .gp-full{position:absolute;inset:3px;border-radius:12px;border:2px solid #F0B429;box-shadow:0 0 0 2px rgba(255,255,255,.7) inset;pointer-events:none}
+.gp-card-top{display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px}
+.gp-card-ring{position:relative;width:44px;height:44px;flex:none;display:grid;place-items:center}
+.gp-card-ring .sg-ring{width:44px;height:44px;position:absolute;inset:0}
+.gp-card-ring .sg-ring-n{position:relative;font:800 13px 'Sono',monospace}
+.gp-card-p{width:40px;height:40px;flex:none;opacity:.9}
+.gp-card-p svg{width:100%;height:100%}
+/* upright phone at a box: the card and the keys REPLACE the thumb band (§2.8) */
+.gp-spelling .sg-steer,.gp-spelling #sg-hold{visibility:hidden}
+.sg-port.gp-spelling #sg-card,.sg-land.gp-spelling #sg-card{place-items:end center;padding:0 6px max(6px,env(safe-area-inset-bottom))}
+.sg-port.gp-spelling .gp-card,.sg-land.gp-spelling .gp-card{width:calc(100vw - 12px);max-width:560px;padding:10px 8px;gap:6px}
+.sg-port .gp-card .sg-cardmean{font-size:13px}
+/* the finish card's extra rows: best lap, words, power-ups, driving, coins */
+.gp-fin{width:100%;max-width:380px;margin:0 auto 12px;display:grid;gap:5px;text-align:left}
+.gp-fin-row{display:flex;justify-content:space-between;gap:10px;align-items:center;font:600 13px var(--body,'Hanken Grotesk',sans-serif)}
+.gp-fin-row span{color:var(--muted,#6A6478)}
+.gp-fin-row b{display:flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.gp-fin-new{font-style:normal;font-size:13px;color:#8A5B00;background:#FFE7A6;border-radius:99px;padding:1px 7px}
+.gp-pw-i{display:inline-block;width:18px;height:18px}
+.gp-pw-i svg{width:100%;height:100%}
+.gp-fin-kind{font:600 13px var(--body,'Hanken Grotesk',sans-serif);color:#5C5140;background:rgba(240,180,41,.14);border-radius:10px;padding:8px 10px}
+.gp-cup{display:grid;gap:3px;margin-top:6px}
+.gp-cup-r{display:grid;grid-template-columns:22px 1fr auto;gap:8px;font:600 13px var(--body,'Hanken Grotesk',sans-serif);padding:3px 6px;border-radius:7px}
+.gp-cup-r.me{background:rgba(240,180,41,.2)}
+.sg-endcard{max-height:calc(100dvh - 24px);overflow-y:auto}
+/* the garage: drawn over the start menu; buttons, so Tab/Enter work as well as a tap */
+.gp-gar{position:absolute;inset:0;z-index:5;display:grid;place-items:center;background:rgba(20,15,35,.55);padding:12px}
+.gp-gar-card{background:var(--panel,#fff);color:var(--ink,#241E33);border-radius:16px;padding:14px 16px;width:min(420px,100%);max-height:calc(100dvh - 40px);overflow-y:auto;display:grid;gap:6px}
+.gp-gar-h{display:flex;align-items:center;gap:10px}
+.gp-gar-h b{font:800 20px 'Fraunces',serif;flex:1}
+.gp-gar-h span{font:700 13px 'Sono',monospace}
+.gp-gar-x{width:44px;height:44px;border-radius:12px;border:1px solid rgba(0,0,0,.12);background:#fff;display:grid;place-items:center}
+.gp-gar-sec{font:800 13px var(--body,'Hanken Grotesk',sans-serif);text-transform:uppercase;letter-spacing:.06em;color:var(--muted,#6A6478);margin-top:6px}
+.gp-gar-row{display:flex;align-items:center;gap:10px;min-height:44px;padding:2px 4px;border-radius:10px}
+.gp-gar-row.on{background:rgba(240,180,41,.16)}
+.gp-gar-row b{flex:1;font:700 14px var(--body,'Hanken Grotesk',sans-serif)}
+.gp-sw{width:28px;height:28px;border-radius:50%;flex:none;border:2px solid rgba(0,0,0,.12)}
+.gp-sw-t{border-radius:8px;width:34px;height:14px}
+.gp-gar-b{min-height:44px;padding:0 12px;border-radius:10px;border:1px solid rgba(0,0,0,.14);background:#fff;font:700 13px var(--body,'Hanken Grotesk',sans-serif);color:#241E33}
+.gp-gar-b.buy{background:var(--honey,#F0B429);border-color:transparent}
+.gp-gar-b:disabled{opacity:.5}
+.gp-gar-go{margin-top:10px;width:100%;background:var(--honey,#F0B429);border-color:transparent}
+.gp-gar-on{font:700 13px var(--body,'Hanken Grotesk',sans-serif);color:#8A5B00}
+.gp-gar-ms{font:600 13px var(--body,'Hanken Grotesk',sans-serif);color:var(--muted,#6A6478);max-width:150px;text-align:right}
+[data-mode="dusk"] .gp-gar-card{--panel:#FFFFFF;--ink:#241E33;--muted:#6A6478}
+
+/* ===== The race's picture and its HUD (23 Dec 2026) =====
+   The HUD floats over the sky on every screen, so the road has the whole window; it is dark glass, because
+   a white bar across a bright sky was the first thing the eye went to. Its nodes are made once (saga2.js HUD)
+   and only move: a racer's dot is a track-wide strip slid by transform. */
+.gp-host #sg-cv{display:block;border:0;border-radius:14px}
+.gp-host.sg-port #sg-cv{border-radius:0 0 18px 18px}
+.gp-host .sg-racehud{position:absolute;z-index:6;margin:0;max-width:none;padding:4px 12px;border:0;border-radius:16px;background:rgba(28,20,50,.74);box-shadow:0 3px 12px rgba(20,12,40,.28);backdrop-filter:none}
+.gp-host:not(.sg-port):not(.sg-land) .sg-racehud{top:10px;left:50%;transform:translateX(-50%);width:min(820px,calc(100% - 190px));padding:6px 16px}
+.gp-host .sg-rh-place{color:#fff;min-width:62px}
+.gp-host .sg-rh-place b{font-size:23px;font-weight:800}
+.gp-host .sg-rh-place i{color:#CFC6E6}
+.gp-host .sg-rh-lap{color:#FFE7A6;background:rgba(240,180,41,.2);border-color:rgba(240,180,41,.5)}
+.gp-host .sg-rh-spd{color:#fff;min-width:74px}
+.gp-host.sg-port .sg-rh-spd{min-width:68px}
+.gp-host .sg-pb-road{background:rgba(255,255,255,.26);border-color:transparent;height:6px}
+.gp-host .sg-posbar{height:30px}
+.sg-pb-t{position:absolute;left:0;right:14px;top:0;bottom:0;pointer-events:none;transition:transform .12s linear;will-change:transform}
+.sg-pb-t .sg-pb-dot{left:0;overflow:hidden;transition:none}
+.sg-pb-t .sg-pb-dot.hi{top:30%}.sg-pb-t .sg-pb-dot.lo{top:70%}
+.sg-pb-t .sg-pb-dot svg,.sg-pb-t .sg-pb-dot img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+/* the race's own voice, under the HUD and over the sky: never on the road, never a tap target */
+.gp-ban{position:absolute;left:50%;top:62px;z-index:7;pointer-events:none;transform:translate(-50%,0);opacity:0;white-space:nowrap;max-width:calc(100% - 16px);font:800 21px/1.15 'Fraunces',serif;color:#fff;background:rgba(28,20,50,.8);border-radius:99px;padding:7px 18px}
+.gp-host.sg-port .gp-ban{top:56px;font-size:19px}
+.gp-host.sg-land .gp-ban{top:50px;font-size:18px;padding:5px 14px}
+.gp-ban.on{opacity:1}
+.gp-ban.good{background:#1E7F5C}.gp-ban.bad{background:#A33A2C}.gp-ban.big{background:#F0B429;color:#2B2117;font-size:26px}
+.gp-ban.on.a{animation:gpBanA .22s cubic-bezier(.2,1.4,.4,1)}
+.gp-ban.on.b{animation:gpBanB .22s cubic-bezier(.2,1.4,.4,1)}
+@keyframes gpBanA{0%{transform:translate(-50%,8px) scale(.86);opacity:0}100%{transform:translate(-50%,0) scale(1);opacity:1}}
+@keyframes gpBanB{0%{transform:translate(-50%,8px) scale(.86);opacity:0}100%{transform:translate(-50%,0) scale(1);opacity:1}}
+.gp-fly{position:absolute;left:0;top:0;width:78px;height:78px;z-index:70;pointer-events:none}
+.gp-fly svg{width:100%;height:100%;filter:drop-shadow(0 4px 8px rgba(20,12,40,.4))}
+/* the controls: keys that look pressed when they are pressed */
+.gp-host .sg-steer .sg-sbtn{background:#FBF8FF;color:#2A1F4A;border:0;box-shadow:0 5px 0 #B7ABD9,0 9px 16px rgba(10,6,24,.32);display:grid;place-items:center;padding:0}
+.gp-host .sg-steer .sg-sbtn:active{background:#FFD34D;transform:translateY(4px);box-shadow:0 1px 0 #C9962B,0 3px 8px rgba(10,6,24,.3)}
+.gp-host .sg-steer .sg-brake{background:#FFE3DC;color:#A32E1E;opacity:1;box-shadow:0 5px 0 #D79A8C,0 9px 16px rgba(10,6,24,.32)}
+.gp-host .sg-steer .sg-brake:active{background:#E0553C;color:#fff;box-shadow:0 1px 0 #8E2A1A,0 3px 8px rgba(10,6,24,.3)}
+/* a word is asked OVER the race, not instead of it: the road stays in sight behind a light veil */
+.gp-host.gp-spelling #sg-card{background:rgba(20,12,40,.26)}
+.gp-host.gp-spelling .sg-cardbox{transform-origin:50% 100%;animation:gpCardIn .16s ease-out}
+@keyframes gpCardIn{from{opacity:.4;transform:scale(.97)}}   /* it grows into its place, never up from under the edge: a key tapped in the first moment is where it is drawn */
+/* how to play: four pictures */
+.gp-how-grid{display:flex;justify-content:center;gap:10px;margin:0 0 12px}
+.gp-how-r{width:46px;height:46px;border-radius:50%;background:var(--c);display:grid;place-items:center;overflow:hidden;border:3px solid var(--c)}
+.gp-how-r svg,.gp-how-r img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.sg-howto-steps.gp-how-l{list-style:none;padding-left:0;gap:8px}
+.gp-how-l li{display:grid;grid-template-columns:58px 1fr;gap:12px;align-items:center}
+.gp-how-pic{height:46px;border-radius:12px;background:#EFEAFB;color:#2A1F4A;display:flex;align-items:center;justify-content:center;gap:0}
+.gp-how-pic svg{width:26px;height:26px}
+@media (prefers-reduced-motion:reduce){ .gp-ban.on.a,.gp-ban.on.b,.gp-host.gp-spelling .sg-cardbox{animation:none} .sg-pb-t{transition:none} }
+:root[data-motion="off"] .gp-ban.on,:root[data-motion="off"] .gp-host.gp-spelling .sg-cardbox{animation:none}
+:root[data-motion="off"] .sg-pb-t{transition:none}
+.gp-brk{font:800 14px var(--body,'Hanken Grotesk',sans-serif);letter-spacing:0}
+.gp-how-pic .gp-brk{color:#A32E1E;font-size:14px}
+.gp-host .sg-pbflag-i path:first-child{stroke:#fff}
+/* the finish card stands in the middle of a phone, not under its top edge */
+.sg-port #sg-card:has(.sg-endcard){place-items:center;padding-top:0}
+
+/* ===== THE LOOK (23 Dec 2026) — one solid colour and one character a game =====
+   Owner: "Make the design modern but kid friendly. I love the work of the uprooters club app". What is taken from it: solid blocks,
+   very large tight type, one button, progress as blocks along the top, a picture inside the block. What is ours: bright grounds, the
+   app's own characters, coins, dusk.
+   saga2.js LOOKS gives a stage its look; the colours are here and nowhere else. The app's own tokens (--text, --paper, --line …) are
+   set again inside the stage, so everything a game draws from tokens follows. Every block carries a fine paper grain and the ground a
+   honeycomb drawn tone on tone (--comb): a fill is never one flat colour (T14), whatever the colour is. */
+:is(.sb-stage,.arc-play,.arc-menu)[data-look]{--g:#19C9B6;--g2:#46DFCE;--gi:#14161A;--k1:#FFC233;--k2:#FF8FB1;--k3:#9DB8FF;--k4:#C6F065;--k5:#FFB07A;--k6:#C9A7FF;--k7:#7FE3F2;
+  --ok:#8BE04E;--btn:#14161A;--btn-t:#FFFDF8;--block:#FFFDF8;--edge:rgba(20,22,26,.2);--soft:rgba(20,22,26,.12);
+  --text:#14161A;--ink:#14161A;--muted:#50555F;--paper:#FFFDF8;--bg2:#FFFDF8;--surface:#F4F1EA;--surface2:#F4F1EA;--chip:#F0ECE2;--line:#E2DDD1;--accent:#14161A;--accent-ink:#14161A;
+  --good:#1B7A3D;--bad:#B3261E;--fix:#B3261E;--fix-tint:#FFE4DF;--treasure-tint:#FFF0C9;--treasure-deep:#7A4E00;
+  --display:var(--s-display,'Hanken Grotesk',system-ui,sans-serif);--sans:var(--s-text,'Hanken Grotesk',system-ui,sans-serif);--ui:var(--sans);--body-f:var(--sans);font-family:var(--sans);
+  color:var(--gi);--comb:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='69.28' height='120'%3E%3Cpath d='M34.64 0L69.28 20V60L34.64 80L0 60V20ZM34.64 80V120' fill='none' stroke='%23fff' stroke-width='2.4' stroke-opacity='.2'/%3E%3C/svg%3E");background:var(--comb) 50% 0,radial-gradient(circle at 50% 42%,var(--g2) 0 min(46vw,38vh),transparent calc(min(46vw,38vh) + 1px)),var(--g)}
+:root[data-font="easy"] :is(.sb-stage,.arc-play,.arc-menu)[data-look]{--display:var(--body);--sans:var(--body)}
+.sb-stage[data-look="hive"]{--g:#FF8FC0;--g2:#FFABD0}.sb-stage[data-look="gym"]{--g:#B9E04A;--g2:#CDEC72}.sb-stage[data-look="daily"]{--g:#FFC233;--g2:#FFD466}
+.sb-stage[data-look="forge"]{--g:#FF8A66;--g2:#FFA587}.sb-stage[data-look="anl"]{--g:#A996FF;--g2:#BFB0FF}.sb-stage[data-look="case"]{--g:#7CC4FF;--g2:#9BD3FF}
+:is(.sb-stage,.arc-play,.arc-menu)[data-look="blaster"]{--g:#7AA2FF;--g2:#98B7FF}.sb-stage[data-look="buzz"]{--g:#E59BFF;--g2:#EDB6FF}:is(.sb-stage,.arc-play,.arc-menu)[data-look="honeycomb"]{--g:#FFB733;--g2:#FFCB66}:is(.arc-play,.arc-menu)[data-look="race"]{--g:#3FD585;--g2:#66E3A0}
+.sb-stage[data-look="mockbee"]{--g:#2B1B6B;--g2:#3C2890;--gi:#FFFDF8;--btn:#FFC233;--btn-t:#14161A;--soft:rgba(255,255,255,.16)}
+:root[data-mode="dusk"] :is(.sb-stage,.arc-play,.arc-menu)[data-look]{--g:#0C4742;--g2:#115A54;--gi:#F7F5EF;--btn:#FFC233;--btn-t:#14161A;--block:#1D2127;--edge:rgba(0,0,0,.42);--soft:rgba(255,255,255,.14);
+  --text:#F7F5EF;--ink:#F7F5EF;--muted:#B9BEC8;--paper:#1D2127;--bg2:#1D2127;--surface:#282D35;--surface2:#282D35;--chip:#2F353E;--line:#3A414B;--accent:#FFC233;--accent-ink:#FFC233;
+  --good:#8FE388;--bad:#FF9A8F;--fix:#FF9A8F;--fix-tint:#4A2320;--treasure-tint:#453613;--treasure-deep:#FFD36B;
+  --comb:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='69.28' height='120'%3E%3Cpath d='M34.64 0L69.28 20V60L34.64 80L0 60V20ZM34.64 80V120' fill='none' stroke='%23fff' stroke-width='2.4' stroke-opacity='.055'/%3E%3C/svg%3E");background:var(--comb) 50% 0,radial-gradient(circle at 50% 42%,var(--g2) 0 min(46vw,38vh),transparent calc(min(46vw,38vh) + 1px)),var(--g)}
+:root[data-mode="dusk"] .sb-stage[data-look="hive"]{--g:#64264A;--g2:#7A3059}:root[data-mode="dusk"] .sb-stage[data-look="gym"]{--g:#38480F;--g2:#465A15}:root[data-mode="dusk"] .sb-stage[data-look="daily"]{--g:#5A420A;--g2:#6E510F}
+:root[data-mode="dusk"] .sb-stage[data-look="forge"]{--g:#6A2C1B;--g2:#823824}:root[data-mode="dusk"] .sb-stage[data-look="anl"]{--g:#3B2F78;--g2:#4A3C92}:root[data-mode="dusk"] .sb-stage[data-look="case"]{--g:#173F5F;--g2:#1E4F76}
+:root[data-mode="dusk"] :is(.sb-stage,.arc-play,.arc-menu)[data-look="blaster"]{--g:#1F3570;--g2:#294488}:root[data-mode="dusk"] .sb-stage[data-look="buzz"]{--g:#4E2166;--g2:#612C7E}:root[data-mode="dusk"] :is(.sb-stage,.arc-play,.arc-menu)[data-look="honeycomb"]{--g:#5E400A;--g2:#734F0F}:root[data-mode="dusk"] :is(.arc-play,.arc-menu)[data-look="race"]{--g:#10482D;--g2:#175A3A}:root[data-mode="dusk"] .sb-stage[data-look="mockbee"]{--g:#1D1249;--g2:#2A1B64}
+/* a block: solid, thick lower edge, no outline, no glass */
+.sb-stage[data-look] .sg-panel{background:var(--sg-grain),var(--block);-webkit-backdrop-filter:none;backdrop-filter:none;border:0;border-radius:24px;color:var(--text);box-shadow:0 6px 0 var(--edge)}
+/* the top row: the way out · what this is, and how far along · one number */
+.sb-stage[data-look] .sg-st-hud{padding:14px var(--sg-gut) 8px;gap:10px;grid-template-columns:clamp(76px,22cqw,150px) minmax(0,1fr) clamp(76px,22cqw,150px)}
+.sb-stage[data-look] .sg-st-stat{width:100%;min-width:0;min-height:48px;padding:0 14px;border-radius:24px;box-shadow:none;justify-content:center;font-size:15px;background:var(--soft);color:var(--gi)}
+.sb-stage[data-look] .sg-st-side.r .sg-st-stat{background:var(--gi);color:var(--g)}
+.sb-stage[data-look="mockbee"] .sg-st-side.r .sg-st-stat,:root[data-mode="dusk"] .sb-stage[data-look] .sg-st-side.r .sg-st-stat{background:var(--soft);color:var(--gi)}
+.sb-stage[data-look] .sg-st-stat:has(.sg-exit){background:none;padding:0;justify-content:flex-start}
+.sb-stage[data-look] .sg-st-n{font-weight:900;font-size:22px;letter-spacing:-.03em}.sb-stage[data-look] .sg-st-t{color:inherit;opacity:.8;font-size:13px}.sb-stage[data-look] .sg-st-ic{color:inherit}
+.sb-stage[data-look] .sg-st-c{flex-direction:column;gap:7px;max-width:none;width:100%}
+.sb-stage[data-look] .sg-st-title{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0 0 .08em;border-radius:0;color:var(--gi);font-weight:900;letter-spacing:-.02em;font-size:clamp(17px,2.4cqw,24px);max-width:100%}
+.sg-exit{flex:none;width:48px;height:48px;border:0;border-radius:50%;display:grid;place-items:center;background:var(--soft,rgba(20,22,26,.12));color:var(--gi,inherit);cursor:pointer;padding:0}
+.sg-prog{display:flex;gap:4px;width:min(100%,360px)}.sg-prog i{flex:1;height:10px;border-radius:6px;background:var(--soft)}.sg-prog i.d{background:var(--gi)}.sg-prog i.n{background:var(--block);box-shadow:0 0 0 2px var(--gi)}
+.sg-prog.bar{height:10px;border-radius:6px;background:var(--soft);overflow:hidden}.sg-prog.bar i{flex:none;background:var(--gi)}
+/* the one button, and the quieter one beside it */
+.sg-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:min(100%,460px);min-height:64px;padding:12px 26px;border:0;border-radius:24px;background:var(--btn);color:var(--btn-t);font:900 24px/1.1 var(--display);letter-spacing:-.02em;cursor:pointer}
+.sg-btn .sg-kbd{padding:5px 9px 6px;border:0;border-radius:9px;background:color-mix(in srgb,currentColor 18%,transparent);opacity:1;font:800 14px/1 var(--sans);letter-spacing:0}
+.sg-btn.alt{background:var(--block);color:var(--text);min-height:56px;font-size:19px}
+.sg-btn:active,.sg-ans:active,.sg-hub-tile:active{transform:translateY(3px)}
+.sg-hero{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 14px 12px rgba(20,22,26,.22));user-select:none;pointer-events:none}
+/* the answers: solid blocks with a coloured number, the whole block a target */
+.sg-anss{display:grid;gap:12px;width:min(100%,760px)}
+.sg-ans{position:relative;display:flex;align-items:center;gap:13px;min-height:60px;padding:9px 14px 9px 10px;border:0;border-radius:20px;background:var(--sg-grain,none),var(--block);box-shadow:0 5px 0 var(--edge);color:var(--text);text-align:left;font:700 17px/1.2 var(--sans);cursor:pointer}
+.sg-ans-k{flex:none;width:40px;height:40px;border-radius:13px;display:grid;place-items:center;font-weight:900;font-size:19px;color:#14161A;background:var(--k1)}
+.sg-ans:nth-child(2) .sg-ans-k{background:var(--k2)}.sg-ans:nth-child(3) .sg-ans-k{background:var(--k3)}.sg-ans:nth-child(4) .sg-ans-k{background:var(--k4)}.sg-ans:nth-child(5) .sg-ans-k{background:var(--k5)}
+.sg-ans.right{background:var(--ok);color:#14161A}.sg-ans.right .sg-ans-k{background:#14161A;color:#fff}.sg-ans.wrong{background:var(--fix-tint);color:var(--text)}.sg-ans.wrong .sg-ans-k{background:var(--bad);color:var(--block)}.sg-ans.dim{opacity:.55;box-shadow:none}
+/* the menu of a game with several ways to play: its name, its character, and the ways as solid coloured blocks */
+.sb-stage[data-look].sg-hub .sg-hub-tile{border-radius:24px;color:#14161A;--text:#14161A;--muted:#33373F;background:var(--sg-grain),var(--k1);box-shadow:0 6px 0 var(--edge)}
+.sb-stage[data-look].sg-hub .sg-hub-tile:nth-child(7n+2){background:var(--sg-grain),var(--k3)}.sb-stage[data-look].sg-hub .sg-hub-tile:nth-child(7n+3){background:var(--sg-grain),var(--k4)}
+.sb-stage[data-look].sg-hub .sg-hub-tile:nth-child(7n+4){background:var(--sg-grain),var(--k2)}.sb-stage[data-look].sg-hub .sg-hub-tile:nth-child(7n+5){background:var(--sg-grain),var(--k5)}
+.sb-stage[data-look].sg-hub .sg-hub-tile:nth-child(7n+6){background:var(--sg-grain),var(--k6)}.sb-stage[data-look].sg-hub .sg-hub-tile:nth-child(7n){background:var(--sg-grain),var(--k7)}
+.sb-stage[data-look].sg-hub .sg-st-title{font-size:clamp(26px,7.4cqw,46px);letter-spacing:-.045em;line-height:1;padding:0 .06em .16em;margin-bottom:-.16em}   /* the box clips: room for the tails of g and y */
+.sb-stage[data-look].sg-hub .sg-st-region{display:flex;flex-direction:column;align-items:center;place-items:initial}
+.sg-hub-hero{flex:0 0 auto;height:clamp(84px,19cqh,190px);display:flex;justify-content:center;margin-bottom:-14px;pointer-events:none}.sg-hub-hero .sg-hero{height:100%;width:auto}
+.sg-hub-hero:is(.n7,.n8,.n9){height:clamp(60px,15cqh,130px)}.sg-hub-hero:is(.n1,.n2,.n3,.n4){height:clamp(110px,27cqh,240px)}
+/* a desktop hub of five or more: the picture stands beside its words, so three rows fit and nothing is cut */
+@container sgstage (min-width:641px){
+  .sb-stage[data-look].sg-hub .sg-hub-grid{width:min(100%,1080px);align-content:safe center}
+  .sb-stage[data-look].sg-hub .sg-hub-grid:is(.n5,.n6,.n7,.n8,.n9) .sg-hub-tile{justify-content:center;max-height:172px}
+  .sb-stage[data-look].sg-hub .sg-hub-grid:is(.n5,.n6,.n7,.n8,.n9) .sg-hub-go{flex:0 0 auto;align-items:flex-start;text-align:left;padding:0 18px 0 calc(clamp(56px,7.4cqw,84px) + 34px)}
+  .sb-stage[data-look].sg-hub .sg-hub-grid:is(.n5,.n6,.n7,.n8,.n9) .sg-hub-art{position:absolute;left:18px;top:50%;transform:translateY(-50%);width:clamp(56px,7.4cqw,84px)}
+  .sb-stage[data-look].sg-hub .sg-hub-grid:is(.n5,.n6,.n7,.n8,.n9) .sg-hub-meta{justify-content:flex-start;padding:8px 18px 0 calc(clamp(56px,7.4cqw,84px) + 34px)}
+}
+/* a phone hub of seven or more: four rows and the character fit a 390 by 844 phone */
+@container sgstage (max-width:640px){
+  .sg-hub-hero:is(.n7,.n8,.n9){height:clamp(56px,9.4cqh,92px)}
+  .sb-stage[data-look].sg-hub .sg-hub-grid:is(.n7,.n8,.n9) .sg-hub-go{padding:7px 8px 1px;gap:2px}
+  .sb-stage[data-look].sg-hub .sg-hub-grid:is(.n7,.n8,.n9) .sg-hub-meta{padding:2px 6px 7px}
+}
+/* the odd tile at a phone hub's foot is as wide as the hub: its picture stands beside the words, so it is a row and not a slab */
+@container sgstage (max-width:640px){
+  .sb-stage[data-look].sg-hub .sg-hub-grid:is(.n3,.n5,.n7,.n9) .sg-hub-tile:last-child{min-height:0;padding:12px 0}
+  .sb-stage[data-look].sg-hub .sg-hub-grid:is(.n3,.n5,.n7,.n9) .sg-hub-tile:last-child .sg-hub-go{flex:0 0 auto;min-height:56px;justify-content:center;align-items:flex-start;text-align:left;padding:0 14px 0 104px}
+  .sb-stage[data-look].sg-hub .sg-hub-grid:is(.n3,.n5,.n7,.n9) .sg-hub-tile:last-child .sg-hub-art{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:72px}
+  .sb-stage[data-look].sg-hub .sg-hub-grid:is(.n3,.n5,.n7,.n9) .sg-hub-tile:last-child .sg-hub-meta{justify-content:flex-start;margin-left:104px;padding:7px 14px 0 0}
+}
+.sb-stage[data-look].sg-hub .sg-hub-grid{flex:1 1 auto;height:auto;min-height:0;align-content:safe start;padding:2px 2px 10px}
+.sb-stage[data-look].sg-hub .sg-hub-art{background:none;border-radius:0}
+.sb-stage[data-look].sg-hub .sg-hub-name{font-weight:900;font-size:clamp(17px,2.1cqw,24px);letter-spacing:-.03em;line-height:1.05}
+.sb-stage[data-look].sg-hub .sg-hub-promise{flex:none;text-wrap:balance;font-size:13px;font-weight:600;color:#2C3038}
+.sb-stage[data-look].sg-hub .sg-hub-meta{color:#2C3038;font-size:13px}.sb-stage[data-look].sg-hub .sg-hub-best:empty{display:none}
+.sb-stage[data-look].sg-hub .sg-hub-lastmark{background:#14161A;border:0;color:#FFFDF8;font-size:13px;padding:3px 10px}.sb-stage[data-look].sg-hub .sg-hub-tile.last{box-shadow:0 6px 0 var(--edge)}
+.sb-stage[data-look].sg-hub .sg-hub-new{background:#14161A;box-shadow:none}
+/* shared words and shapes of a round */
+.sg-mid{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:0;width:100%}
+.sg-under{font-weight:800;font-size:15px;line-height:1.1;color:var(--gi);opacity:.85}
+.sg-big{font-family:var(--display);font-weight:900;font-size:clamp(48px,14cqw,104px);line-height:.92;letter-spacing:-.05em;color:var(--gi);text-wrap:balance}
+.gym-door .sg-big{padding:.2em 0;margin-block:-.2em}   /* tight lines, and still room for the tail of a p */
+.sg-lead{text-wrap:balance;margin:10px 0 0;font-weight:700;font-size:clamp(17px,2.2cqw,21px);line-height:1.3;color:var(--gi);max-width:34ch}
+/* a start page on a wide screen: its title stands over its character, in the middle */
+@container sgstage (min-width:700px){.sb-stage[data-look] :is(.qz-intro,.fg-door){align-items:center;text-align:center}.sb-stage[data-look] :is(.qz-intro,.fg-door) .sg-lead{margin-inline:auto}.sb-stage[data-look] .fg-howto ol,.sb-stage[data-look] .fg-steps{text-align:left}}
+.sg-herobox{flex:1 1 0;min-height:0;display:flex;align-items:center;justify-content:center;width:100%;container-type:size}.sg-herobox .sg-hero{width:min(100cqw,100cqh,400px);height:min(100cqw,100cqh,400px)}
+.sg-score{display:flex;align-items:flex-end;justify-content:center;gap:14px;font-family:var(--display);color:var(--gi)}
+.sg-score b{font-weight:900;font-size:clamp(120px,40cqw,230px);line-height:.78;letter-spacing:-.075em}.sg-score span{font-weight:900;font-size:clamp(26px,8cqw,44px);line-height:.95;letter-spacing:-.035em;text-align:left}
+.sg-pay{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:22px;background:#14161A;color:#FFC233;font:900 20px/1 var(--display);letter-spacing:-.02em}
+.sb-stage[data-look].sg-end{--g:#FFC233;--g2:#FFD566;--gi:#14161A;--soft:rgba(20,22,26,.12);--btn:#14161A;--btn-t:#FFFDF8}:root[data-mode="dusk"] .sb-stage[data-look].sg-end{--g:#5A420A;--g2:#735510;--gi:#F7F5EF;--soft:rgba(255,255,255,.14);--btn:#FFC233;--btn-t:#14161A}
+.sb-stage[data-look].is-right{--g:#8BE04E;--g2:#A9EE78;--gi:#14161A}:root[data-mode="dusk"] .sb-stage[data-look].is-right{--g:#2C5A17;--g2:#38701E;--gi:#F7F5EF}
+.sb-stage[data-look] .sg-st-region{width:100%;height:100%}
+.sb-stage[data-look] .sg-st-ctl{gap:12px;padding:8px var(--sg-gut) 18px}
+.sb-stage[data-look].sg-hub .sg-hub-new{position:absolute;top:14px;right:14px;width:12px;height:12px;background:#FFFDF8}
+.sb-stage[data-look].sg-hub .sg-hub-grid:is(.n1,.n2,.n3,.n4){align-content:safe center}.sb-stage[data-look].sg-hub .sg-hub-grid:is(.n1,.n2,.n3,.n4) .sg-hub-tile{min-height:0;height:auto;padding:14px 0 8px}
+.sb-stage[data-look].sg-hub .sg-hub-grid:is(.n1,.n2,.n3,.n4) .sg-hub-art{width:clamp(72px,24cqw,120px)}
+/* the character keeps the child company beside the question, standing on the answers; it goes when the words need the room */
+.sg-pal{flex:1 1 0;min-height:0;box-sizing:border-box;width:100%;display:flex;justify-content:flex-end;align-items:flex-end;container-type:size;padding-bottom:8px}.sg-pal .sg-hero{height:min(100cqh,46cqw,240px);width:auto;filter:drop-shadow(0 4px 4px rgba(20,22,26,.22))}
+@container (max-height:88px){.sg-pal .sg-hero{display:none}}
+/* THE MISS CARD in the look: it comes up from the bottom, says the answer in the largest type, and has the one button */
+.sg-misswrap.fixed{place-items:end center;padding:0;background:rgba(20,22,26,.46)}
+.sg-misswrap.fixed .sg-misscard{width:min(560px,100%);border:0;border-radius:30px 30px 0 0;padding:24px 22px calc(20px + env(safe-area-inset-bottom));box-shadow:none;font-family:var(--s-text,'Hanken Grotesk',system-ui,sans-serif);animation:sg-up .22s cubic-bezier(.2,.8,.2,1) both}
+@keyframes sg-up{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
+.sg-misswrap.fixed .sg-miss-h{font-family:'Hanken Grotesk',system-ui,sans-serif;font-weight:900;font-size:30px;line-height:1.02;letter-spacing:-.04em;margin-bottom:14px}
+.sg-misswrap.fixed .sg-mq{font-size:17px}.sg-misswrap.fixed .sg-mopt{border-radius:18px;padding:12px 16px;font-size:19px;font-weight:800;box-shadow:none}
+.sg-misswrap.fixed .sg-mlbl{width:auto;min-width:3.4em;font-size:13px;letter-spacing:0;text-transform:none}.sg-misswrap.fixed .sg-mopt .sg-mlbl{min-width:5.4em}
+.sg-misswrap.fixed .sg-mwhy{font-size:16px;border-top:0;padding-top:0}
+.sg-misswrap.fixed .sg-miss-go{min-height:64px;border-radius:24px;border:0;background:#14161A;color:#FFFDF8;font:900 24px/1 'Hanken Grotesk',system-ui,sans-serif;letter-spacing:-.02em;box-shadow:none}
+:root[data-mode="dusk"] .sg-misswrap.fixed .sg-miss-go{background:#FFC233;color:#14161A}
+@media (min-width:700px){.sg-misswrap.fixed{place-items:center;padding:16px}.sg-misswrap.fixed .sg-misscard{border-radius:30px}}
+@media (prefers-reduced-motion:reduce){.sg-misswrap.fixed .sg-misscard{animation:none}}:root[data-motion="off"] .sg-misswrap.fixed .sg-misscard{animation:none}
+.sb-stage[data-look] .sb-lvchip{min-height:32px;padding:4px 14px;font-size:14px;color:#14161A;background:var(--sg-grain),#FFF6DF;box-shadow:none}
+/* the letter keys in the look: solid blocks, and Enter is the one dark button on a phone */
+.sb-stage[data-look] .sg-key{height:50px;border:0;border-radius:13px;background:var(--sg-grain),var(--block);color:var(--text);box-shadow:0 4px 0 var(--edge);font:900 21px/1 var(--sans)}
+.sb-stage[data-look] .sg-key.back{background:var(--soft);color:var(--gi);box-shadow:none}.sb-stage[data-look] .sg-key.enter{background:var(--btn);color:var(--btn-t);box-shadow:none}
+.sb-stage[data-look] .sg-key.down{transform:translateY(3px);box-shadow:none;background:var(--k1);color:#14161A}
+
+/* ===== THE ARCADE IN THE LOOK (the Grand Prix, Type Blaster, Honeycomb Run) =====
+   Its overlay, its start menu and every card in it wear the game's own colour (app3 ARC_LOOK). The word card of the Grand Prix keeps its
+   own white card over the road (#sg-card without a .sg-howto or .sg-endcard in it). circuit-cases.js draws .arc-play with no look: untouched. */
+:is(.arc-play,.arc-menu)[data-look]{--panel:var(--block);--a-gut:clamp(12px,3vw,28px)}
+.arc-play[data-look] .arc-play-top{position:relative;z-index:61;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;color:var(--gi);padding:12px var(--a-gut) 6px;gap:12px}
+.arc-play[data-look] .arc-play-back,.arcm-x{position:relative;flex:none;width:48px;height:48px;min-height:48px;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--gi);cursor:pointer}
+.arc-play[data-look] .arc-play-name{flex:1 1 0;font:900 clamp(20px,5.6vw,28px)/1.15 var(--display);letter-spacing:-.04em;color:var(--gi)}
+.arc-play[data-look] .arc-play-av{flex:none;width:40px;height:40px;border-radius:50%;overflow:hidden;background:var(--soft);display:grid;place-items:center}.arc-play-av svg,.arc-play-av img{width:100%;height:100%}
+.arc-play[data-look] .arc-play-diff{flex:none;white-space:nowrap;border-radius:20px;padding:0 14px;min-height:40px;display:grid;place-items:center;background:var(--soft);color:var(--gi);font:800 15px/1 var(--sans)}
+@media (orientation:landscape) and (max-height:560px) and (pointer:coarse){
+  .arc-play[data-look] .arc-play-top{padding:3px 10px}.arc-play[data-look] .arc-play-back{width:32px;height:32px;min-height:32px}.arc-play[data-look] .arc-play-back::before{content:'';position:absolute;inset:-6px}
+  .arc-play[data-look] .arc-play-name{font-size:16px}.arc-play[data-look] :is(.arc-play-diff,.arc-play-av){display:none} }
+/* the start menu: the way out, the name and the character, the choices as blocks, one button that never leaves the screen */
+.arc-menu{position:fixed;inset:0;z-index:125;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;align-items:center;padding:0 16px}
+.arc-menu .arcm-x{position:sticky;top:12px;margin:12px 0 0;align-self:flex-start;z-index:3;background:var(--gi);color:var(--g)}
+.arcm-card{width:min(680px,100%);margin:auto 0;padding:2px 0 12px;animation:arcmIn .24s cubic-bezier(.2,.8,.2,1)}
+@keyframes arcmIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.arcm-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px}
+.arcm-title{margin:0;font:900 clamp(40px,11.5vw,72px)/.92 var(--display);letter-spacing:-.055em;color:var(--gi);text-wrap:balance}
+/* a start page with one choice to make: its character is the page */
+.arc-menu.solo .arcm-head{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:14px}.arc-menu.solo .arcm-hero{order:-1;width:min(58vw,34vh,320px);height:min(58vw,34vh,320px)}
+.arc-menu.solo .arcm-how{margin-inline:auto}.arc-menu.solo .arcm-lbl{text-align:center}.arc-menu.solo .arcm-diff{display:flex;flex-wrap:wrap;justify-content:center}.arc-menu.solo .arcm-d{flex:0 1 106px}
+.arcm-how{margin:12px 0 0;max-width:34ch;font:700 17px/1.35 var(--sans);color:var(--gi)}
+.arcm-hero{width:clamp(112px,31vw,210px);height:clamp(112px,31vw,210px);display:grid;place-items:center;object-fit:contain}.arcm-av svg,.arcm-av img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 14px 12px rgba(20,22,26,.22))}
+.arcm-sec{margin-top:18px}
+.arcm-lbl{font:900 17px/1.1 var(--display);letter-spacing:-.02em;color:var(--gi);margin-bottom:8px}
+/* a row that scrolls sideways clips its own top and bottom: the room for the ring and the thick edge is inside it */
+.arcm-avrow,.arcm-opts-kart,.arcm-opts-scene,.arcm-opts-world{display:flex;gap:10px;overflow-x:auto;padding:5px 5px 11px;margin:0 -5px;scrollbar-width:none}
+.arcm-opts-chip,.arcm-diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(94px,1fr));gap:10px;padding:0 0 6px}
+.arcm-opt,.arcm-d,.arcm-av-b,.arcm-gar{border:0;cursor:pointer;background:var(--sg-grain,none),var(--block);color:var(--text);box-shadow:0 5px 0 var(--edge);border-radius:18px;font:800 16px/1.1 var(--sans)}
+.arcm-opt-chip,.arcm-d{min-height:52px;padding:8px 10px}
+.arcm-opt-img{flex:none;width:124px;padding:8px 8px 10px;display:flex;flex-direction:column;align-items:center;gap:7px}
+.arcm-opt-img img{width:108px;height:74px;object-fit:contain;pointer-events:none}.arcm-opts-scene .arcm-opt-img>img{object-fit:cover;border-radius:12px}
+.arcm-four{display:grid;grid-template-columns:1fr 1fr;gap:2px;width:108px;height:74px;overflow:hidden;border-radius:12px}.arcm-opt-img .arcm-four img{width:100%;height:100%;object-fit:cover}
+.arcm-av-b{flex:none;width:64px;height:64px;display:grid;place-items:center;padding:0}.arcm-av-b svg,.arcm-av-b img{width:50px;height:50px}
+:is(.arcm-opt,.arcm-d,.arcm-av-b).on{box-shadow:0 0 0 4px var(--gi)}
+.arcm-gar{display:block;width:100%;min-height:52px;margin-top:18px}
+.arcm-foot{position:sticky;bottom:0;z-index:2;width:calc(100% + 32px);margin:0 -16px;padding:22px 16px calc(16px + env(safe-area-inset-bottom));display:flex;justify-content:center;background:linear-gradient(transparent,var(--g) 40%)}
+.arcm-go{width:min(460px,100%);min-height:64px;border:0;border-radius:24px;background:var(--btn);color:var(--btn-t);font:900 24px/1 var(--display);letter-spacing:-.02em;cursor:pointer}
+:is(.arcm-opt,.arcm-d,.arcm-av-b,.arcm-gar,.arcm-go):active{transform:translateY(3px)}
+@media (orientation:landscape) and (max-height:560px){.arcm-title{font-size:38px}.arcm-hero,.arc-menu.solo .arcm-hero{width:104px;height:104px}.arcm-foot{padding:12px 16px 8px}.arcm-go{min-height:52px;font-size:20px}.arcm-sec{margin-top:12px}}
+@media (min-width:700px){.arcm-opts-kart,.arcm-opts-scene{flex-wrap:nowrap}.arcm-opts-kart .arcm-opt,.arcm-opts-scene .arcm-opt{flex:1 1 0}}
+/* how to play, and the end of a round: the whole screen, on the colour */
+.arc-play[data-look]:has(.sg-endcard){--g:#FFC233;--g2:#FFD566;--gi:#14161A;--soft:rgba(20,22,26,.12);--btn:#14161A;--btn-t:#FFFDF8}
+:root[data-mode="dusk"] .arc-play[data-look]:has(.sg-endcard){--g:#5A420A;--g2:#735510;--gi:#F7F5EF;--soft:rgba(255,255,255,.14);--btn:#FFC233;--btn-t:#14161A}
+.arc-play[data-look] #sg-card:is(:has(.sg-endcard),:has(.sg-howto)){--paper:inherit;--panel:inherit;--line:inherit;--ink:inherit;--muted:inherit;--text:inherit;--surface2:inherit;color:var(--gi);
+  overflow-y:auto;overscroll-behavior:contain;place-items:safe center;padding:78px 18px calc(18px + env(safe-area-inset-bottom));background:var(--comb) 50% 0,radial-gradient(circle at 50% 42%,var(--g2) 0 min(46vw,38vh),transparent calc(min(46vw,38vh) + 1px)),var(--g)}
+.arc-play[data-look] .sg-howto{position:static;display:block;width:min(520px,100%);background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border-radius:0;padding:0}
+.arc-play[data-look] .arc-play-host>.sg-howto,.arc-play[data-look] .gp-host>.sg-howto{position:absolute;inset:0;width:auto;display:grid;place-items:safe center;overflow-y:auto;padding:8px 18px 18px;background:var(--comb) 50% 0,radial-gradient(circle at 50% 42%,var(--g2) 0 min(46vw,38vh),transparent calc(min(46vw,38vh) + 1px)),var(--g)}
+.arc-play[data-look] .sg-howto-card{width:min(520px,100%);max-width:none;background:none;border-radius:0;padding:0;box-shadow:none;text-align:center;color:var(--gi)}
+.sg-howto-art .sg-hero{width:clamp(110px,24vh,190px);height:clamp(110px,24vh,190px);margin:0 auto}
+.arc-play[data-look] .sg-howto-h{font:900 clamp(36px,10vw,58px)/.94 var(--display);letter-spacing:-.055em;color:var(--gi)}
+.arc-play[data-look] .sg-howto-sub{font:700 17px/1.35 var(--sans);color:var(--gi);margin:10px auto 16px;max-width:38ch}
+.arc-play[data-look] .sg-howto-steps{counter-reset:s;margin:0 0 16px;padding:0;display:grid;gap:10px;text-align:left}
+.arc-play[data-look] .sg-howto-steps>*{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);align-items:center;gap:13px;margin:0;min-height:58px;padding:9px 14px 9px 10px;border-radius:20px;background:var(--sg-grain,none),var(--block);box-shadow:0 5px 0 var(--edge);color:var(--text);font:700 16px/1.25 var(--sans)}
+.arc-play[data-look] .sg-howto-steps>.sg-pw-legend::before{content:counter(s);width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:var(--k1);color:#14161A;font:900 19px/1 var(--display)}
+.arc-play[data-look] .sg-howto-steps>:nth-child(2)::before{background:var(--k2)}.arc-play[data-look] .sg-howto-steps>:nth-child(3)::before{background:var(--k3)}.arc-play[data-look] .sg-howto-steps>:nth-child(4)::before{background:var(--k4)}
+.arc-play[data-look] .sg-howto-steps.gp-how-l>li{grid-template-columns:58px minmax(0,1fr)}
+.arc-play[data-look] .sg-howto-go,.arc-play[data-look] .sg-end-btns .sg-rbtn.go{min-height:64px;border-radius:24px;background:var(--btn);color:var(--btn-t);box-shadow:none;font:900 24px/1.05 var(--display);letter-spacing:-.02em}
+.arc-play[data-look] .sg-endcard{width:min(540px,100%);max-width:none;max-height:none;overflow:visible;padding:0;gap:14px;background:none;border-radius:0;color:var(--gi);justify-items:center}
+.arc-play[data-look] .sg-end-h{font:900 clamp(34px,9.4vw,54px)/.96 var(--display);letter-spacing:-.05em;margin:0}
+.arc-play[data-look] .sg-end-sub{font:700 17px/1.3 var(--sans);color:var(--gi);margin:0}
+.arc-play[data-look] .sg-rstars{gap:10px;margin:0}.arc-play[data-look] .sg-rstar{width:54px;height:54px;filter:none}.arc-play[data-look] .sg-rstar path{fill:var(--soft);stroke:none}.arc-play[data-look] .sg-rstar.won path{fill:#FFFDF8;stroke:#14161A;stroke-width:1.7}
+:root[data-mode="dusk"] .arc-play[data-look] .sg-rstar.won path{fill:#FFC233;stroke:none}
+.arc-play[data-look] .sg-end-score{display:flex;flex-direction:column;align-items:center;gap:8px;font:900 clamp(76px,23vw,132px)/.8 var(--display);letter-spacing:-.07em;margin:4px 0 0}
+.arc-play[data-look] .sg-end-score span{font:900 24px/1 var(--display);letter-spacing:-.03em;text-transform:none;color:var(--gi);margin:0}
+.sg-end-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.sg-end-row:empty{display:none}
+.sg-end-best{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:var(--soft,rgba(20,22,26,.1));font:900 18px/1 var(--display);letter-spacing:-.02em}.sg-end-best.new{background:#8BE04E;color:#14161A}
+.arc-play[data-look] .sg-wordsum{max-width:none;margin:0}.arc-play[data-look] .sg-wordsum-h{font:900 17px/1.1 var(--display);letter-spacing:-.02em;text-transform:none;color:var(--gi);margin-bottom:10px}
+.arc-play[data-look] .sg-wordrow{gap:8px}
+.arc-play[data-look] .sg-wchip{min-height:44px;padding:0 15px;border:0;border-radius:15px;font:800 17px/1 var(--sans);background:var(--block);color:var(--text);box-shadow:0 4px 0 var(--edge);text-decoration:none}
+.arc-play[data-look] .sg-wchip.ok{background:var(--ok);color:#14161A}.arc-play[data-look] .sg-wchip.no{background:var(--fix-tint);color:var(--bad)}
+.arc-play[data-look] .sg-endcard .sg-rbtn{min-height:56px;border-radius:22px;padding:10px 18px;background:var(--sg-grain,none),var(--block);color:var(--text);box-shadow:0 5px 0 var(--edge);font:900 18px/1.1 var(--display);letter-spacing:-.02em;white-space:normal;width:100%}
+.arc-play[data-look] .sg-end-btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;max-width:none;width:100%;margin:2px 0 6px}
+.arc-play[data-look] .sg-end-btns .sg-rbtn{min-height:64px;font-size:21px}
+.arc-play[data-look] .gp-fin{max-width:none;margin:0;gap:9px}.arc-play[data-look] .gp-fin-row{font:700 16px/1.25 var(--sans);padding:0 2px}.arc-play[data-look] .gp-fin-row span,.arc-play[data-look] .gp-fin-row b{color:var(--gi)}.arc-play[data-look] .gp-pw-i{width:24px;height:24px}
+.arc-play[data-look] .gp-cup{padding:12px 14px;border-radius:20px;background:var(--block);color:var(--text)}.arc-play[data-look] .gp-cup-r{font:700 16px/1.2 var(--sans);padding:6px 8px;border-radius:12px}.arc-play[data-look] .gp-cup-r.me{background:var(--k1);color:#14161A}
+.arc-play[data-look] .gp-fin-kind{background:var(--soft);color:var(--gi);font:700 16px/1.3 var(--sans);border-radius:16px;padding:12px 14px}
+.arc-play[data-look] .gp-how-pic{border-radius:14px}
+/* the garage, over the start menu */
+.arc-menu .gp-gar{position:fixed;z-index:6;background:rgba(20,22,26,.5)}
+.arc-menu .gp-gar-card{background:var(--block);color:var(--text);border-radius:28px;padding:20px;gap:8px;width:min(460px,100%)}
+.arc-menu .gp-gar-h b{font:900 30px/1 var(--display);letter-spacing:-.05em}.arc-menu .gp-gar-h span{font:800 15px/1 var(--sans)}
+.arc-menu .gp-gar-x{width:48px;height:48px;border:0;border-radius:50%;background:var(--soft);color:var(--text)}
+.arc-menu .gp-gar-sec{font:900 17px/1.1 var(--display);letter-spacing:-.02em;text-transform:none;color:var(--text);margin-top:10px}
+.arc-menu .gp-gar-row{min-height:54px;padding:4px 8px;border-radius:16px}.arc-menu .gp-gar-row.on{background:var(--surface)}.arc-menu .gp-gar-row b{font:800 16px/1.2 var(--sans)}
+.arc-menu .gp-gar-b{border:0;border-radius:14px;background:var(--soft);color:var(--text);font:800 15px/1 var(--sans);padding:0 16px}.arc-menu .gp-gar-on,.arc-menu .gp-gar-ms{font:800 15px/1.2 var(--sans);color:var(--muted)}
+.arc-menu .gp-gar-go{min-height:60px;border-radius:22px;background:var(--btn);color:var(--btn-t);font:900 20px/1.1 var(--display);letter-spacing:-.02em}
+
+/* Type Blaster in the look: the picture is a block, the meaning a block in it, the word being typed solid letters */
+.sb-stage[data-look="blaster"] .tb-scene{border-radius:26px;box-shadow:0 6px 0 var(--edge)}
+.tb-shields{display:flex;gap:5px;align-items:center}.tb-shields svg{width:21px;height:23px;color:var(--gi)}
+.sb-stage[data-look="blaster"] .tb-clue{left:10px;right:10px;top:10px;min-height:48px;padding:9px 14px;border-radius:16px;background:var(--block);color:var(--text);box-shadow:0 4px 0 var(--edge)}
+.sb-stage[data-look="blaster"] .tb-clue:has(.tb-mean:empty){background:none;box-shadow:none}
+.sb-stage[data-look="blaster"] .tb-clue .sg-cardmean{color:var(--text);font:700 16px/1.28 var(--sans);-webkit-line-clamp:3}
+.sb-stage[data-look="blaster"] .tb-ftag{font:900 15px/1 var(--display);padding:5px 10px;background:#FFFDF8;color:#14161A}.sb-stage[data-look="blaster"] .tb-foe.on .tb-ftag{background:#FFC233}
+.sb-stage[data-look="blaster"] .tb-pilot{background:#FFC233;box-shadow:0 0 0 4px #14161A}
+.sb-stage[data-look="blaster"] .tb-entry{width:min(100%,640px);grid-template-columns:120px minmax(0,1fr) 120px;gap:12px}.sb-stage[data-look="blaster"] .tb-entry.nofire{grid-template-columns:52px minmax(0,1fr) 52px;gap:8px}
+.sb-stage[data-look="blaster"] .tb-say{width:52px;height:52px;border-radius:50%;background:var(--btn);color:var(--btn-t)}.sb-stage[data-look="blaster"] .tb-entry:not(.nofire) .tb-say{width:100%;border-radius:20px;background:var(--block);color:var(--text)}
+.sb-stage[data-look="blaster"] .tb-fire{min-height:52px;border-radius:20px;background:var(--btn);color:var(--btn-t);box-shadow:none;font:900 20px/1 var(--display);letter-spacing:-.02em}
+.sb-stage[data-look="blaster"] .tb-typed{container-type:inline-size;width:100%;min-height:52px;padding:0;background:none;gap:4px;flex-wrap:nowrap}
+.sb-stage[data-look="blaster"] .tb-typed .sg-slot{flex:none;box-sizing:border-box;width:min(40px,calc((100cqw - (var(--n,8) - 1)*4px)/var(--n,8)));height:46px;line-height:46px;border:0;border-radius:min(12px,1.6cqw + 4px);background:var(--soft);color:var(--text);font:900 min(24px,calc(76cqw/var(--n,8)))/46px var(--sans)}
+.sb-stage[data-look="blaster"] .tb-typed .sg-slot.fill{background:var(--block);box-shadow:0 4px 0 var(--edge)}
+.tb-foe.gold .tb-glitch{filter:sepia(1) saturate(4.5) hue-rotate(-8deg) brightness(1.12)}.sb-stage[data-look="blaster"] .tb-foe.gold .tb-ftag{background:#FFC233;color:#14161A}
+.tb-burst{position:absolute;z-index:6;width:0;height:0;pointer-events:none}
+.tb-burst i{position:absolute;width:14px;height:14px;margin:-7px;border-radius:5px;animation:tbChip .62s cubic-bezier(.15,.7,.3,1) forwards}
+@keyframes tbChip{from{transform:translate(0,0) scale(.6)}70%{opacity:1}to{transform:translate(var(--x),var(--y)) rotate(160deg) scale(1);opacity:0}}
+.tb-burst b{position:absolute;left:0;top:-14px;transform:translateX(-50%);white-space:nowrap;padding:9px 16px;border-radius:18px;background:#14161A;color:#FFC233;font:900 18px/1 var(--display);letter-spacing:-.02em}
+
+/* Honeycomb Run in the look */
+.sb-stage[data-look="honeycomb"] .hc-wrap canvas{border-radius:26px;box-shadow:0 6px 0 var(--edge)}
+.hc-gates{display:flex;justify-content:center;width:100%}.sb-stage[data-look] .hc-lives{flex-wrap:nowrap}.hc-lives svg{flex:none;width:18px;height:17px}
+.sb-stage[data-look="honeycomb"] #hc-time{font-variant-numeric:tabular-nums;font-size:16px}
+.sb-stage:is([data-look="honeycomb"],[data-look="blaster"]) .sg-st-side.r .sg-st-stat{padding:0 8px}
+.sb-stage[data-look="honeycomb"] .sg-dbtn{width:62px;height:58px;border-radius:20px;background:var(--sg-grain),var(--block);color:var(--text);box-shadow:0 5px 0 var(--edge)}.sb-stage[data-look="honeycomb"] .sg-dbtn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--edge)}
+/* the maze is as tall as its box, never as its canvas: with the letter keys up, the word card stood over the first row of them (a to g) */
+.sb-stage[data-look="honeycomb"] .sg-st-region{grid-template-rows:minmax(0,1fr)}.sb-stage[data-look="honeycomb"] .hc-wrap{min-height:0}.sb-stage[data-look="honeycomb"] .hc-wrap:has(.hc-card){overflow:hidden;border-radius:26px}
+.sb-stage[data-look="honeycomb"] .hc-cardhost{background:rgba(20,22,26,.46);border-radius:26px}
+.sb-stage[data-look="honeycomb"] .hc-card{width:min(480px,100%);max-width:none;padding:20px;gap:12px;border-radius:28px;background:var(--sg-grain),var(--block);color:var(--text);box-shadow:0 6px 0 var(--edge)}
+.sb-stage[data-look="honeycomb"] .hc-card>b{font:900 24px/1.08 var(--display);letter-spacing:-.04em}
+.sb-stage[data-look="honeycomb"] .hc-card .sg-cardw{width:60px;height:60px;justify-self:center;border:0;border-radius:50%;display:grid;place-items:center;background:var(--btn);color:var(--btn-t);cursor:pointer}
+.sb-stage[data-look="honeycomb"] .hc-card .sg-cardmean{font:700 17px/1.32 var(--sans);color:var(--text)}
+.sb-stage[data-look="honeycomb"] .hc-card input{height:58px;border:0;border-radius:18px;background:var(--surface);color:var(--text);font:800 26px/1 var(--sans);letter-spacing:.04em;outline-offset:2px}
+.sb-stage[data-look="honeycomb"] .hc-card .sg-rbtn.go{min-width:92px;border-radius:18px;background:var(--btn);color:var(--btn-t);box-shadow:none;font:900 20px/1 var(--display)}
+.sb-stage[data-look="honeycomb"] .hc-later{font:800 16px/1 var(--sans);color:var(--muted)}

@@ -1,0 +1,13497 @@
+{
+ "bee": "eecba3cdd7b87d51fa0cde9b72d55814ac14f827",
+ "inBee": 37637,
+ "here": 37272,
+ "heldBack": 365,
+ "heldBy": {
+  "the same question": 14,
+  "the question prints its answer": 182,
+  "too old": 26,
+  "violence": 43,
+  "stigma": 7,
+  "insult": 24,
+  "drugs": 9,
+  "a choice is cut off": 37,
+  "not for children": 13,
+  "identity": 3,
+  "sexual": 4,
+  "kid-safe": 1,
+  "broken grammar": 2
+ },
+ "held": [
+  {
+   "id": "t400",
+   "topic": "bugs",
+   "level": 1,
+   "why": "the same question as t1",
+   "q": "How many legs does a spider have?",
+   "a": "Eight"
+  },
+  {
+   "id": "t1295",
+   "topic": "numbers",
+   "level": 1,
+   "why": "the same question as t900",
+   "q": "How many wheels does a bicycle have?",
+   "a": "2"
+  },
+  {
+   "id": "t1959",
+   "topic": "sports",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In the game of darts, what do you throw at the board?",
+   "a": "Darts"
+  },
+  {
+   "id": "t2067",
+   "topic": "story",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "What colour is Little Red Riding Hood's cloak?",
+   "a": "Red"
+  },
+  {
+   "id": "t2082",
+   "topic": "story",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In The Frog Prince, what does the frog turn into?",
+   "a": "A prince"
+  },
+  {
+   "id": "t2929",
+   "topic": "machines",
+   "level": 1,
+   "why": "the same question as t910",
+   "q": "Which tool twists screws into wood?",
+   "a": "Screwdriver"
+  },
+  {
+   "id": "t3062",
+   "topic": "myth",
+   "level": 1,
+   "why": "the same question as t1161",
+   "q": "Thor, the Norse god of thunder, carries a magic what?",
+   "a": "Hammer"
+  },
+  {
+   "id": "t3128",
+   "topic": "numbers",
+   "level": 1,
+   "why": "the same question as t2916",
+   "q": "How many wheels does a tricycle have?",
+   "a": "3"
+  },
+  {
+   "id": "t3540",
+   "topic": "weather",
+   "level": 1,
+   "why": "the same question as t2216",
+   "q": "What do we call very light, gentle rain?",
+   "a": "A drizzle"
+  },
+  {
+   "id": "t3554",
+   "topic": "weather",
+   "level": 1,
+   "why": "the same question as t2207",
+   "q": "Which tool tells you how hot or cold it is?",
+   "a": "A thermometer"
+  },
+  {
+   "id": "t3676",
+   "topic": "world",
+   "level": 1,
+   "why": "the same question as t2327",
+   "q": "Which ocean is the biggest?",
+   "a": "The Pacific Ocean"
+  },
+  {
+   "id": "t5950",
+   "topic": "bugs",
+   "level": 1,
+   "why": "too old for level 1: naked",
+   "q": "What is a baby bird that has just hatched and cannot yet fly called?",
+   "a": "Chick"
+  },
+  {
+   "id": "t6331",
+   "topic": "bugs",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "A 'stick insect' is named because it looks just like a…?",
+   "a": "Stick"
+  },
+  {
+   "id": "t6813",
+   "topic": "ocean",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "After hatching on the beach, baby sea turtles hurry toward the...?",
+   "a": "Sea"
+  },
+  {
+   "id": "t6867",
+   "topic": "ocean",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Which simple sea animal has no brain, no heart, and soaks up water like a bath sponge?",
+   "a": "Sponge"
+  },
+  {
+   "id": "t6916",
+   "topic": "ocean",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "The sea lion got its name because the males have a thick mane like a...?",
+   "a": "Lion"
+  },
+  {
+   "id": "t7788",
+   "topic": "space",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "When we say 'half-moon', how much of the Moon's circle can we see shining?",
+   "a": "Half"
+  },
+  {
+   "id": "t8662",
+   "topic": "body",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "On which finger do people often wear a ring?",
+   "a": "Finger"
+  },
+  {
+   "id": "t9525",
+   "topic": "plants",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "What do we call the skin we peel off a banana or orange?",
+   "a": "the peel"
+  },
+  {
+   "id": "t10406",
+   "topic": "food",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Which orange vegetable is called a 'sweet' potato?",
+   "a": "Sweet potato"
+  },
+  {
+   "id": "t11289",
+   "topic": "sports",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In jump rope, what do you swing under your feet again and again?",
+   "a": "A rope"
+  },
+  {
+   "id": "t11294",
+   "topic": "sports",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In a sack race, you hop to the finish with your legs inside a what?",
+   "a": "A sack"
+  },
+  {
+   "id": "t11297",
+   "topic": "sports",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Which sport happens in a swimming pool?",
+   "a": "Swimming"
+  },
+  {
+   "id": "t11307",
+   "topic": "sports",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In the card game Snap, what do you shout when two matching cards appear?",
+   "a": "Snap!"
+  },
+  {
+   "id": "t11320",
+   "topic": "sports",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In bingo, what do you shout when you finish your card?",
+   "a": "Bingo!"
+  },
+  {
+   "id": "t11551",
+   "topic": "sports",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "What do table tennis players stand around to play their game?",
+   "a": "A table"
+  },
+  {
+   "id": "t11553",
+   "topic": "sports",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Which part of the body do soccer players use to 'head' the ball?",
+   "a": "The head"
+  },
+  {
+   "id": "t11793",
+   "topic": "sports",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Which sport is played in a bowling alley?",
+   "a": "Bowling"
+  },
+  {
+   "id": "t11814",
+   "topic": "sports",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "The tall posts on either side of a soccer goal are called goal...?",
+   "a": "Posts"
+  },
+  {
+   "id": "t12487",
+   "topic": "music",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In the song 'Head, Shoulders, Knees and Toes', what comes right after shoulders?",
+   "a": "Knees"
+  },
+  {
+   "id": "t13149",
+   "topic": "myth",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "The word 'mermaid' is built from an old word for sea plus 'maid'. So it means a maid of the what?",
+   "a": "Sea"
+  },
+  {
+   "id": "t15771",
+   "topic": "history",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "A treasure map shows where treasure is buried. What do we call the drawing of the land?",
+   "a": "A map"
+  },
+  {
+   "id": "t15825",
+   "topic": "science",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "What do we call a scientist who works in a laboratory doing experiments?",
+   "a": "A scientist"
+  },
+  {
+   "id": "t15840",
+   "topic": "science",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "A young cat, dog, and rabbit are all examples of an animal's...?",
+   "a": "Young"
+  },
+  {
+   "id": "t15906",
+   "topic": "science",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "A person who studies the tiny living things seen only under a microscope needs a...?",
+   "a": "Microscope"
+  },
+  {
+   "id": "t17215",
+   "topic": "numbers",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "All the socks in the drawer are red. You grab one sock. What colour is it?",
+   "a": "Red"
+  },
+  {
+   "id": "t17602",
+   "topic": "weather",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "A weather report on TV tells you what tomorrow's what will be?",
+   "a": "Weather"
+  },
+  {
+   "id": "t17635",
+   "topic": "weather",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "What do we call a very big wind storm with lots of rain?",
+   "a": "A storm"
+  },
+  {
+   "id": "t17658",
+   "topic": "weather",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "What do we call the season word 'spring' when it means the time of year?",
+   "a": "A season"
+  },
+  {
+   "id": "t18505",
+   "topic": "machines",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "What do we call a cart with two wheels that a horse pulls?",
+   "a": "Cart"
+  },
+  {
+   "id": "t18559",
+   "topic": "machines",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "What is the tunnel under a river or a city called that trains run through?",
+   "a": "Tunnel"
+  },
+  {
+   "id": "t19362",
+   "topic": "art",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Rubbing a crayon over paper placed on a leaf makes a leaf?",
+   "a": "Rubbing"
+  },
+  {
+   "id": "t19760",
+   "topic": "art",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "What is the correct plural of 'box', as in paint boxes?",
+   "a": "Boxes"
+  },
+  {
+   "id": "t20303",
+   "topic": "fest",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Hot cross buns, eaten at Easter, have which shape marked on top?",
+   "a": "A cross"
+  },
+  {
+   "id": "t20320",
+   "topic": "fest",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Which animal do people watch for a weather prediction on Groundhog Day?",
+   "a": "A groundhog"
+  },
+  {
+   "id": "t20335",
+   "topic": "fest",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Which festival treat is a stack of pancakes eaten on Pancake Day?",
+   "a": "Pancakes"
+  },
+  {
+   "id": "t21127",
+   "topic": "story",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In The Princess and the Pea, what tiny thing is hidden under all the mattresses?",
+   "a": "A pea"
+  },
+  {
+   "id": "t21151",
+   "topic": "story",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In Stone Soup, what do the clever travelers start their soup with?",
+   "a": "A stone"
+  },
+  {
+   "id": "t21180",
+   "topic": "story",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "A baby duck, like the little hero of The Ugly Duckling, is called a what?",
+   "a": "Duckling"
+  },
+  {
+   "id": "t21220",
+   "topic": "story",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "'Hot cross buns! One a penny, two a ___.'",
+   "a": "Penny"
+  },
+  {
+   "id": "t21261",
+   "topic": "story",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "A very short story you read to a child at bedtime is called a bedtime what?",
+   "a": "Story"
+  },
+  {
+   "id": "t22039",
+   "topic": "words",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "What is the correct word for more than one sheep?",
+   "a": "Sheep"
+  },
+  {
+   "id": "t22949",
+   "topic": "lit",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In 'The Secret Garden', what does Mary Lennox discover behind a hidden door?",
+   "a": "a garden"
+  },
+  {
+   "id": "t23004",
+   "topic": "lit",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In 'Around the World in Eighty Days', how many days does the traveller have?",
+   "a": "eighty"
+  },
+  {
+   "id": "t23031",
+   "topic": "lit",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In Roald Dahl's 'James and the Giant Peach', James travels inside a giant…?",
+   "a": "peach"
+  },
+  {
+   "id": "t23809",
+   "topic": "ent",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In The Lion King, what animal is Simba?",
+   "a": "A lion"
+  },
+  {
+   "id": "t23891",
+   "topic": "ent",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In Kung Fu Panda, Po is a kung-fu-loving…?",
+   "a": "Panda"
+  },
+  {
+   "id": "t23897",
+   "topic": "ent",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "In How to Train Your Dragon, Toothless is a…?",
+   "a": "Dragon"
+  },
+  {
+   "id": "t23921",
+   "topic": "ent",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Puss in Boots is a clever cat famous for wearing…?",
+   "a": "Boots"
+  },
+  {
+   "id": "t23937",
+   "topic": "ent",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "The cartoon Pink Panther is a panther of what color?",
+   "a": "Pink"
+  },
+  {
+   "id": "t24718",
+   "topic": "brands",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "What game piece is on the Domino's Pizza logo?",
+   "a": "A domino"
+  },
+  {
+   "id": "t24813",
+   "topic": "brands",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Pizza Hut, Domino's and Papa John's all mainly sell...?",
+   "a": "Pizza"
+  },
+  {
+   "id": "t24822",
+   "topic": "brands",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Which animal is on the Penguin Books logo?",
+   "a": "A penguin"
+  },
+  {
+   "id": "t24835",
+   "topic": "brands",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Which candy brand's name is just two letters and an 'and' sign: M&M's?",
+   "a": "M&M's"
+  },
+  {
+   "id": "t25650",
+   "topic": "quotes",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Fred Rogers said: 'There are three ways to ultimate success: be kind, be kind, and be ___.' Be what?",
+   "a": "kind"
+  },
+  {
+   "id": "t25675",
+   "topic": "quotes",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "'Vision without action is a daydream.' This Japanese proverb warns that a plan without work is just a...?",
+   "a": "daydream"
+  },
+  {
+   "id": "t25697",
+   "topic": "quotes",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "'Give a person a fish and you feed them for a day; teach them to ___ and you feed them for a lifetime.'",
+   "a": "fish"
+  },
+  {
+   "id": "t25767",
+   "topic": "quotes",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "Ray Bradbury's advice: 'Love what you do and do what you ___.' What completes it?",
+   "a": "love"
+  },
+  {
+   "id": "t29186",
+   "topic": "explore",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "What precious cloth gave the Silk Road its name?",
+   "a": "Silk"
+  },
+  {
+   "id": "t678",
+   "topic": "food",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Maple syrup comes from the sap of which tree?",
+   "a": "Maple"
+  },
+  {
+   "id": "t1348",
+   "topic": "numbers",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "A shape with four equal sides and four square corners is a…?",
+   "a": "Square"
+  },
+  {
+   "id": "t4086",
+   "topic": "body",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Complete the saying: “grin from ear to ____”",
+   "a": "Ear"
+  },
+  {
+   "id": "t4267",
+   "topic": "myth",
+   "level": 2,
+   "why": "violence: slaughter",
+   "q": "Complete the simile: “like a ____ to the slaughter”",
+   "a": "Lamb"
+  },
+  {
+   "id": "t5218",
+   "topic": "animals",
+   "level": 2,
+   "why": "violence: murder",
+   "q": "What do we call a group of mice?",
+   "a": "A mischief"
+  },
+  {
+   "id": "t5979",
+   "topic": "bugs",
+   "level": 2,
+   "why": "violence: Murder",
+   "q": "What is the collective name for a group of flamingos?",
+   "a": "Flamboyance"
+  },
+  {
+   "id": "t6955",
+   "topic": "ocean",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Which is bigger: the Pacific Ocean or all of Earth's land put together?",
+   "a": "The Pacific Ocean"
+  },
+  {
+   "id": "t7903",
+   "topic": "space",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "India's Mars mission was nicknamed 'Mangalyaan'. What does 'Mangal' mean?",
+   "a": "Mars"
+  },
+  {
+   "id": "t8756",
+   "topic": "body",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Which red blood cells carry oxygen to every part of your body?",
+   "a": "Red blood cells"
+  },
+  {
+   "id": "t8851",
+   "topic": "body",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Which travels through your body inside blood vessels?",
+   "a": "Blood"
+  },
+  {
+   "id": "t8852",
+   "topic": "body",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Which is bigger, one of your kidneys or your heart?",
+   "a": "Your heart"
+  },
+  {
+   "id": "t8853",
+   "topic": "body",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Which grows faster, the hair on your head or the nails on your toes?",
+   "a": "Hair on your head"
+  },
+  {
+   "id": "t8890",
+   "topic": "body",
+   "level": 2,
+   "why": "stigma: Insanity",
+   "q": "Which word describes the body's ability to fight off a germ it has met before?",
+   "a": "Immunity"
+  },
+  {
+   "id": "t9601",
+   "topic": "plants",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Which crop plant’s seeds are pressed to make cooking oil, like sunflower?",
+   "a": "sunflower"
+  },
+  {
+   "id": "t9619",
+   "topic": "plants",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "What do we call a hedge or row of shrubs planted as a leafy wall?",
+   "a": "a hedge"
+  },
+  {
+   "id": "t9897",
+   "topic": "plants",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Which crop grows in pods and gives us peanut butter?",
+   "a": "peanut"
+  },
+  {
+   "id": "t10550",
+   "topic": "food",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Which vegetable is called 'eggplant' in America and 'aubergine' in Britain?",
+   "a": "Eggplant"
+  },
+  {
+   "id": "t10607",
+   "topic": "food",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Which knobbly root adds warm spice to gingerbread and ginger tea?",
+   "a": "Ginger"
+  },
+  {
+   "id": "t11587",
+   "topic": "sports",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "In Uno, what must you shout when you have only one card left?",
+   "a": "'Uno!'"
+  },
+  {
+   "id": "t12291",
+   "topic": "music",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "In the famous ballet 'Swan Lake', the main dancer plays a princess turned into a…?",
+   "a": "Swan"
+  },
+  {
+   "id": "t14257",
+   "topic": "world",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "The '-land' ending in England, Iceland and Thailand simply means...?",
+   "a": "Land"
+  },
+  {
+   "id": "t15665",
+   "topic": "history",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "What are the ruins of an ancient building or city called?",
+   "a": "Ruins"
+  },
+  {
+   "id": "t15688",
+   "topic": "history",
+   "level": 2,
+   "why": "too old for level 2: beer",
+   "q": "Which drink did ancient Egyptians make from barley?",
+   "a": "Beer"
+  },
+  {
+   "id": "t15951",
+   "topic": "science",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "A word meaning 'to eat plants' is 'herbivore.' The part 'vore' means...?",
+   "a": "To eat"
+  },
+  {
+   "id": "t17834",
+   "topic": "weather",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "What is the past tense of 'blow', as in the wind blew?",
+   "a": "Blew"
+  },
+  {
+   "id": "t18705",
+   "topic": "machines",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "What is the plural of 'aircraft'?",
+   "a": "aircraft"
+  },
+  {
+   "id": "t18722",
+   "topic": "machines",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Which machine is used to hoist a car engine out of the engine bay?",
+   "a": "Hoist"
+  },
+  {
+   "id": "t19438",
+   "topic": "art",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "The color 'orange' is named after which fruit?",
+   "a": "The orange"
+  },
+  {
+   "id": "t19814",
+   "topic": "art",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Which solid shape rises to a single point, like an ice-cream cone?",
+   "a": "A cone"
+  },
+  {
+   "id": "t21356",
+   "topic": "story",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "'Ride a cock-horse to Banbury Cross, to see a fine lady upon a white ___.'",
+   "a": "Horse"
+  },
+  {
+   "id": "t21390",
+   "topic": "story",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "In Grimm's The Bremen Town Musicians, what do the animals want to become?",
+   "a": "Town musicians"
+  },
+  {
+   "id": "t22357",
+   "topic": "words",
+   "level": 2,
+   "why": "too old for level 2: Beer",
+   "q": "Which word sounds exactly like 'bare'?",
+   "a": "Bear"
+  },
+  {
+   "id": "t22382",
+   "topic": "words",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "What is the plural of 'deer'?",
+   "a": "Deer"
+  },
+  {
+   "id": "t23087",
+   "topic": "lit",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "In 'The Canterbury Tales', where are the pilgrims travelling to?",
+   "a": "Canterbury"
+  },
+  {
+   "id": "t23135",
+   "topic": "lit",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Which poem begins 'Tyger Tyger, burning bright, in the forests of the night'?",
+   "a": "The Tyger"
+  },
+  {
+   "id": "t23144",
+   "topic": "lit",
+   "level": 2,
+   "why": "insult: stupid",
+   "q": "Which novelist wrote 'The person who has not pleasure in a good novel must be intolerably stupid'?",
+   "a": "Jane Austen"
+  },
+  {
+   "id": "t23169",
+   "topic": "lit",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Which word means a story handed down for generations that may mix fact and legend?",
+   "a": "legend"
+  },
+  {
+   "id": "t24951",
+   "topic": "brands",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "The 'watt', a unit of power, is named after engineer James...?",
+   "a": "Watt"
+  },
+  {
+   "id": "t24960",
+   "topic": "brands",
+   "level": 2,
+   "why": "drugs: heroin",
+   "q": "'Aspirin', 'heroin' and 'escalator' are examples of what happening to trademarks?",
+   "a": "Becoming everyday words"
+  },
+  {
+   "id": "t24967",
+   "topic": "brands",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Kit Kat's slogan invites you to 'Have a break, have a...'?",
+   "a": "Kit Kat"
+  },
+  {
+   "id": "t24974",
+   "topic": "brands",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "The moustached man on the Pringles can is nicknamed Julius...?",
+   "a": "Pringles"
+  },
+  {
+   "id": "t25782",
+   "topic": "quotes",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "A saying often credited to Harriet Tubman goes: 'If you are tired, keep going; if you are scared, keep going; if you are hungry, keep ___.'",
+   "a": "going"
+  },
+  {
+   "id": "t25792",
+   "topic": "quotes",
+   "level": 2,
+   "why": "insult: stupid",
+   "q": "A famous saying warns that if you judge a fish by its ability to climb a tree, it will believe it is stupid. The point?",
+   "a": "Everyone is smart in their own way"
+  },
+  {
+   "id": "t25794",
+   "topic": "quotes",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Kipling's six honest serving-men are 'What and Why and When and How and Where and ___.' And who?",
+   "a": "Who"
+  },
+  {
+   "id": "t25805",
+   "topic": "quotes",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Who said: 'I'm not the next Usain Bolt or Michael Phelps. I'm the first Simone Biles'?",
+   "a": "Simone Biles"
+  },
+  {
+   "id": "t25828",
+   "topic": "quotes",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "Zig Ziglar said: 'You don't have to be great to start, but you have to start to be ___.'",
+   "a": "great"
+  },
+  {
+   "id": "t26749",
+   "topic": "india",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "India's Mars orbiter carried a camera that sent back famous full-disc pictures of what?",
+   "a": "Mars"
+  },
+  {
+   "id": "t26786",
+   "topic": "india",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "The soft goat wool called pashmina takes its name from a word meaning what?",
+   "a": "Wool"
+  },
+  {
+   "id": "t28453",
+   "topic": "langs",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "What is the plural of \"sheep\"?",
+   "a": "Sheep"
+  },
+  {
+   "id": "t28493",
+   "topic": "langs",
+   "level": 2,
+   "why": "too old for level 2: alcohol",
+   "q": "Which of these English words came from Arabic?",
+   "a": "Algebra"
+  },
+  {
+   "id": "t30207",
+   "topic": "eponyms",
+   "level": 2,
+   "why": "too old for level 2: wine",
+   "q": "Which word meaning \"heat treatment of food\" comes from a French chemist?",
+   "a": "Pasteurization"
+  },
+  {
+   "id": "t30522",
+   "topic": "eponyms",
+   "level": 2,
+   "why": "violence: beheaded",
+   "q": "Which word meaning \"idealistic\" comes from an ideal island in Thomas More's 1516 book?",
+   "a": "Utopian"
+  },
+  {
+   "id": "t30771",
+   "topic": "eponyms",
+   "level": 2,
+   "why": "too old for level 2: wine",
+   "q": "Which word meaning \"to heat a liquid briefly to destroy harmful microbes\" comes from a French chemist and microbiologist?",
+   "a": "Pasteurize"
+  },
+  {
+   "id": "t30921",
+   "topic": "eponyms",
+   "level": 2,
+   "why": "too old for level 2: tequila",
+   "q": "Which word meaning \"a Mexican spirit distilled from blue agave\" comes from a town in the Mexican state of Jalisco?",
+   "a": "tequila"
+  },
+  {
+   "id": "t30933",
+   "topic": "eponyms",
+   "level": 2,
+   "why": "too old for level 2: wine",
+   "q": "Which word meaning \"a slow-cooked Italian meat and tomato sauce\" comes from a city in northern Italy famous for its cooking?",
+   "a": "bolognese"
+  },
+  {
+   "id": "t30935",
+   "topic": "eponyms",
+   "level": 2,
+   "why": "too old for level 2: wine",
+   "q": "Which word meaning \"a red wine from the region around one French port\" comes from a port city in south-west France?",
+   "a": "bordeaux"
+  },
+  {
+   "id": "t460",
+   "topic": "bugs",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "How many spots does a common seven-spot ladybird have?",
+   "a": "Seven"
+  },
+  {
+   "id": "t2618",
+   "topic": "body",
+   "level": 3,
+   "why": "the same question as t317",
+   "q": "What is the longest bone in the human body?",
+   "a": "Thigh bone"
+  },
+  {
+   "id": "t4078",
+   "topic": "myth",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "Complete the saying: “go from strength to ____”",
+   "a": "Strength"
+  },
+  {
+   "id": "t4138",
+   "topic": "myth",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "Complete the saying: “fight the good ____”",
+   "a": "Fight"
+  },
+  {
+   "id": "t4277",
+   "topic": "words",
+   "level": 3,
+   "why": "a choice is cut off",
+   "q": "What does “nostalgia” mean?",
+   "a": "Longing for something past"
+  },
+  {
+   "id": "t4290",
+   "topic": "words",
+   "level": 3,
+   "why": "a choice is cut off",
+   "q": "What does “gutturals” mean?",
+   "a": "A consonant articulated in the back of the mouth or throat"
+  },
+  {
+   "id": "t4300",
+   "topic": "words",
+   "level": 3,
+   "why": "a choice is cut off",
+   "q": "What does “concisest” mean?",
+   "a": "Expressing much in few words"
+  },
+  {
+   "id": "t4304",
+   "topic": "words",
+   "level": 3,
+   "why": "a choice is cut off",
+   "q": "What does “adverbial” mean?",
+   "a": "A word or group of words function as an adverb"
+  },
+  {
+   "id": "t4308",
+   "topic": "words",
+   "level": 3,
+   "why": "a choice is cut off",
+   "q": "What does “enciphers” mean?",
+   "a": "Convert ordinary language into code"
+  },
+  {
+   "id": "t4548",
+   "topic": "fest",
+   "level": 3,
+   "why": "violence: slaughtered",
+   "q": "What does the saying “kick the bucket” mean?",
+   "a": "To die (humorous)"
+  },
+  {
+   "id": "t5335",
+   "topic": "animals",
+   "level": 3,
+   "why": "violence: murder",
+   "q": "What is the unusual name for a group of jellyfish drifting together?",
+   "a": "A smack"
+  },
+  {
+   "id": "t6032",
+   "topic": "bugs",
+   "level": 3,
+   "why": "violence: Murder",
+   "q": "What is the collective noun for a group of eagles?",
+   "a": "Convocation"
+  },
+  {
+   "id": "t6551",
+   "topic": "bugs",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "Which bird's name became a word for a wonderfully happy song, as in 'a lark of a day'?",
+   "a": "Lark"
+  },
+  {
+   "id": "t7111",
+   "topic": "ocean",
+   "level": 3,
+   "why": "not for children: sex",
+   "q": "Clownfish are all born male; what can the largest one in a group become?",
+   "a": "A female"
+  },
+  {
+   "id": "t8009",
+   "topic": "space",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "In China, people who fly to space are often called taikonauts, from a word meaning what?",
+   "a": "Space"
+  },
+  {
+   "id": "t9035",
+   "topic": "body",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "What is the thin fluid that drains from your tissues into lymph vessels called?",
+   "a": "Lymph"
+  },
+  {
+   "id": "t9667",
+   "topic": "plants",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "The word \"verdant,\" used for lush green fields, comes from a root meaning...?",
+   "a": "green"
+  },
+  {
+   "id": "t9990",
+   "topic": "plants",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "The root \"xer\" in \"xeriscaping,\" a dry-climate garden style, means...?",
+   "a": "dry"
+  },
+  {
+   "id": "t11404",
+   "topic": "sports",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "How many frames make up one full game of ten-pin bowling?",
+   "a": "Ten"
+  },
+  {
+   "id": "t11433",
+   "topic": "sports",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "The root 'aqua' in 'aquatics', the group of Olympic water sports, means...?",
+   "a": "Water"
+  },
+  {
+   "id": "t17975",
+   "topic": "weather",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "'Tropical' comes from a Greek word meaning what — the point where the Sun seems to turn back?",
+   "a": "A turn"
+  },
+  {
+   "id": "t19479",
+   "topic": "art",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "Oil paint is made by mixing colored pigment with what?",
+   "a": "Oil"
+  },
+  {
+   "id": "t19517",
+   "topic": "art",
+   "level": 3,
+   "why": "drugs: cannabis",
+   "q": "The word 'canvas' originally referred to which plant fiber?",
+   "a": "Hemp"
+  },
+  {
+   "id": "t19951",
+   "topic": "art",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "The prefix 'peri' in 'perimeter', the line around a shape, means?",
+   "a": "Around"
+  },
+  {
+   "id": "t19953",
+   "topic": "art",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "The prefix 'proto' in 'prototype', the first model of a design, means?",
+   "a": "First"
+  },
+  {
+   "id": "t20603",
+   "topic": "fest",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "A 'novena', nine days of prayers before some feasts, is named from the word for what?",
+   "a": "Nine"
+  },
+  {
+   "id": "t21460",
+   "topic": "story",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "In Andersen's The Wild Swans, Elisa's eleven brothers are turned into what?",
+   "a": "Swans"
+  },
+  {
+   "id": "t21519",
+   "topic": "story",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "A poem written to praise or celebrate something, like 'Ode to Autumn,' is an what?",
+   "a": "Ode"
+  },
+  {
+   "id": "t23255",
+   "topic": "lit",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "'In Xanadu did Kubla Khan a stately pleasure-dome decree' opens which poem?",
+   "a": "Kubla Khan"
+  },
+  {
+   "id": "t23276",
+   "topic": "lit",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "Which novel by George Eliot is set in the town of Middlemarch?",
+   "a": "Middlemarch"
+  },
+  {
+   "id": "t23278",
+   "topic": "lit",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "Which Austen novel features the matchmaking heroine Emma Woodhouse?",
+   "a": "Emma"
+  },
+  {
+   "id": "t23351",
+   "topic": "lit",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "Which novel features the runaway boy David Balfour being kidnapped at sea?",
+   "a": "Kidnapped"
+  },
+  {
+   "id": "t24259",
+   "topic": "ent",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "A puppet's control bar or paddle held by the puppeteer is often called the…?",
+   "a": "Control"
+  },
+  {
+   "id": "t25101",
+   "topic": "brands",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "'Mazda' is often linked to the ancient Persian god of light, Ahura...?",
+   "a": "Mazda"
+  },
+  {
+   "id": "t25134",
+   "topic": "brands",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "'Bowler hat' is named after the London hatmakers who first made it - the ___ brothers.",
+   "a": "Bowler"
+  },
+  {
+   "id": "t25153",
+   "topic": "brands",
+   "level": 3,
+   "why": "violence: Murder",
+   "q": "'Cluedo' was originally created during World War Two in Britain as...?",
+   "a": "Murder at the Tudor Close"
+  },
+  {
+   "id": "t25159",
+   "topic": "brands",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "'Matchbox' toy cars got their name because each one was sold in a box the size of a...?",
+   "a": "Matchbox"
+  },
+  {
+   "id": "t25982",
+   "topic": "quotes",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "Angelou said: 'Do the best you can until you know better. Then when you know better, do ___.'",
+   "a": "better"
+  },
+  {
+   "id": "t26854",
+   "topic": "india",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "India's Constitution begins with the words We, the people of what?",
+   "a": "India"
+  },
+  {
+   "id": "t28708",
+   "topic": "langs",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "Which letter did English once have, written like a thorn, for the \"th\" sound?",
+   "a": "Thorn"
+  },
+  {
+   "id": "t29471",
+   "topic": "explore",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "What does the root 'hypso' mean in 'hypsometric' maps of land height?",
+   "a": "Height"
+  },
+  {
+   "id": "t29569",
+   "topic": "explore",
+   "level": 3,
+   "why": "the question prints its answer",
+   "q": "Which word describes the long polar night when the Sun never rises?",
+   "a": "Polar night"
+  },
+  {
+   "id": "t30247",
+   "topic": "eponyms",
+   "level": 3,
+   "why": "drugs: opium",
+   "q": "Which word meaning \"powerful opioid analgesic\" comes from a god of dreams?",
+   "a": "Morphine"
+  },
+  {
+   "id": "t30969",
+   "topic": "eponyms",
+   "level": 3,
+   "why": "stigma: insanity",
+   "q": "Which word meaning \"a problem whose only solution is blocked by the problem itself\" comes from the impossible rule in Joseph Heller's 1961 novel?",
+   "a": "Catch-22"
+  },
+  {
+   "id": "t478",
+   "topic": "bugs",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "How many birds can see ultraviolet light that humans cannot?",
+   "a": "Many birds"
+  },
+  {
+   "id": "t4270",
+   "topic": "words",
+   "level": 4,
+   "why": "a choice is cut off",
+   "q": "What does “unemotional” mean?",
+   "a": "Unsusceptible to or destitute of or showing no emotion"
+  },
+  {
+   "id": "t4272",
+   "topic": "words",
+   "level": 4,
+   "why": "a choice is cut off",
+   "q": "What does “delightfully” mean?",
+   "a": "In a delightful manner"
+  },
+  {
+   "id": "t4279",
+   "topic": "words",
+   "level": 4,
+   "why": "a choice is cut off",
+   "q": "What does “heartbreaking” mean?",
+   "a": "Causing or marked by grief or anguish"
+  },
+  {
+   "id": "t4280",
+   "topic": "words",
+   "level": 4,
+   "why": "a choice is cut off",
+   "q": "What does “definition” mean?",
+   "a": "A concise explanation of the meaning of a word or phrase or symbol"
+  },
+  {
+   "id": "t4283",
+   "topic": "words",
+   "level": 4,
+   "why": "a choice is cut off",
+   "q": "What does “paraphrasing” mean?",
+   "a": "Express the same message in different words"
+  },
+  {
+   "id": "t4288",
+   "topic": "words",
+   "level": 4,
+   "why": "a choice is cut off",
+   "q": "What does “hypochondria” mean?",
+   "a": "Chronic and abnormal anxiety about imaginary symptoms and ailments"
+  },
+  {
+   "id": "t4289",
+   "topic": "words",
+   "level": 4,
+   "why": "a choice is cut off",
+   "q": "What does “aband” mean?",
+   "a": "An archaic or dialectal verb meaning to abandon or forsake someone or something. It was used in older…"
+  },
+  {
+   "id": "t4292",
+   "topic": "words",
+   "level": 4,
+   "why": "a choice is cut off",
+   "q": "What does “provocations” mean?",
+   "a": "Unfriendly behavior that causes anger or resentment"
+  },
+  {
+   "id": "t4294",
+   "topic": "words",
+   "level": 4,
+   "why": "a choice is cut off",
+   "q": "What does “transference” mean?",
+   "a": "The process in psychoanalysis whereby emotions are displaced from one person to another, especially from a…"
+  },
+  {
+   "id": "t4302",
+   "topic": "words",
+   "level": 4,
+   "why": "a choice is cut off",
+   "q": "What does “attachments” mean?",
+   "a": "A feeling of affection for a person or an institution"
+  },
+  {
+   "id": "t4310",
+   "topic": "words",
+   "level": 4,
+   "why": "a choice is cut off",
+   "q": "What does “contenders” mean?",
+   "a": "The contestant you hope to defeat"
+  },
+  {
+   "id": "t4313",
+   "topic": "words",
+   "level": 4,
+   "why": "a choice is cut off",
+   "q": "What does “translator” mean?",
+   "a": "A person who translates written messages from one language to another"
+  },
+  {
+   "id": "t4391",
+   "topic": "words",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "“dekagrams” (plural of dekagram; units of mass each equal to ten grams, using the greek prefix deka- meaning ten.) came to English from which language?",
+   "a": "Greek"
+  },
+  {
+   "id": "t5490",
+   "topic": "animals",
+   "level": 4,
+   "why": "not for children: sex",
+   "q": "Which colourful reef fish can change from male to female during its life?",
+   "a": "Clownfish"
+  },
+  {
+   "id": "t5553",
+   "topic": "animals",
+   "level": 4,
+   "why": "violence: murder",
+   "q": "What is the striking name for a group of ravens?",
+   "a": "An unkindness"
+  },
+  {
+   "id": "t6091",
+   "topic": "bugs",
+   "level": 4,
+   "why": "violence: Murder",
+   "q": "What is the collective noun for a group of herons?",
+   "a": "Siege"
+  },
+  {
+   "id": "t6562",
+   "topic": "bugs",
+   "level": 4,
+   "why": "insult: stupidity",
+   "q": "The name 'dodo' is usually traced to a Portuguese word meaning…?",
+   "a": "Simple or foolish"
+  },
+  {
+   "id": "t7284",
+   "topic": "ocean",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "The slowly spreading Mid-Atlantic Ridge is making which ocean gradually wider?",
+   "a": "The Atlantic"
+  },
+  {
+   "id": "t7336",
+   "topic": "ocean",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "The word 'nekton', for free-swimming sea animals, comes from a root meaning...?",
+   "a": "Swimming"
+  },
+  {
+   "id": "t7356",
+   "topic": "ocean",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "Baleen whales are also called 'mysticetes', a name hinting they are 'moustached...'?",
+   "a": "Whales"
+  },
+  {
+   "id": "t8263",
+   "topic": "space",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "Named for a Titan, hiding rivers of liquid methane, and the only moon beyond ours where a probe has landed - which world?",
+   "a": "Titan"
+  },
+  {
+   "id": "t9728",
+   "topic": "plants",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "The root \"rhiz\" in \"rhizome\" and \"mycorrhiza\" means...?",
+   "a": "root"
+  },
+  {
+   "id": "t9759",
+   "topic": "plants",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "Which massive banyan-type tree spreads by dropping aerial roots that become new trunks?",
+   "a": "banyan"
+  },
+  {
+   "id": "t10090",
+   "topic": "plants",
+   "level": 4,
+   "why": "drugs: cannabis",
+   "q": "The word \"canvas\" comes from the Latin name of which fibre plant?",
+   "a": "hemp"
+  },
+  {
+   "id": "t10158",
+   "topic": "plants",
+   "level": 4,
+   "why": "insult: moron",
+   "q": "The \"sycamore\" of the Bible is a fig relative, but the name literally means fig-...?",
+   "a": "mulberry"
+  },
+  {
+   "id": "t11516",
+   "topic": "sports",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "'Dressage', the elegant horse-training discipline, literally means what?",
+   "a": "Training"
+  },
+  {
+   "id": "t12013",
+   "topic": "sports",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "Sport's 'hat-trick' began in cricket, where a bowler taking three wickets in three balls won what?",
+   "a": "A hat"
+  },
+  {
+   "id": "t12629",
+   "topic": "music",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "With 'penta' meaning five, a pentatonic scale uses how many different notes?",
+   "a": "Five"
+  },
+  {
+   "id": "t13628",
+   "topic": "myth",
+   "level": 4,
+   "why": "violence: beheading",
+   "q": "Which Arthurian knight accepts a beheading game from a mysterious green stranger?",
+   "a": "Gawain"
+  },
+  {
+   "id": "t14525",
+   "topic": "world",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "A Spanish Easter feast called Pascua Florida, a 1513 landing, and a peninsula of swamps and springs name which place?",
+   "a": "Florida"
+  },
+  {
+   "id": "t16406",
+   "topic": "science",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "The word 'chemistry' grew out of an older word, 'alchemy', partly from Arabic. What did the 'al' mean?",
+   "a": "The"
+  },
+  {
+   "id": "t18191",
+   "topic": "weather",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "The word 'icicle' is a curious doubling: the old English part 'gicel' already meant what?",
+   "a": "Icicle"
+  },
+  {
+   "id": "t19600",
+   "topic": "art",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "'Iridescent', for shifting rainbow shimmer, honors Iris, the Greek goddess of the?",
+   "a": "Rainbow"
+  },
+  {
+   "id": "t19984",
+   "topic": "art",
+   "level": 4,
+   "why": "identity: Gypsy",
+   "q": "A Paris toll collector who never left France, jungles copied from a botanical garden, and 'The Sleeping Gypsy' point to which painter?",
+   "a": "Henri Rousseau"
+  },
+  {
+   "id": "t20881",
+   "topic": "fest",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "The Ramadan pre-dawn meal 'suhoor' takes its name from a word meaning what?",
+   "a": "Dawn"
+  },
+  {
+   "id": "t23402",
+   "topic": "lit",
+   "level": 4,
+   "why": "insult: idiot",
+   "q": "Which novel's title comes from a line in Macbeth's 'tomorrow and tomorrow' speech?",
+   "a": "The Sound and the Fury"
+  },
+  {
+   "id": "t23477",
+   "topic": "lit",
+   "level": 4,
+   "why": "not for children: Rape",
+   "q": "Which seven-line stanza form did Chaucer use in 'Troilus and Criseyde'?",
+   "a": "rhyme royal"
+  },
+  {
+   "id": "t24443",
+   "topic": "ent",
+   "level": 4,
+   "why": "drugs: dope",
+   "q": "An animation 'exposure sheet' or 'dope sheet' records…?",
+   "a": "Which drawing appears on which frame"
+  },
+  {
+   "id": "t25209",
+   "topic": "brands",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "Which company sold the first domestic microwave oven, the 1955 Tappan RL-1, using Raytheon's technology?",
+   "a": "Tappan"
+  },
+  {
+   "id": "t25215",
+   "topic": "brands",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "Which 1984 Super Bowl commercial for the Macintosh was directed by Ridley Scott?",
+   "a": "'1984'"
+  },
+  {
+   "id": "t25217",
+   "topic": "brands",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "Which company's rainbow-striped apple logo was used from 1977 to 1998?",
+   "a": "Apple"
+  },
+  {
+   "id": "t25226",
+   "topic": "brands",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "Which typeface, designed by Edward Johnston in 1916, still labels the London Underground?",
+   "a": "Johnston"
+  },
+  {
+   "id": "t25232",
+   "topic": "brands",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "The generic term a hook-and-loop fastener company insists people use instead of its brand name is...?",
+   "a": "Hook and loop"
+  },
+  {
+   "id": "t25348",
+   "topic": "brands",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "Which company registered the three-note NBC chimes, one of the first sound trademarks ever granted?",
+   "a": "NBC"
+  },
+  {
+   "id": "t26097",
+   "topic": "quotes",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "Feynman said: 'The first principle is that you must not fool yourself, and you are the easiest person to ___.'",
+   "a": "fool"
+  },
+  {
+   "id": "t26130",
+   "topic": "quotes",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "Marie Curie said: 'One never notices what has been done; one can only see what remains to be ___.'",
+   "a": "done"
+  },
+  {
+   "id": "t27148",
+   "topic": "india",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "The word sepoy, an Indian soldier in colonial armies, came from a Persian word meaning what?",
+   "a": "Soldier"
+  },
+  {
+   "id": "t27161",
+   "topic": "india",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "The word coolie is avoided today, but which neutral Indian English word for a porter is preferred?",
+   "a": "Porter"
+  },
+  {
+   "id": "t28787",
+   "topic": "langs",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "The English word \"orange\" lost its initial N because speakers reanalysed \"a naranj\" as...?",
+   "a": "An orange"
+  },
+  {
+   "id": "t28851",
+   "topic": "langs",
+   "level": 4,
+   "why": "violence: murderer",
+   "q": "Three thousand slips of paper a month, a murderer contributing from an asylum, and 70 years of work produced which book?",
+   "a": "The Oxford English Dictionary"
+  },
+  {
+   "id": "t28928",
+   "topic": "langs",
+   "level": 4,
+   "why": "the question prints its answer",
+   "q": "Switching between two languages within a single conversation is called code...?",
+   "a": "Switching"
+  },
+  {
+   "id": "t30276",
+   "topic": "eponyms",
+   "level": 4,
+   "why": "sexual: sexual",
+   "q": "There was a Swiss psychiatrist. Based on archetypes and the collective unconscious. Which word grew out of it?",
+   "a": "Jungian"
+  },
+  {
+   "id": "t30514",
+   "topic": "eponyms",
+   "level": 4,
+   "why": "drugs: opium",
+   "q": "There was a Greek god of dreams. He shaped the human figures that appear in dreams — his name comes from morphe, 'form'. Which word grew out of it?",
+   "a": "Morphean"
+  },
+  {
+   "id": "t30543",
+   "topic": "eponyms",
+   "level": 4,
+   "why": "violence: murder",
+   "q": "There was a daughter of Agamemnon in Greek tragedy. She urged her brother to kill their mother in revenge for their father's murder. Which name or term grew out of it?",
+   "a": "Electra Complex"
+  },
+  {
+   "id": "t1533",
+   "topic": "ocean",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "Which makes more of Earth's oxygen: forests or ocean plankton?",
+   "a": "Ocean plankton"
+  },
+  {
+   "id": "t4273",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “vernaculous” mean?",
+   "a": "Characterized by or full of vernacular expressions; strongly marked by the informal, everyday language of…"
+  },
+  {
+   "id": "t4274",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “enravishment” mean?",
+   "a": "A state of intense delight or ecstasy; the feeling of being completely carried away by something…"
+  },
+  {
+   "id": "t4275",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “licenceless” mean?",
+   "a": "Operating without a required licence; lacking the official permission or legal authorization needed to…"
+  },
+  {
+   "id": "t4276",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “feelingless” mean?",
+   "a": "Lacking any feeling, emotion, or sensation; completely devoid of sensitivity or empathy"
+  },
+  {
+   "id": "t4278",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “concentering” mean?",
+   "a": "Bring into focus or alignment; to converge or cause to converge; of ideas or emotions"
+  },
+  {
+   "id": "t4282",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “xeropthalmia” mean?",
+   "a": "An alternate spelling for severe eye dryness caused by lack of vitamin A"
+  },
+  {
+   "id": "t4284",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “decasyllable” mean?",
+   "a": "A verse line having ten syllables"
+  },
+  {
+   "id": "t4285",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “equableness” mean?",
+   "a": "The quality of being equable; the state of being steady, uniform, and calm in temperament or condition…"
+  },
+  {
+   "id": "t4286",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “xenophobe” mean?",
+   "a": "A person who fears or hates foreigners"
+  },
+  {
+   "id": "t4287",
+   "topic": "words",
+   "level": 5,
+   "why": "kid-safe: racial slur",
+   "q": "What does “Piedmontese” mean?",
+   "a": "Relating to Piedmont, a region in northwestern Italy at the foot of the Alps; also refers to the people,…"
+  },
+  {
+   "id": "t4293",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “empeachment” mean?",
+   "a": "An archaic spelling of impeachment; the formal process of charging a public official with misconduct or…"
+  },
+  {
+   "id": "t4296",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “corporatese” mean?",
+   "a": "The jargon-filled, vague, and often pompous language characteristic of the corporate business world,…"
+  },
+  {
+   "id": "t4298",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “saturnine” mean?",
+   "a": "Bitter or scornful; gloomy and sardonic in temperament"
+  },
+  {
+   "id": "t4299",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “nongraduate” mean?",
+   "a": "A person who has not completed or received a degree from a college or university; also used as an…"
+  },
+  {
+   "id": "t4301",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “misconstrual” mean?",
+   "a": "A kind of misinterpretation resulting from putting a wrong construction on words or actions (often…"
+  },
+  {
+   "id": "t4303",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “hyponymically” mean?",
+   "a": "In a manner relating to hyponymy; in a way that expresses or demonstrates a specific subordinate…"
+  },
+  {
+   "id": "t4309",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “unchequered” mean?",
+   "a": "British spelling variant of uncheckered; not marked by varied or alternating periods of success and…"
+  },
+  {
+   "id": "t4312",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “emotionlike” mean?",
+   "a": "Resembling or similar to an emotion without being a true or fully defined emotional state"
+  },
+  {
+   "id": "t4315",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “orientalism” mean?",
+   "a": "The scholarly knowledge of Asian cultures and languages and people"
+  },
+  {
+   "id": "t4316",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “Armenophilia” mean?",
+   "a": "A strong affection, admiration, or fondness for Armenia, its people, culture, history, language, or…"
+  },
+  {
+   "id": "t4317",
+   "topic": "words",
+   "level": 5,
+   "why": "a choice is cut off",
+   "q": "What does “antanaclasis” mean?",
+   "a": "A figure of speech in which a word is repeated but used in a different or contrasting sense each time,…"
+  },
+  {
+   "id": "t5749",
+   "topic": "animals",
+   "level": 5,
+   "why": "not for children: sex",
+   "q": "An animal described as 'oviparous' does what?",
+   "a": "Lays eggs"
+  },
+  {
+   "id": "t5762",
+   "topic": "animals",
+   "level": 5,
+   "why": "not for children: sex",
+   "q": "The term 'crypsis' describes an animal's ability to do what?",
+   "a": "Blend in and avoid being seen"
+  },
+  {
+   "id": "t5784",
+   "topic": "animals",
+   "level": 5,
+   "why": "not for children: sex",
+   "q": "No stomach at all, milk that seeps through the skin instead of teats, and ten sex chromosomes rather than two: which animal?",
+   "a": "Platypus"
+  },
+  {
+   "id": "t6220",
+   "topic": "bugs",
+   "level": 5,
+   "why": "not for children: sex",
+   "q": "Feathers shed on purpose, warm skin pressed against a clutch, and a seasonal change ringers use to sex a bird converge on which structure?",
+   "a": "Brood patch"
+  },
+  {
+   "id": "t6696",
+   "topic": "bugs",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "A Greek girl's name meaning 'bee', the Hebrew name Deborah with the same sense, and the Latin 'apis' converge on which creature?",
+   "a": "Bee"
+  },
+  {
+   "id": "t6725",
+   "topic": "bugs",
+   "level": 5,
+   "why": "stigma: Lame",
+   "q": "A decoy bird once tied to a stool to lure others, later American slang for a police informer, is which term?",
+   "a": "Stool pigeon"
+  },
+  {
+   "id": "t7544",
+   "topic": "ocean",
+   "level": 5,
+   "why": "not for children: sex",
+   "q": "An animal described as 'motile' is one that is able to...?",
+   "a": "Move about"
+  },
+  {
+   "id": "t7574",
+   "topic": "ocean",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "A comb jelly is a 'ctenophore', a name meaning '...-bearer'?",
+   "a": "Comb"
+  },
+  {
+   "id": "t9337",
+   "topic": "body",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "The watery 'aqueous' humour at the front of the eye is named from a word meaning…?",
+   "a": "Watery"
+  },
+  {
+   "id": "t10314",
+   "topic": "plants",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "What is the name for the leaf mosaic arrangement that minimises shading between a plant’s own leaves?",
+   "a": "a leaf mosaic"
+  },
+  {
+   "id": "t10324",
+   "topic": "plants",
+   "level": 5,
+   "why": "sexual: sexually",
+   "q": "Every plant of the \"loneliest cycad\" alive today is a clone of a single male specimen.",
+   "a": "True"
+  },
+  {
+   "id": "t10330",
+   "topic": "plants",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "A pineapple-shaped stone finial, an 18th-century hothouse arms race, and a fruit rented by the evening reflect the status of which crop in Georgian Britain?",
+   "a": "the pineapple"
+  },
+  {
+   "id": "t11195",
+   "topic": "food",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "In 'artichoke', from Arabic 'al-kharshuf', the 'al-' part means…?",
+   "a": "The"
+  },
+  {
+   "id": "t12072",
+   "topic": "sports",
+   "level": 5,
+   "why": "violence: murder",
+   "q": "A solicitor's clerk on wartime fire-watching duty, a love of murder-mystery parlour games, and a 1947 patent produced which board game?",
+   "a": "Cluedo"
+  },
+  {
+   "id": "t12907",
+   "topic": "music",
+   "level": 5,
+   "why": "identity: gypsy",
+   "q": "A caravan fire that damaged two fretting fingers, a rebuilt left-hand technique, and 1930s Paris point to which guitarist?",
+   "a": "Django Reinhardt"
+  },
+  {
+   "id": "t13033",
+   "topic": "music",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "The choral form called the 'motet' takes its name from a French word meaning…?",
+   "a": "Word"
+  },
+  {
+   "id": "t13980",
+   "topic": "myth",
+   "level": 5,
+   "why": "not for children: sex",
+   "q": "In biology, what is a 'chimera'?",
+   "a": "One organism with cells from two different beginnings"
+  },
+  {
+   "id": "t16489",
+   "topic": "science",
+   "level": 5,
+   "why": "not for children: sex",
+   "q": "The word 'meiosis' comes from a Greek word meaning...?",
+   "a": "Lessening"
+  },
+  {
+   "id": "t16575",
+   "topic": "science",
+   "level": 5,
+   "why": "not for children: sex",
+   "q": "Mealworm chromosomes counted under a microscope, a 1905 paper on X and Y, and credit long handed to E. B. Wilson converge on which biologist?",
+   "a": "Nettie Stevens"
+  },
+  {
+   "id": "t16964",
+   "topic": "numbers",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "Which came first: the number name 'googol' or the company name 'Google'?",
+   "a": "The number name googol"
+  },
+  {
+   "id": "t19257",
+   "topic": "machines",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "The ship type called a 'junk' takes its name from a Malay or Javanese word meaning…?",
+   "a": "ship"
+  },
+  {
+   "id": "t19655",
+   "topic": "art",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "A blue ground from cobalt glass, a cheap stand-in for a costly mineral, and old painted skies that have faded to grey describe which pigment?",
+   "a": "Cobalt glass"
+  },
+  {
+   "id": "t20140",
+   "topic": "art",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "A diary note about a scream passing through nature, a 1994 theft timed to an Olympic opening, and a pencilled line calling the artist mad describe which work?",
+   "a": "'The Scream'"
+  },
+  {
+   "id": "t20142",
+   "topic": "art",
+   "level": 5,
+   "why": "violence: Massacre",
+   "q": "A vast canvas painted in a Paris attic in one month of 1937, a tour that raised refugee funds, and an exile that ended in 1981 describe which painting?",
+   "a": "'Guernica'"
+  },
+  {
+   "id": "t20211",
+   "topic": "art",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "'Decoupage', decorating an object with cut-out paper, comes from a word meaning to?",
+   "a": "Cut out"
+  },
+  {
+   "id": "t20928",
+   "topic": "fest",
+   "level": 5,
+   "why": "identity: Gypsy",
+   "q": "A charter of 1685, horses washed in the River Eden, and Europe's largest yearly gathering of Gypsy and Traveller families identify which fair?",
+   "a": "Appleby Horse Fair"
+  },
+  {
+   "id": "t21899",
+   "topic": "story",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "The ancient regional name for Sparta's homeland, a reputation for one-word replies, and an adjective for terse speech point to which region?",
+   "a": "Sparta's homeland"
+  },
+  {
+   "id": "t21903",
+   "topic": "story",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "Achilles's fiercely loyal troops, a name echoing the Greek word for ants, and a term for an unthinking underling point to which hero?",
+   "a": "Achilles"
+  },
+  {
+   "id": "t21913",
+   "topic": "story",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "An Italian word for a room, the blank line a poet leaves like a doorway, and the three-line units Dante built point to which meaning?",
+   "a": "Room"
+  },
+  {
+   "id": "t21919",
+   "topic": "story",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "A Greek word for something burnt in, imperial purple writing fluid, and a wax painting technique called encaustic point to which meaning?",
+   "a": "Burnt in"
+  },
+  {
+   "id": "t21941",
+   "topic": "story",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "The three joints of a finger, a galloping DUM-da-da beat, and the foot Homer's lines are built from take their name from a Greek word for what?",
+   "a": "Finger"
+  },
+  {
+   "id": "t22015",
+   "topic": "story",
+   "level": 5,
+   "why": "violence: tortures",
+   "q": "In textual scholarship, a 'crux' is what?",
+   "a": "A passage whose correct wording is uncertain"
+  },
+  {
+   "id": "t22851",
+   "topic": "words",
+   "level": 5,
+   "why": "violence: murder",
+   "q": "A winter dusk over the reed beds, thousands of birds wheeling as a single body, and a collective noun that sounds like a whisper converge on which term?",
+   "a": "A murmuration"
+  },
+  {
+   "id": "t23645",
+   "topic": "lit",
+   "level": 5,
+   "why": "violence: Slaughterhouse",
+   "q": "A number changed to avoid clashing with a Leon Uris title, sixty bombing missions over Italy, and a rule that proves you sane for wanting out point to which novel?",
+   "a": "Catch-22"
+  },
+  {
+   "id": "t23742",
+   "topic": "lit",
+   "level": 5,
+   "why": "not for children: Rape",
+   "q": "Which two long narrative poems did Shakespeare dedicate to the Earl of Southampton?",
+   "a": "Venus and Adonis and The Rape of Lucrece"
+  },
+  {
+   "id": "t23751",
+   "topic": "lit",
+   "level": 5,
+   "why": "not for children: Rape",
+   "q": "Which mock-epic by Alexander Pope turns the theft of a lock of hair into a Homeric war?",
+   "a": "The Rape of the Lock"
+  },
+  {
+   "id": "t24554",
+   "topic": "ent",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "A book of practical cats, a poem published in 1939, and a composer who set them almost verbatim point to which long-running musical?",
+   "a": "Cats"
+  },
+  {
+   "id": "t24555",
+   "topic": "ent",
+   "level": 5,
+   "why": "violence: murder",
+   "q": "A murder-mystery play, a London run beginning in 1952, and a request that audiences keep the ending secret point to which production?",
+   "a": "The Mousetrap"
+  },
+  {
+   "id": "t28999",
+   "topic": "langs",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "A city in New York State, a verb meaning to bully, and an animal name combine in a famous eight-word sentence built from one repeated...?",
+   "a": "Word"
+  },
+  {
+   "id": "t29071",
+   "topic": "langs",
+   "level": 5,
+   "why": "insult: idiot",
+   "q": "The word \"idiot\" originally meant a...?",
+   "a": "Private person"
+  },
+  {
+   "id": "t29107",
+   "topic": "langs",
+   "level": 5,
+   "why": "insult: idiot",
+   "q": "A region whose people answered a threat with one word, a private citizen with no public role, and being filled with a god gave English laconic, idiot and...?",
+   "a": "Enthusiasm"
+  },
+  {
+   "id": "t29123",
+   "topic": "langs",
+   "level": 5,
+   "why": "violence: murderer",
+   "q": "A murderer in Broadmoor, slips of paper by the thousand, and seventy years of editing produced which reference work's first edition?",
+   "a": "The Oxford English Dictionary"
+  },
+  {
+   "id": "t30074",
+   "topic": "eponyms",
+   "level": 5,
+   "why": "broken grammar",
+   "q": "There was a German scientists. Acid-fast staining for tuberculosis bacteria. Which name or term grew out of it?",
+   "a": "Ziehl–Neelsen Stain"
+  },
+  {
+   "id": "t30076",
+   "topic": "eponyms",
+   "level": 5,
+   "why": "broken grammar",
+   "q": "There was a Swedish scientists. Immunological assay developed in 1971. Which name or term grew out of it?",
+   "a": "ELISA (Engvall & Perlmann)"
+  },
+  {
+   "id": "t30551",
+   "topic": "eponyms",
+   "level": 5,
+   "why": "violence: murder",
+   "q": "There was a tree nymphs of Greek myth. Each was bound to one particular tree and died when it died. Which word grew out of it?",
+   "a": "Hamadryad"
+  },
+  {
+   "id": "t30580",
+   "topic": "eponyms",
+   "level": 5,
+   "why": "violence: murder",
+   "q": "There was an athens's ancient council, meeting on the Hill of Ares. It served as the city's highest court for the gravest crimes. Which word grew out of it?",
+   "a": "Areopagitic"
+  },
+  {
+   "id": "t30595",
+   "topic": "eponyms",
+   "level": 5,
+   "why": "violence: murderers",
+   "q": "\"Eumenidean\" is named after a place.",
+   "a": "False"
+  },
+  {
+   "id": "t30600",
+   "topic": "eponyms",
+   "level": 5,
+   "why": "stigma: Lame",
+   "q": "There was a Greek god of the forge. Lame and cast out of Olympus, he made the finest armour and machines of the gods. Which word grew out of it?",
+   "a": "Hephaestean"
+  },
+  {
+   "id": "t30612",
+   "topic": "eponyms",
+   "level": 5,
+   "why": "violence: beheaded",
+   "q": "There was a Greek hero who killed Medusa. He beheaded the Gorgon, rescued Andromeda, and was placed in the sky as a constellation. Which word grew out of it?",
+   "a": "Persean"
+  },
+  {
+   "id": "t30671",
+   "topic": "eponyms",
+   "level": 5,
+   "why": "drugs: opium",
+   "q": "There was a Scottish physician. He taught that all disease came from too much or too little excitement in the body. Which word grew out of it?",
+   "a": "Brunonian"
+  },
+  {
+   "id": "t30677",
+   "topic": "eponyms",
+   "level": 5,
+   "why": "violence: murder",
+   "q": "There was a Roman emperor. Dismissed as a stammering fool, he proved a capable administrator who conquered Britain. Which word grew out of it?",
+   "a": "Claudian"
+  },
+  {
+   "id": "w36",
+   "topic": "wmeaning",
+   "level": 5,
+   "why": "violence: disembowel",
+   "q": "What does “eviscerate” mean?",
+   "a": "to disembowel"
+  },
+  {
+   "id": "w124",
+   "topic": "wmeaning",
+   "level": 3,
+   "why": "violence: murderer",
+   "q": "What does “assassin” mean?",
+   "a": "A murderer especially in politics"
+  },
+  {
+   "id": "w141",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "insult: retards",
+   "q": "What does “parachute” mean?",
+   "a": "Rescue equipment consisting of a device that fills with air and retards your fall"
+  },
+  {
+   "id": "w244",
+   "topic": "wmeaning",
+   "level": 5,
+   "why": "stigma: insane",
+   "q": "What does “mendacious” mean?",
+   "a": "telling lies especially habitually"
+  },
+  {
+   "id": "w245",
+   "topic": "wmeaning",
+   "level": 3,
+   "why": "insult: retard",
+   "q": "What does “impede” mean?",
+   "a": "To retard in movement by means of obstacles"
+  },
+  {
+   "id": "w343",
+   "topic": "wmeaning",
+   "level": 5,
+   "why": "violence: slaughter",
+   "q": "What does “abattage” mean?",
+   "a": "The slaughter of animals, especially the process of killing livestock for food"
+  },
+  {
+   "id": "w357",
+   "topic": "wmeaning",
+   "level": 5,
+   "why": "violence: slaughter",
+   "q": "What does “labefaction” mean?",
+   "a": "The gradual weakening or shaking of something, such as an institution or moral standard"
+  },
+  {
+   "id": "w466",
+   "topic": "wmeaning",
+   "level": 5,
+   "why": "violence: disembowel",
+   "q": "What does “nemesis” mean?",
+   "a": "Something a person can't conquer"
+  },
+  {
+   "id": "w475",
+   "topic": "wmeaning",
+   "level": 3,
+   "why": "insult: retards",
+   "q": "What does “italicize” mean?",
+   "a": "to print in Italic type"
+  },
+  {
+   "id": "w514",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "insult: retards",
+   "q": "What does “grampus” mean?",
+   "a": "Predatory black-and-white toothed whale with large dorsal fin; common in cold seas"
+  },
+  {
+   "id": "w707",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "too old for level 2: wine",
+   "q": "What does “stagehand” mean?",
+   "a": "An employee of a theater who performs work involved in putting on a theatrical production"
+  },
+  {
+   "id": "w813",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "insult: retards",
+   "q": "What does “monstrous” mean?",
+   "a": "Abnormally large"
+  },
+  {
+   "id": "w856",
+   "topic": "wmeaning",
+   "level": 3,
+   "why": "insult: imbecile",
+   "q": "What does “imbecile” mean?",
+   "a": "A person having a mental age of seven or eight"
+  },
+  {
+   "id": "w879",
+   "topic": "wmeaning",
+   "level": 3,
+   "why": "violence: slaughterhouse",
+   "q": "What does “rasping” mean?",
+   "a": "Rough, harsh, and scratchy sounding, like grating metal"
+  },
+  {
+   "id": "w931",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "insult: stupidly",
+   "q": "What does “foolishness” mean?",
+   "a": "the trait of acting stupidly or rashly"
+  },
+  {
+   "id": "w952",
+   "topic": "wmeaning",
+   "level": 4,
+   "why": "insult: retard",
+   "q": "What does “abattoir” mean?",
+   "a": "A slaughterhouse; a place where animals are killed for food on a large scale"
+  },
+  {
+   "id": "w982",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "insult: retards",
+   "q": "What does “shackle” mean?",
+   "a": "A metal ring or chain that fastens around a prisoner's wrist or ankle"
+  },
+  {
+   "id": "w1016",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "too old for level 2: alcoholic",
+   "q": "What does “anterior” mean?",
+   "a": "A tooth situated at the front of the mouth"
+  },
+  {
+   "id": "w1168",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "too old for level 2: wine",
+   "q": "What does “overthrow” mean?",
+   "a": "To remove a ruler or government from power, often by force"
+  },
+  {
+   "id": "w1291",
+   "topic": "wmeaning",
+   "level": 5,
+   "why": "violence: murderer",
+   "q": "What does “penultimate” mean?",
+   "a": "the next to the last"
+  },
+  {
+   "id": "w1331",
+   "topic": "wmeaning",
+   "level": 3,
+   "why": "violence: slaughter",
+   "q": "What does “dual” mean?",
+   "a": "Consisting of or involving two parts or components usually in pairs"
+  },
+  {
+   "id": "w1373",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "insult: retard",
+   "q": "What does “addicted” mean?",
+   "a": "unable to stop doing or using something"
+  },
+  {
+   "id": "w1511",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "violence: slaughter",
+   "q": "What does “intellectual” mean?",
+   "a": "A person who uses the mind creatively"
+  },
+  {
+   "id": "w1670",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "insult: retard",
+   "q": "What does “retard” mean?",
+   "a": "To slow down or hold back the progress or development of something"
+  },
+  {
+   "id": "w1709",
+   "topic": "wmeaning",
+   "level": 5,
+   "why": "drugs: opium",
+   "q": "What does “papoula” mean?",
+   "a": "The Portuguese name for the poppy, a flowering plant; some kinds are the source of opium"
+  },
+  {
+   "id": "w1877",
+   "topic": "wmeaning",
+   "level": 5,
+   "why": "stigma: insane",
+   "q": "What does “chicle” mean?",
+   "a": "gum-like substance from the sapodilla"
+  },
+  {
+   "id": "w1891",
+   "topic": "wmeaning",
+   "level": 3,
+   "why": "insult: retards",
+   "q": "What does “rehabilitative” mean?",
+   "a": "designed to accomplish rehabilitation"
+  },
+  {
+   "id": "w1940",
+   "topic": "wmeaning",
+   "level": 3,
+   "why": "violence: slaughterhouse",
+   "q": "What does “scent” mean?",
+   "a": "A distinctive smell"
+  },
+  {
+   "id": "w1987",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "too old for level 2: wine",
+   "q": "What does “fantastically” mean?",
+   "a": "exceedingly; extremely"
+  },
+  {
+   "id": "w1996",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "too old for level 2: alcoholic",
+   "q": "What does “league” mean?",
+   "a": "A unit of distance usually about 3 miles"
+  },
+  {
+   "id": "w2077",
+   "topic": "wmeaning",
+   "level": 5,
+   "why": "violence: slaughter",
+   "q": "What does “ochlocracy” mean?",
+   "a": "a political system in which a mob is the source of control; government by the masses"
+  },
+  {
+   "id": "w2339",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "too old for level 2: wine",
+   "q": "What does “alleviate” mean?",
+   "a": "provide physical relief, as from pain"
+  },
+  {
+   "id": "w2394",
+   "topic": "wmeaning",
+   "level": 3,
+   "why": "violence: slaughterhouse",
+   "q": "What does “acreage” mean?",
+   "a": "A quantity of land measured in acres"
+  },
+  {
+   "id": "w2406",
+   "topic": "wmeaning",
+   "level": 5,
+   "why": "insult: retards",
+   "q": "What does “stanchion” mean?",
+   "a": "an upright bar as in a window or stall"
+  },
+  {
+   "id": "w2550",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "too old for level 2: drunken",
+   "q": "What does “incumbency” mean?",
+   "a": "the term during which some position is held"
+  },
+  {
+   "id": "w2701",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "too old for level 2: alcohol",
+   "q": "What does “sobriety” mean?",
+   "a": "the state of being sober and not intoxicated by alcohol"
+  },
+  {
+   "id": "w2717",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "violence: disembowel",
+   "q": "What does “flurry” mean?",
+   "a": "A brief, light snowfall; a sudden short burst of activity"
+  },
+  {
+   "id": "w2740",
+   "topic": "wmeaning",
+   "level": 3,
+   "why": "violence: bloodbath",
+   "q": "What does “bloodbath” mean?",
+   "a": "Indiscriminate slaughter"
+  },
+  {
+   "id": "w2804",
+   "topic": "wmeaning",
+   "level": 3,
+   "why": "stigma: insane",
+   "q": "What does “hustle” mean?",
+   "a": "to proceed or work rapidly"
+  },
+  {
+   "id": "w2889",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "violence: murderer",
+   "q": "What does “fickle” mean?",
+   "a": "Often changing one's mind or loyalty; not constant"
+  },
+  {
+   "id": "w3002",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "too old for level 2: wine",
+   "q": "What does “incident” mean?",
+   "a": "A single distinct event"
+  },
+  {
+   "id": "w3243",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "too old for level 2: drunken",
+   "q": "What does “dehydrated” mean?",
+   "a": "Having had all or most of its water removed, usually to preserve it"
+  },
+  {
+   "id": "w3252",
+   "topic": "wmeaning",
+   "level": 5,
+   "why": "violence: slaughterhouse",
+   "q": "What does “quiescent” mean?",
+   "a": "Being at rest quiet inactive"
+  },
+  {
+   "id": "w3268",
+   "topic": "wmeaning",
+   "level": 3,
+   "why": "violence: slaughter",
+   "q": "What does “implementation” mean?",
+   "a": "the act of accomplishing some aim or executing some order"
+  },
+  {
+   "id": "w3273",
+   "topic": "wmeaning",
+   "level": 2,
+   "why": "too old for level 2: cigar",
+   "q": "What does “torpedo” mean?",
+   "a": "a cigar-shaped self-propelled underwater missile that explodes when it strikes a target"
+  },
+  {
+   "id": "w3332",
+   "topic": "wmeaning",
+   "level": 5,
+   "why": "violence: disembowel",
+   "q": "What does “dormouse” mean?",
+   "a": "a small rodent resembling a small squirrel"
+  },
+  {
+   "id": "w3415",
+   "topic": "wstories",
+   "level": 2,
+   "why": "too old for level 2: wine",
+   "q": "To PASTEURIZE milk is to heat it to kill germs. Who is the word named after?",
+   "a": "Louis Pasteur, a French scientist"
+  },
+  {
+   "id": "w3548",
+   "topic": "wstories",
+   "level": 2,
+   "why": "the same question as t13458",
+   "q": "The word \"ocean\" comes from Oceanus, who in Greek myth was what?",
+   "a": "A Titan of the great river circling the world"
+  },
+  {
+   "id": "w3646",
+   "topic": "wstories",
+   "level": 2,
+   "why": "too old for level 2: wine",
+   "q": "CHAMPAGNE is named after a region in which country?",
+   "a": "France"
+  },
+  {
+   "id": "w3715",
+   "topic": "wstories",
+   "level": 2,
+   "why": "the same question as t14274",
+   "q": "BRUSSELS SPROUTS are named after the capital city of which country?",
+   "a": "Belgium"
+  },
+  {
+   "id": "w3750",
+   "topic": "wstories",
+   "level": 3,
+   "why": "the same question as t7897",
+   "q": "The word GALAXY comes from a Greek word meaning what?",
+   "a": "Milk"
+  },
+  {
+   "id": "w3751",
+   "topic": "wstories",
+   "level": 2,
+   "why": "the same question as t7896",
+   "q": "The word PLANET comes from a Greek word meaning what?",
+   "a": "Wanderer"
+  },
+  {
+   "id": "w3790",
+   "topic": "wstories",
+   "level": 2,
+   "why": "the same question as t29353",
+   "q": "The word SAFARI means what in Swahili?",
+   "a": "Journey"
+  },
+  {
+   "id": "w3917",
+   "topic": "wstories",
+   "level": 3,
+   "why": "sexual: sexually",
+   "q": "Every word has a story. What does “bauhinia” mean?",
+   "a": "mountain ebony, orchid tree"
+  },
+  {
+   "id": "w3930",
+   "topic": "wstories",
+   "level": 3,
+   "why": "sexual: sexuality",
+   "q": "Every word has a story. What does “gloxinia” mean?",
+   "a": "A plant grown indoors for its showy, velvety, bell-shaped flowers"
+  },
+  {
+   "id": "w4390",
+   "topic": "wroots",
+   "level": 2,
+   "why": "too old for level 2: alcoholism",
+   "q": "The word “alcoholism” is built on the root “al-kuhul”. What does that root mean?",
+   "a": "distilled spirit"
+  },
+  {
+   "id": "w4519",
+   "topic": "wroots",
+   "level": 5,
+   "why": "the question prints its answer",
+   "q": "The word “logorrhea” is built on the root “logos”. What does that root mean?",
+   "a": "word"
+  },
+  {
+   "id": "w4631",
+   "topic": "wroots",
+   "level": 2,
+   "why": "too old for level 2: wine",
+   "q": "Which of these words is built on a root meaning “wine cellar”?",
+   "a": "canteen"
+  },
+  {
+   "id": "w4737",
+   "topic": "wroots",
+   "level": 2,
+   "why": "too old for level 2: wine",
+   "q": "The word “origin” is built on the root “origo”. What does that root mean?",
+   "a": "beginning"
+  },
+  {
+   "id": "w4764",
+   "topic": "wroots",
+   "level": 3,
+   "why": "insult: stupid",
+   "q": "Which of these words is built on a root meaning “stupid”?",
+   "a": "dullard"
+  },
+  {
+   "id": "w5033",
+   "topic": "wroots",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "The word “rhizome” is built on the root “rhiza”. What does that root mean?",
+   "a": "root"
+  },
+  {
+   "id": "w5243",
+   "topic": "wroots",
+   "level": 3,
+   "why": "drugs: hashish",
+   "q": "Which of these words is built on a root meaning “hashish users”?",
+   "a": "assassin"
+  },
+  {
+   "id": "w5385",
+   "topic": "wroots",
+   "level": 2,
+   "why": "insult: retard",
+   "q": "The word “retard” is built on the root “retardare”. What does that root mean?",
+   "a": "to slow"
+  },
+  {
+   "id": "w5483",
+   "topic": "wbreak",
+   "level": 3,
+   "why": "insult: stupid",
+   "q": "Inside “saponification” sits the piece “sapo”. What does that piece mean?",
+   "a": "soap"
+  },
+  {
+   "id": "w5528",
+   "topic": "wbreak",
+   "level": 1,
+   "why": "the question prints its answer",
+   "q": "“perfume” was handed down through more than one language. What did the oldest word in that chain mean?",
+   "a": "through"
+  },
+  {
+   "id": "w5600",
+   "topic": "wbreak",
+   "level": 2,
+   "why": "too old for level 2: wine",
+   "q": "Inside “symptoms” sits the piece “piptein”. What does that piece mean?",
+   "a": "to fall"
+  },
+  {
+   "id": "w5726",
+   "topic": "wbreak",
+   "level": 5,
+   "why": "insult: stupid",
+   "q": "Inside “labefaction” sits the piece “facere”. What does that piece mean?",
+   "a": "to make"
+  },
+  {
+   "id": "w6388",
+   "topic": "wbreak",
+   "level": 2,
+   "why": "the question prints its answer",
+   "q": "“verbiage” was handed down through more than one language. What did the oldest word in that chain mean?",
+   "a": "word"
+  }
+ ],
+ "reworded": [
+  [
+   "t2538",
+   "host"
+  ],
+  [
+   "t2539",
+   "host"
+  ],
+  [
+   "t2599",
+   "host"
+  ],
+  [
+   "t2664",
+   "host"
+  ],
+  [
+   "t2736",
+   "host"
+  ],
+  [
+   "t2737",
+   "host"
+  ],
+  [
+   "t2793",
+   "host"
+  ],
+  [
+   "t2794",
+   "host"
+  ],
+  [
+   "t2861",
+   "host"
+  ],
+  [
+   "t2862",
+   "host"
+  ],
+  [
+   "t2863",
+   "host"
+  ],
+  [
+   "t2923",
+   "host"
+  ],
+  [
+   "t2928",
+   "host"
+  ],
+  [
+   "t2934",
+   "host"
+  ],
+  [
+   "t3004",
+   "host"
+  ],
+  [
+   "t3005",
+   "host"
+  ],
+  [
+   "t3072",
+   "host"
+  ],
+  [
+   "t3202",
+   "host"
+  ],
+  [
+   "t3260",
+   "host"
+  ],
+  [
+   "t3327",
+   "host"
+  ],
+  [
+   "t3332",
+   "host"
+  ],
+  [
+   "t3375",
+   "host"
+  ],
+  [
+   "t3376",
+   "host"
+  ],
+  [
+   "t3440",
+   "host"
+  ],
+  [
+   "t3501",
+   "host"
+  ],
+  [
+   "t3550",
+   "host"
+  ],
+  [
+   "t3680",
+   "host"
+  ],
+  [
+   "t3681",
+   "host"
+  ],
+  [
+   "t23030",
+   "capitals"
+  ],
+  [
+   "t25672",
+   "capitals"
+  ],
+  [
+   "t25706",
+   "capitals"
+  ],
+  [
+   "t28317",
+   "full stops"
+  ],
+  [
+   "t28418",
+   "capitals"
+  ],
+  [
+   "t2481",
+   "host"
+  ],
+  [
+   "t2483",
+   "host"
+  ],
+  [
+   "t2487",
+   "host"
+  ],
+  [
+   "t2556",
+   "host"
+  ],
+  [
+   "t2611",
+   "host"
+  ],
+  [
+   "t2680",
+   "host"
+  ],
+  [
+   "t2681",
+   "host"
+  ],
+  [
+   "t2752",
+   "host"
+  ],
+  [
+   "t2753",
+   "host"
+  ],
+  [
+   "t2806",
+   "host"
+  ],
+  [
+   "t2807",
+   "host"
+  ],
+  [
+   "t2879",
+   "host"
+  ],
+  [
+   "t2880",
+   "host"
+  ],
+  [
+   "t2943",
+   "host"
+  ],
+  [
+   "t2949",
+   "host"
+  ],
+  [
+   "t3022",
+   "host"
+  ],
+  [
+   "t3023",
+   "host"
+  ],
+  [
+   "t3082",
+   "host"
+  ],
+  [
+   "t3083",
+   "host"
+  ],
+  [
+   "t3212",
+   "host"
+  ],
+  [
+   "t3215",
+   "host"
+  ],
+  [
+   "t3279",
+   "host"
+  ],
+  [
+   "t3280",
+   "host"
+  ],
+  [
+   "t3338",
+   "host"
+  ],
+  [
+   "t3342",
+   "host"
+  ],
+  [
+   "t3389",
+   "host"
+  ],
+  [
+   "t3456",
+   "host"
+  ],
+  [
+   "t3457",
+   "host"
+  ],
+  [
+   "t3511",
+   "host"
+  ],
+  [
+   "t3512",
+   "host"
+  ],
+  [
+   "t3561",
+   "host"
+  ],
+  [
+   "t3562",
+   "host"
+  ],
+  [
+   "t3689",
+   "host"
+  ],
+  [
+   "t3690",
+   "host"
+  ],
+  [
+   "t4281",
+   "full stops"
+  ],
+  [
+   "t4305",
+   "full stops"
+  ],
+  [
+   "t4307",
+   "full stops"
+  ],
+  [
+   "t12806",
+   "full stops"
+  ],
+  [
+   "t23089",
+   "capitals"
+  ],
+  [
+   "t23946",
+   "full stops"
+  ],
+  [
+   "t25840",
+   "capitals"
+  ],
+  [
+   "t28485",
+   "capitals"
+  ],
+  [
+   "t30091",
+   "capitals"
+  ],
+  [
+   "t30182",
+   "capitals"
+  ],
+  [
+   "t30183",
+   "capitals"
+  ],
+  [
+   "t30190",
+   "capitals"
+  ],
+  [
+   "t30227",
+   "capitals"
+  ],
+  [
+   "t30230",
+   "capitals"
+  ],
+  [
+   "t30238",
+   "capitals"
+  ],
+  [
+   "t30240",
+   "capitals"
+  ],
+  [
+   "t30706",
+   "capitals"
+  ],
+  [
+   "t30708",
+   "capitals"
+  ],
+  [
+   "t30720",
+   "capitals"
+  ],
+  [
+   "t30729",
+   "capitals"
+  ],
+  [
+   "t30736",
+   "capitals"
+  ],
+  [
+   "t30751",
+   "capitals"
+  ],
+  [
+   "t30752",
+   "capitals"
+  ],
+  [
+   "t30771",
+   "capitals"
+  ],
+  [
+   "t30776",
+   "capitals"
+  ],
+  [
+   "t30783",
+   "capitals"
+  ],
+  [
+   "t30788",
+   "capitals"
+  ],
+  [
+   "t30806",
+   "capitals"
+  ],
+  [
+   "t30810",
+   "capitals"
+  ],
+  [
+   "t30823",
+   "capitals"
+  ],
+  [
+   "t2495",
+   "host"
+  ],
+  [
+   "t2570",
+   "host"
+  ],
+  [
+   "t2622",
+   "host"
+  ],
+  [
+   "t2627",
+   "host"
+  ],
+  [
+   "t2694",
+   "host"
+  ],
+  [
+   "t2766",
+   "host"
+  ],
+  [
+   "t2816",
+   "host"
+  ],
+  [
+   "t2817",
+   "host"
+  ],
+  [
+   "t2893",
+   "host"
+  ],
+  [
+   "t2894",
+   "host"
+  ],
+  [
+   "t2958",
+   "host"
+  ],
+  [
+   "t2964",
+   "host"
+  ],
+  [
+   "t3034",
+   "host"
+  ],
+  [
+   "t3035",
+   "host"
+  ],
+  [
+   "t3101",
+   "host"
+  ],
+  [
+   "t3166",
+   "host"
+  ],
+  [
+   "t3219",
+   "host"
+  ],
+  [
+   "t3226",
+   "host"
+  ],
+  [
+   "t3291",
+   "host"
+  ],
+  [
+   "t3292",
+   "host"
+  ],
+  [
+   "t3402",
+   "host"
+  ],
+  [
+   "t3470",
+   "host"
+  ],
+  [
+   "t3522",
+   "host"
+  ],
+  [
+   "t3523",
+   "host"
+  ],
+  [
+   "t3654",
+   "host"
+  ],
+  [
+   "t3704",
+   "host"
+  ],
+  [
+   "t4290",
+   "full stops"
+  ],
+  [
+   "t4297",
+   "full stops"
+  ],
+  [
+   "t10028",
+   "capitals"
+  ],
+  [
+   "t12832",
+   "capitals"
+  ],
+  [
+   "t18764",
+   "capitals"
+  ],
+  [
+   "t18765",
+   "capitals"
+  ],
+  [
+   "t18766",
+   "capitals"
+  ],
+  [
+   "t23237",
+   "capitals"
+  ],
+  [
+   "t23238",
+   "capitals"
+  ],
+  [
+   "t24119",
+   "full stops"
+  ],
+  [
+   "t24196",
+   "full stops"
+  ],
+  [
+   "t25023",
+   "capitals"
+  ],
+  [
+   "t30090",
+   "capitals"
+  ],
+  [
+   "t30092",
+   "capitals"
+  ],
+  [
+   "t30216",
+   "capitals"
+  ],
+  [
+   "t30217",
+   "capitals"
+  ],
+  [
+   "t30218",
+   "capitals"
+  ],
+  [
+   "t30233",
+   "capitals"
+  ],
+  [
+   "t30236",
+   "capitals"
+  ],
+  [
+   "t30237",
+   "capitals"
+  ],
+  [
+   "t30248",
+   "capitals"
+  ],
+  [
+   "t30251",
+   "capitals"
+  ],
+  [
+   "t30265",
+   "capitals"
+  ],
+  [
+   "t30266",
+   "capitals"
+  ],
+  [
+   "t30275",
+   "capitals"
+  ],
+  [
+   "t30278",
+   "capitals"
+  ],
+  [
+   "t30283",
+   "capitals"
+  ],
+  [
+   "t30285",
+   "capitals"
+  ],
+  [
+   "t30287",
+   "capitals"
+  ],
+  [
+   "t30291",
+   "capitals"
+  ],
+  [
+   "t30298",
+   "capitals"
+  ],
+  [
+   "t30300",
+   "capitals"
+  ],
+  [
+   "t30326",
+   "capitals"
+  ],
+  [
+   "t30327",
+   "capitals"
+  ],
+  [
+   "t30334",
+   "capitals"
+  ],
+  [
+   "t30336",
+   "capitals"
+  ],
+  [
+   "t30342",
+   "capitals"
+  ],
+  [
+   "t30345",
+   "capitals"
+  ],
+  [
+   "t30696",
+   "capitals"
+  ],
+  [
+   "t30698",
+   "capitals"
+  ],
+  [
+   "t30699",
+   "capitals"
+  ],
+  [
+   "t30701",
+   "capitals"
+  ],
+  [
+   "t30705",
+   "capitals"
+  ],
+  [
+   "t30715",
+   "capitals"
+  ],
+  [
+   "t30719",
+   "capitals"
+  ],
+  [
+   "t30726",
+   "capitals"
+  ],
+  [
+   "t30727",
+   "capitals"
+  ],
+  [
+   "t30733",
+   "capitals"
+  ],
+  [
+   "t30740",
+   "capitals"
+  ],
+  [
+   "t30741",
+   "capitals"
+  ],
+  [
+   "t30747",
+   "capitals"
+  ],
+  [
+   "t30754",
+   "capitals"
+  ],
+  [
+   "t30760",
+   "capitals"
+  ],
+  [
+   "t30773",
+   "capitals"
+  ],
+  [
+   "t30775",
+   "capitals"
+  ],
+  [
+   "t30780",
+   "capitals"
+  ],
+  [
+   "t30781",
+   "capitals"
+  ],
+  [
+   "t30787",
+   "capitals"
+  ],
+  [
+   "t30799",
+   "capitals"
+  ],
+  [
+   "t30803",
+   "capitals"
+  ],
+  [
+   "t30804",
+   "capitals"
+  ],
+  [
+   "t30808",
+   "capitals"
+  ],
+  [
+   "t30809",
+   "capitals"
+  ],
+  [
+   "t30811",
+   "capitals"
+  ],
+  [
+   "t30821",
+   "capitals"
+  ],
+  [
+   "t30839",
+   "capitals"
+  ],
+  [
+   "t30844",
+   "capitals"
+  ],
+  [
+   "t30850",
+   "capitals"
+  ],
+  [
+   "t30853",
+   "capitals"
+  ],
+  [
+   "t30856",
+   "capitals"
+  ],
+  [
+   "t30857",
+   "capitals"
+  ],
+  [
+   "t30858",
+   "capitals"
+  ],
+  [
+   "t30859",
+   "capitals"
+  ],
+  [
+   "t30863",
+   "capitals"
+  ],
+  [
+   "t30873",
+   "capitals"
+  ],
+  [
+   "t30878",
+   "capitals"
+  ],
+  [
+   "t30896",
+   "capitals"
+  ],
+  [
+   "t30946",
+   "capitals"
+  ],
+  [
+   "t30947",
+   "capitals"
+  ],
+  [
+   "t30948",
+   "capitals"
+  ],
+  [
+   "t30949",
+   "capitals"
+  ],
+  [
+   "t30950",
+   "capitals"
+  ],
+  [
+   "t30951",
+   "capitals"
+  ],
+  [
+   "t30955",
+   "capitals"
+  ],
+  [
+   "t30956",
+   "capitals"
+  ],
+  [
+   "t30957",
+   "capitals"
+  ],
+  [
+   "t30958",
+   "capitals"
+  ],
+  [
+   "t30960",
+   "capitals"
+  ],
+  [
+   "t30961",
+   "capitals"
+  ],
+  [
+   "t30962",
+   "capitals"
+  ],
+  [
+   "t30963",
+   "capitals"
+  ],
+  [
+   "t30964",
+   "capitals"
+  ],
+  [
+   "t30965",
+   "capitals"
+  ],
+  [
+   "t30968",
+   "capitals"
+  ],
+  [
+   "t30969",
+   "capitals"
+  ],
+  [
+   "t30970",
+   "capitals"
+  ],
+  [
+   "t30971",
+   "capitals"
+  ],
+  [
+   "t30974",
+   "capitals"
+  ],
+  [
+   "t2508",
+   "host"
+  ],
+  [
+   "t2638",
+   "host"
+  ],
+  [
+   "t2705",
+   "host"
+  ],
+  [
+   "t2777",
+   "host"
+  ],
+  [
+   "t2828",
+   "host"
+  ],
+  [
+   "t3046",
+   "host"
+  ],
+  [
+   "t3112",
+   "host"
+  ],
+  [
+   "t3238",
+   "host"
+  ],
+  [
+   "t3304",
+   "host"
+  ],
+  [
+   "t3357",
+   "host"
+  ],
+  [
+   "t3412",
+   "host"
+  ],
+  [
+   "t3481",
+   "host"
+  ],
+  [
+   "t3530",
+   "host"
+  ],
+  [
+   "t3594",
+   "host"
+  ],
+  [
+   "t3665",
+   "host"
+  ],
+  [
+   "t3714",
+   "host"
+  ],
+  [
+   "t4292",
+   "full stops"
+  ],
+  [
+   "t4313",
+   "full stops"
+  ],
+  [
+   "t9704",
+   "capitals"
+  ],
+  [
+   "t9715",
+   "capitals"
+  ],
+  [
+   "t9738",
+   "capitals"
+  ],
+  [
+   "t9770",
+   "capitals"
+  ],
+  [
+   "t10100",
+   "capitals"
+  ],
+  [
+   "t10119",
+   "capitals"
+  ],
+  [
+   "t10121",
+   "capitals"
+  ],
+  [
+   "t10124",
+   "capitals"
+  ],
+  [
+   "t10126",
+   "capitals"
+  ],
+  [
+   "t10136",
+   "capitals"
+  ],
+  [
+   "t10137",
+   "capitals"
+  ],
+  [
+   "t10142",
+   "capitals"
+  ],
+  [
+   "t10166",
+   "capitals"
+  ],
+  [
+   "t18953",
+   "capitals"
+  ],
+  [
+   "t19036",
+   "capitals"
+  ],
+  [
+   "t19077",
+   "capitals"
+  ],
+  [
+   "t22222",
+   "capitals"
+  ],
+  [
+   "t23386",
+   "capitals"
+  ],
+  [
+   "t23387",
+   "capitals"
+  ],
+  [
+   "t23391",
+   "capitals"
+  ],
+  [
+   "t23420",
+   "capitals"
+  ],
+  [
+   "t23457",
+   "capitals"
+  ],
+  [
+   "t23461",
+   "capitals"
+  ],
+  [
+   "t23476",
+   "capitals"
+  ],
+  [
+   "t23485",
+   "capitals"
+  ],
+  [
+   "t23537",
+   "capitals"
+  ],
+  [
+   "t23558",
+   "capitals"
+  ],
+  [
+   "t24301",
+   "full stops"
+  ],
+  [
+   "t24428",
+   "full stops"
+  ],
+  [
+   "t25368",
+   "capitals"
+  ],
+  [
+   "t26124",
+   "capitals"
+  ],
+  [
+   "t26204",
+   "capitals"
+  ],
+  [
+   "t27173",
+   "capitals"
+  ],
+  [
+   "t30081",
+   "capitals"
+  ],
+  [
+   "t30089",
+   "capitals"
+  ],
+  [
+   "t30117",
+   "capitals"
+  ],
+  [
+   "t30272",
+   "capitals"
+  ],
+  [
+   "t30276",
+   "capitals"
+  ],
+  [
+   "t30279",
+   "capitals"
+  ],
+  [
+   "t30282",
+   "capitals"
+  ],
+  [
+   "t30284",
+   "capitals"
+  ],
+  [
+   "t30286",
+   "capitals"
+  ],
+  [
+   "t30290",
+   "capitals"
+  ],
+  [
+   "t30292",
+   "capitals"
+  ],
+  [
+   "t30293",
+   "capitals"
+  ],
+  [
+   "t30299",
+   "capitals"
+  ],
+  [
+   "t30301",
+   "capitals"
+  ],
+  [
+   "t30304",
+   "capitals"
+  ],
+  [
+   "t30308",
+   "capitals"
+  ],
+  [
+   "t30310",
+   "capitals"
+  ],
+  [
+   "t30311",
+   "capitals"
+  ],
+  [
+   "t30313",
+   "capitals"
+  ],
+  [
+   "t30315",
+   "capitals"
+  ],
+  [
+   "t30338",
+   "capitals"
+  ],
+  [
+   "t30340",
+   "capitals"
+  ],
+  [
+   "t30341",
+   "capitals"
+  ],
+  [
+   "t30347",
+   "capitals"
+  ],
+  [
+   "t30348",
+   "capitals"
+  ],
+  [
+   "t30349",
+   "capitals"
+  ],
+  [
+   "t30352",
+   "capitals"
+  ],
+  [
+   "t30357",
+   "capitals"
+  ],
+  [
+   "t30359",
+   "capitals"
+  ],
+  [
+   "t30360",
+   "capitals"
+  ],
+  [
+   "t30362",
+   "capitals"
+  ],
+  [
+   "t30366",
+   "capitals"
+  ],
+  [
+   "t30376",
+   "capitals"
+  ],
+  [
+   "t30392",
+   "capitals"
+  ],
+  [
+   "t30395",
+   "capitals"
+  ],
+  [
+   "t30398",
+   "capitals"
+  ],
+  [
+   "t30401",
+   "capitals"
+  ],
+  [
+   "t30412",
+   "capitals"
+  ],
+  [
+   "t30418",
+   "capitals"
+  ],
+  [
+   "t30458",
+   "capitals"
+  ],
+  [
+   "t30469",
+   "capitals"
+  ],
+  [
+   "t30472",
+   "capitals"
+  ],
+  [
+   "t30478",
+   "capitals"
+  ],
+  [
+   "t30483",
+   "capitals"
+  ],
+  [
+   "t30487",
+   "capitals"
+  ],
+  [
+   "t30489",
+   "capitals"
+  ],
+  [
+   "t30492",
+   "capitals"
+  ],
+  [
+   "t30493",
+   "capitals"
+  ],
+  [
+   "t30496",
+   "capitals"
+  ],
+  [
+   "t30501",
+   "capitals"
+  ],
+  [
+   "t30502",
+   "capitals"
+  ],
+  [
+   "t30514",
+   "capitals"
+  ],
+  [
+   "t30515",
+   "capitals"
+  ],
+  [
+   "t30694",
+   "capitals"
+  ],
+  [
+   "t30695",
+   "capitals"
+  ],
+  [
+   "t30697",
+   "capitals"
+  ],
+  [
+   "t30702",
+   "capitals"
+  ],
+  [
+   "t30703",
+   "capitals"
+  ],
+  [
+   "t30711",
+   "capitals"
+  ],
+  [
+   "t30712",
+   "capitals"
+  ],
+  [
+   "t30716",
+   "capitals"
+  ],
+  [
+   "t30717",
+   "capitals"
+  ],
+  [
+   "t30730",
+   "capitals"
+  ],
+  [
+   "t30731",
+   "capitals"
+  ],
+  [
+   "t30732",
+   "capitals"
+  ],
+  [
+   "t30737",
+   "capitals"
+  ],
+  [
+   "t30739",
+   "capitals"
+  ],
+  [
+   "t30743",
+   "capitals"
+  ],
+  [
+   "t30744",
+   "capitals"
+  ],
+  [
+   "t30748",
+   "capitals"
+  ],
+  [
+   "t30753",
+   "capitals"
+  ],
+  [
+   "t30757",
+   "capitals"
+  ],
+  [
+   "t30758",
+   "capitals"
+  ],
+  [
+   "t30759",
+   "capitals"
+  ],
+  [
+   "t30762",
+   "capitals"
+  ],
+  [
+   "t30765",
+   "capitals"
+  ],
+  [
+   "t30767",
+   "capitals"
+  ],
+  [
+   "t30768",
+   "capitals"
+  ],
+  [
+   "t30782",
+   "capitals"
+  ],
+  [
+   "t30785",
+   "capitals"
+  ],
+  [
+   "t30786",
+   "capitals"
+  ],
+  [
+   "t30802",
+   "capitals"
+  ],
+  [
+   "t30807",
+   "capitals"
+  ],
+  [
+   "t30813",
+   "capitals"
+  ],
+  [
+   "t30814",
+   "capitals"
+  ],
+  [
+   "t30816",
+   "capitals"
+  ],
+  [
+   "t30817",
+   "capitals"
+  ],
+  [
+   "t30820",
+   "capitals"
+  ],
+  [
+   "t30822",
+   "capitals"
+  ],
+  [
+   "t30825",
+   "capitals"
+  ],
+  [
+   "t30827",
+   "capitals"
+  ],
+  [
+   "t30830",
+   "capitals"
+  ],
+  [
+   "t30831",
+   "capitals"
+  ],
+  [
+   "t30832",
+   "capitals"
+  ],
+  [
+   "t30838",
+   "capitals"
+  ],
+  [
+   "t30843",
+   "capitals"
+  ],
+  [
+   "t30851",
+   "capitals"
+  ],
+  [
+   "t30852",
+   "capitals"
+  ],
+  [
+   "t30855",
+   "capitals"
+  ],
+  [
+   "t30860",
+   "capitals"
+  ],
+  [
+   "t30865",
+   "capitals"
+  ],
+  [
+   "t30867",
+   "capitals"
+  ],
+  [
+   "t30874",
+   "capitals"
+  ],
+  [
+   "t30876",
+   "capitals"
+  ],
+  [
+   "t30877",
+   "capitals"
+  ],
+  [
+   "t30879",
+   "capitals"
+  ],
+  [
+   "t30881",
+   "capitals"
+  ],
+  [
+   "t30883",
+   "capitals"
+  ],
+  [
+   "t30884",
+   "capitals"
+  ],
+  [
+   "t30886",
+   "capitals"
+  ],
+  [
+   "t30887",
+   "capitals"
+  ],
+  [
+   "t30888",
+   "capitals"
+  ],
+  [
+   "t30897",
+   "capitals"
+  ],
+  [
+   "t30899",
+   "capitals"
+  ],
+  [
+   "t30975",
+   "capitals"
+  ],
+  [
+   "t30976",
+   "capitals"
+  ],
+  [
+   "t30977",
+   "capitals"
+  ],
+  [
+   "t30978",
+   "capitals"
+  ],
+  [
+   "t30979",
+   "capitals"
+  ],
+  [
+   "t30981",
+   "capitals"
+  ],
+  [
+   "t30982",
+   "capitals"
+  ],
+  [
+   "t30983",
+   "capitals"
+  ],
+  [
+   "t30984",
+   "capitals"
+  ],
+  [
+   "t30985",
+   "capitals"
+  ],
+  [
+   "t30986",
+   "capitals"
+  ],
+  [
+   "t30988",
+   "capitals"
+  ],
+  [
+   "t30989",
+   "capitals"
+  ],
+  [
+   "t30990",
+   "capitals"
+  ],
+  [
+   "t30991",
+   "capitals"
+  ],
+  [
+   "t30992",
+   "capitals"
+  ],
+  [
+   "t30993",
+   "capitals"
+  ],
+  [
+   "t30995",
+   "capitals"
+  ],
+  [
+   "t30996",
+   "capitals"
+  ],
+  [
+   "t30997",
+   "capitals"
+  ],
+  [
+   "t31025",
+   "capitals"
+  ],
+  [
+   "t31026",
+   "capitals"
+  ],
+  [
+   "t31027",
+   "capitals"
+  ],
+  [
+   "t31037",
+   "capitals"
+  ],
+  [
+   "t31038",
+   "capitals"
+  ],
+  [
+   "t31045",
+   "capitals"
+  ],
+  [
+   "t31046",
+   "capitals"
+  ],
+  [
+   "t31051",
+   "capitals"
+  ],
+  [
+   "t31052",
+   "capitals"
+  ],
+  [
+   "t31053",
+   "capitals"
+  ],
+  [
+   "t31058",
+   "capitals"
+  ],
+  [
+   "t31059",
+   "capitals"
+  ],
+  [
+   "t31072",
+   "capitals"
+  ],
+  [
+   "t31073",
+   "capitals"
+  ],
+  [
+   "t31076",
+   "capitals"
+  ],
+  [
+   "t31077",
+   "capitals"
+  ],
+  [
+   "t31079",
+   "capitals"
+  ],
+  [
+   "t31080",
+   "capitals"
+  ],
+  [
+   "t31081",
+   "capitals"
+  ],
+  [
+   "t31082",
+   "capitals"
+  ],
+  [
+   "t31083",
+   "capitals"
+  ],
+  [
+   "t31084",
+   "capitals"
+  ],
+  [
+   "t2516",
+   "host"
+  ],
+  [
+   "t2519",
+   "host"
+  ],
+  [
+   "t2591",
+   "host"
+  ],
+  [
+   "t2643",
+   "host"
+  ],
+  [
+   "t2714",
+   "host"
+  ],
+  [
+   "t2715",
+   "host"
+  ],
+  [
+   "t3121",
+   "host"
+  ],
+  [
+   "t3122",
+   "host"
+  ],
+  [
+   "t3247",
+   "host"
+  ],
+  [
+   "t3314",
+   "host"
+  ],
+  [
+   "t3363",
+   "host"
+  ],
+  [
+   "t3421",
+   "host"
+  ],
+  [
+   "t3422",
+   "host"
+  ],
+  [
+   "t3489",
+   "host"
+  ],
+  [
+   "t3490",
+   "host"
+  ],
+  [
+   "t3539",
+   "host"
+  ],
+  [
+   "t3604",
+   "host"
+  ],
+  [
+   "t3675",
+   "host"
+  ],
+  [
+   "t3724",
+   "host"
+  ],
+  [
+   "t4274",
+   "full stops"
+  ],
+  [
+   "t4275",
+   "full stops"
+  ],
+  [
+   "t4276",
+   "full stops"
+  ],
+  [
+   "t4295",
+   "full stops"
+  ],
+  [
+   "t4299",
+   "full stops"
+  ],
+  [
+   "t4312",
+   "full stops"
+  ],
+  [
+   "t10221",
+   "capitals"
+  ],
+  [
+   "t10250",
+   "capitals"
+  ],
+  [
+   "t10353",
+   "capitals"
+  ],
+  [
+   "t10359",
+   "capitals"
+  ],
+  [
+   "t10374",
+   "capitals"
+  ],
+  [
+   "t10375",
+   "capitals"
+  ],
+  [
+   "t16912",
+   "capitals"
+  ],
+  [
+   "t23606",
+   "capitals"
+  ],
+  [
+   "t23664",
+   "capitals"
+  ],
+  [
+   "t23694",
+   "capitals"
+  ],
+  [
+   "t23717",
+   "capitals"
+  ],
+  [
+   "t23720",
+   "capitals"
+  ],
+  [
+   "t23729",
+   "capitals"
+  ],
+  [
+   "t23763",
+   "capitals"
+  ],
+  [
+   "t24586",
+   "full stops"
+  ],
+  [
+   "t25543",
+   "capitals"
+  ],
+  [
+   "t30080",
+   "capitals"
+  ],
+  [
+   "t30297",
+   "capitals"
+  ],
+  [
+   "t30312",
+   "capitals"
+  ],
+  [
+   "t30314",
+   "capitals"
+  ],
+  [
+   "t30317",
+   "capitals"
+  ],
+  [
+   "t30318",
+   "capitals"
+  ],
+  [
+   "t30319",
+   "capitals"
+  ],
+  [
+   "t30321",
+   "capitals"
+  ],
+  [
+   "t30322",
+   "capitals"
+  ],
+  [
+   "t30324",
+   "capitals"
+  ],
+  [
+   "t30333",
+   "capitals"
+  ],
+  [
+   "t30350",
+   "capitals"
+  ],
+  [
+   "t30355",
+   "capitals"
+  ],
+  [
+   "t30363",
+   "capitals"
+  ],
+  [
+   "t30364",
+   "capitals"
+  ],
+  [
+   "t30389",
+   "capitals"
+  ],
+  [
+   "t30390",
+   "capitals"
+  ],
+  [
+   "t30394",
+   "capitals"
+  ],
+  [
+   "t30396",
+   "capitals"
+  ],
+  [
+   "t30406",
+   "capitals"
+  ],
+  [
+   "t30415",
+   "capitals"
+  ],
+  [
+   "t30423",
+   "capitals"
+  ],
+  [
+   "t30424",
+   "capitals"
+  ],
+  [
+   "t30429",
+   "capitals"
+  ],
+  [
+   "t30430",
+   "capitals"
+  ],
+  [
+   "t30431",
+   "capitals"
+  ],
+  [
+   "t30441",
+   "capitals"
+  ],
+  [
+   "t30452",
+   "capitals"
+  ],
+  [
+   "t30453",
+   "capitals"
+  ],
+  [
+   "t30454",
+   "capitals"
+  ],
+  [
+   "t30455",
+   "capitals"
+  ],
+  [
+   "t30457",
+   "capitals"
+  ],
+  [
+   "t30480",
+   "capitals"
+  ],
+  [
+   "t30481",
+   "capitals"
+  ],
+  [
+   "t30482",
+   "capitals"
+  ],
+  [
+   "t30485",
+   "capitals"
+  ],
+  [
+   "t30713",
+   "capitals"
+  ],
+  [
+   "t30718",
+   "capitals"
+  ],
+  [
+   "t30722",
+   "capitals"
+  ],
+  [
+   "t30723",
+   "capitals"
+  ],
+  [
+   "t30724",
+   "capitals"
+  ],
+  [
+   "t30725",
+   "capitals"
+  ],
+  [
+   "t30734",
+   "capitals"
+  ],
+  [
+   "t30738",
+   "capitals"
+  ],
+  [
+   "t30746",
+   "capitals"
+  ],
+  [
+   "t30750",
+   "capitals"
+  ],
+  [
+   "t30755",
+   "capitals"
+  ],
+  [
+   "t30761",
+   "capitals"
+  ],
+  [
+   "t30764",
+   "capitals"
+  ],
+  [
+   "t30766",
+   "capitals"
+  ],
+  [
+   "t30769",
+   "capitals"
+  ],
+  [
+   "t30818",
+   "capitals"
+  ],
+  [
+   "t30834",
+   "capitals"
+  ],
+  [
+   "t30835",
+   "capitals"
+  ],
+  [
+   "t30836",
+   "capitals"
+  ],
+  [
+   "t30837",
+   "capitals"
+  ],
+  [
+   "t30845",
+   "capitals"
+  ],
+  [
+   "t30846",
+   "capitals"
+  ],
+  [
+   "t30848",
+   "capitals"
+  ],
+  [
+   "t30849",
+   "capitals"
+  ],
+  [
+   "t30866",
+   "capitals"
+  ],
+  [
+   "t30869",
+   "capitals"
+  ],
+  [
+   "t30870",
+   "capitals"
+  ],
+  [
+   "t30871",
+   "capitals"
+  ],
+  [
+   "t30872",
+   "capitals"
+  ],
+  [
+   "t30885",
+   "capitals"
+  ],
+  [
+   "t30890",
+   "capitals"
+  ],
+  [
+   "t30891",
+   "capitals"
+  ],
+  [
+   "t30892",
+   "capitals"
+  ],
+  [
+   "t30893",
+   "capitals"
+  ],
+  [
+   "t30898",
+   "capitals"
+  ],
+  [
+   "t30998",
+   "capitals"
+  ],
+  [
+   "t30999",
+   "capitals"
+  ],
+  [
+   "t31000",
+   "capitals"
+  ],
+  [
+   "t31002",
+   "capitals"
+  ],
+  [
+   "t31003",
+   "capitals"
+  ],
+  [
+   "t31004",
+   "capitals"
+  ],
+  [
+   "t31005",
+   "capitals"
+  ],
+  [
+   "t31006",
+   "capitals"
+  ],
+  [
+   "t31007",
+   "capitals"
+  ],
+  [
+   "t31009",
+   "capitals"
+  ],
+  [
+   "t31010",
+   "capitals"
+  ],
+  [
+   "t31011",
+   "capitals"
+  ],
+  [
+   "t31012",
+   "capitals"
+  ],
+  [
+   "t31013",
+   "capitals"
+  ],
+  [
+   "t31014",
+   "capitals"
+  ],
+  [
+   "t31016",
+   "capitals"
+  ],
+  [
+   "t31017",
+   "capitals"
+  ],
+  [
+   "t31018",
+   "capitals"
+  ],
+  [
+   "t31019",
+   "capitals"
+  ],
+  [
+   "t31020",
+   "capitals"
+  ],
+  [
+   "t31021",
+   "capitals"
+  ],
+  [
+   "t31023",
+   "capitals"
+  ],
+  [
+   "t31024",
+   "capitals"
+  ],
+  [
+   "t31028",
+   "capitals"
+  ],
+  [
+   "t31030",
+   "capitals"
+  ],
+  [
+   "t31031",
+   "capitals"
+  ],
+  [
+   "t31032",
+   "capitals"
+  ],
+  [
+   "t31033",
+   "capitals"
+  ],
+  [
+   "t31034",
+   "capitals"
+  ],
+  [
+   "t31035",
+   "capitals"
+  ],
+  [
+   "t31039",
+   "capitals"
+  ],
+  [
+   "t31040",
+   "capitals"
+  ],
+  [
+   "t31041",
+   "capitals"
+  ],
+  [
+   "t31042",
+   "capitals"
+  ],
+  [
+   "t31044",
+   "capitals"
+  ],
+  [
+   "t31047",
+   "capitals"
+  ],
+  [
+   "t31048",
+   "capitals"
+  ],
+  [
+   "t31049",
+   "capitals"
+  ],
+  [
+   "t31054",
+   "capitals"
+  ],
+  [
+   "t31055",
+   "capitals"
+  ],
+  [
+   "t31056",
+   "capitals"
+  ],
+  [
+   "t31060",
+   "capitals"
+  ],
+  [
+   "t31061",
+   "capitals"
+  ],
+  [
+   "t31062",
+   "capitals"
+  ],
+  [
+   "t31063",
+   "capitals"
+  ],
+  [
+   "t31065",
+   "capitals"
+  ],
+  [
+   "t31066",
+   "capitals"
+  ],
+  [
+   "t31067",
+   "capitals"
+  ],
+  [
+   "t31068",
+   "capitals"
+  ],
+  [
+   "t31069",
+   "capitals"
+  ],
+  [
+   "t31070",
+   "capitals"
+  ],
+  [
+   "t31086",
+   "capitals"
+  ],
+  [
+   "t31087",
+   "capitals"
+  ],
+  [
+   "t31088",
+   "capitals"
+  ],
+  [
+   "t31089",
+   "capitals"
+  ],
+  [
+   "t31090",
+   "capitals"
+  ],
+  [
+   "t31091",
+   "capitals"
+  ],
+  [
+   "t31093",
+   "capitals"
+  ],
+  [
+   "t31094",
+   "capitals"
+  ],
+  [
+   "t31095",
+   "capitals"
+  ],
+  [
+   "w2",
+   "capitals, full stops"
+  ],
+  [
+   "w3",
+   "capitals, full stops"
+  ],
+  [
+   "w4",
+   "capitals, full stops"
+  ],
+  [
+   "w5",
+   "full stops"
+  ],
+  [
+   "w10",
+   "capitals"
+  ],
+  [
+   "w17",
+   "capitals, full stops"
+  ],
+  [
+   "w18",
+   "capitals"
+  ],
+  [
+   "w22",
+   "capitals"
+  ],
+  [
+   "w26",
+   "capitals, full stops"
+  ],
+  [
+   "w27",
+   "capitals, full stops"
+  ],
+  [
+   "w31",
+   "capitals, full stops"
+  ],
+  [
+   "w35",
+   "capitals, full stops"
+  ],
+  [
+   "w38",
+   "capitals"
+  ],
+  [
+   "w39",
+   "capitals, full stops"
+  ],
+  [
+   "w40",
+   "capitals, full stops"
+  ],
+  [
+   "w41",
+   "capitals, full stops"
+  ],
+  [
+   "w43",
+   "capitals, full stops"
+  ],
+  [
+   "w47",
+   "capitals, full stops"
+  ],
+  [
+   "w48",
+   "capitals, full stops"
+  ],
+  [
+   "w50",
+   "capitals"
+  ],
+  [
+   "w53",
+   "capitals, full stops"
+  ],
+  [
+   "w56",
+   "capitals, full stops"
+  ],
+  [
+   "w58",
+   "capitals, full stops"
+  ],
+  [
+   "w59",
+   "capitals, full stops"
+  ],
+  [
+   "w60",
+   "capitals, full stops"
+  ],
+  [
+   "w61",
+   "capitals, full stops"
+  ],
+  [
+   "w62",
+   "capitals"
+  ],
+  [
+   "w63",
+   "capitals, full stops"
+  ],
+  [
+   "w65",
+   "capitals, full stops"
+  ],
+  [
+   "w68",
+   "full stops"
+  ],
+  [
+   "w69",
+   "capitals, full stops"
+  ],
+  [
+   "w74",
+   "capitals, full stops"
+  ],
+  [
+   "w75",
+   "capitals"
+  ],
+  [
+   "w77",
+   "capitals, full stops"
+  ],
+  [
+   "w78",
+   "capitals, full stops"
+  ],
+  [
+   "w82",
+   "capitals"
+  ],
+  [
+   "w84",
+   "capitals, full stops"
+  ],
+  [
+   "w88",
+   "capitals, full stops"
+  ],
+  [
+   "w89",
+   "capitals, full stops"
+  ],
+  [
+   "w90",
+   "capitals, full stops"
+  ],
+  [
+   "w92",
+   "capitals, full stops"
+  ],
+  [
+   "w93",
+   "capitals, full stops"
+  ],
+  [
+   "w94",
+   "capitals, full stops"
+  ],
+  [
+   "w95",
+   "capitals"
+  ],
+  [
+   "w96",
+   "capitals"
+  ],
+  [
+   "w97",
+   "capitals"
+  ],
+  [
+   "w98",
+   "capitals, full stops"
+  ],
+  [
+   "w100",
+   "capitals"
+  ],
+  [
+   "w101",
+   "capitals, full stops"
+  ],
+  [
+   "w103",
+   "capitals, full stops"
+  ],
+  [
+   "w104",
+   "capitals, full stops"
+  ],
+  [
+   "w105",
+   "capitals"
+  ],
+  [
+   "w109",
+   "capitals"
+  ],
+  [
+   "w110",
+   "capitals, full stops"
+  ],
+  [
+   "w112",
+   "capitals, full stops"
+  ],
+  [
+   "w113",
+   "capitals"
+  ],
+  [
+   "w119",
+   "capitals, full stops"
+  ],
+  [
+   "w121",
+   "capitals"
+  ],
+  [
+   "w123",
+   "capitals, full stops"
+  ],
+  [
+   "w124",
+   "capitals, full stops"
+  ],
+  [
+   "w126",
+   "capitals, full stops"
+  ],
+  [
+   "w131",
+   "capitals, full stops"
+  ],
+  [
+   "w132",
+   "capitals, full stops"
+  ],
+  [
+   "w134",
+   "capitals, full stops"
+  ],
+  [
+   "w135",
+   "capitals, full stops"
+  ],
+  [
+   "w137",
+   "capitals, full stops"
+  ],
+  [
+   "w139",
+   "capitals, full stops"
+  ],
+  [
+   "w140",
+   "capitals, full stops"
+  ],
+  [
+   "w141",
+   "capitals"
+  ],
+  [
+   "w143",
+   "capitals, full stops"
+  ],
+  [
+   "w145",
+   "capitals, full stops"
+  ],
+  [
+   "w147",
+   "capitals, full stops"
+  ],
+  [
+   "w151",
+   "capitals"
+  ],
+  [
+   "w153",
+   "capitals, full stops"
+  ],
+  [
+   "w154",
+   "capitals, full stops"
+  ],
+  [
+   "w155",
+   "capitals, full stops"
+  ],
+  [
+   "w156",
+   "capitals, full stops"
+  ],
+  [
+   "w157",
+   "capitals, full stops"
+  ],
+  [
+   "w159",
+   "capitals, full stops"
+  ],
+  [
+   "w161",
+   "capitals, full stops"
+  ],
+  [
+   "w163",
+   "capitals, full stops"
+  ],
+  [
+   "w165",
+   "capitals, full stops"
+  ],
+  [
+   "w169",
+   "capitals, full stops"
+  ],
+  [
+   "w171",
+   "full stops"
+  ],
+  [
+   "w173",
+   "capitals, full stops"
+  ],
+  [
+   "w175",
+   "capitals, full stops"
+  ],
+  [
+   "w176",
+   "capitals, full stops"
+  ],
+  [
+   "w177",
+   "capitals, full stops"
+  ],
+  [
+   "w178",
+   "capitals, full stops"
+  ],
+  [
+   "w183",
+   "capitals, full stops"
+  ],
+  [
+   "w184",
+   "capitals, full stops"
+  ],
+  [
+   "w192",
+   "capitals, full stops"
+  ],
+  [
+   "w195",
+   "capitals"
+  ],
+  [
+   "w196",
+   "capitals, full stops"
+  ],
+  [
+   "w197",
+   "capitals, full stops"
+  ],
+  [
+   "w198",
+   "capitals, full stops"
+  ],
+  [
+   "w199",
+   "capitals, full stops"
+  ],
+  [
+   "w201",
+   "capitals"
+  ],
+  [
+   "w204",
+   "capitals, full stops"
+  ],
+  [
+   "w205",
+   "capitals, full stops"
+  ],
+  [
+   "w206",
+   "capitals"
+  ],
+  [
+   "w207",
+   "capitals, full stops"
+  ],
+  [
+   "w208",
+   "capitals, full stops"
+  ],
+  [
+   "w213",
+   "capitals"
+  ],
+  [
+   "w214",
+   "capitals, full stops"
+  ],
+  [
+   "w215",
+   "capitals, full stops"
+  ],
+  [
+   "w216",
+   "capitals, full stops"
+  ],
+  [
+   "w223",
+   "capitals, full stops"
+  ],
+  [
+   "w224",
+   "capitals"
+  ],
+  [
+   "w225",
+   "capitals, full stops"
+  ],
+  [
+   "w226",
+   "capitals, full stops"
+  ],
+  [
+   "w227",
+   "capitals, full stops"
+  ],
+  [
+   "w231",
+   "capitals, full stops"
+  ],
+  [
+   "w234",
+   "capitals, full stops"
+  ],
+  [
+   "w235",
+   "capitals, full stops"
+  ],
+  [
+   "w238",
+   "capitals"
+  ],
+  [
+   "w239",
+   "capitals, full stops"
+  ],
+  [
+   "w240",
+   "capitals, full stops"
+  ],
+  [
+   "w242",
+   "capitals, full stops"
+  ],
+  [
+   "w245",
+   "capitals, full stops"
+  ],
+  [
+   "w247",
+   "capitals, full stops"
+  ],
+  [
+   "w250",
+   "capitals, full stops"
+  ],
+  [
+   "w253",
+   "capitals, full stops"
+  ],
+  [
+   "w254",
+   "capitals, full stops"
+  ],
+  [
+   "w255",
+   "full stops"
+  ],
+  [
+   "w257",
+   "capitals, full stops"
+  ],
+  [
+   "w258",
+   "full stops"
+  ],
+  [
+   "w259",
+   "capitals"
+  ],
+  [
+   "w261",
+   "capitals, full stops"
+  ],
+  [
+   "w262",
+   "capitals, full stops"
+  ],
+  [
+   "w263",
+   "capitals, full stops"
+  ],
+  [
+   "w264",
+   "full stops"
+  ],
+  [
+   "w265",
+   "capitals, full stops"
+  ],
+  [
+   "w266",
+   "capitals, full stops"
+  ],
+  [
+   "w275",
+   "capitals"
+  ],
+  [
+   "w276",
+   "capitals, full stops"
+  ],
+  [
+   "w277",
+   "capitals"
+  ],
+  [
+   "w279",
+   "capitals, full stops"
+  ],
+  [
+   "w280",
+   "capitals, full stops"
+  ],
+  [
+   "w282",
+   "capitals, full stops"
+  ],
+  [
+   "w283",
+   "capitals, full stops"
+  ],
+  [
+   "w285",
+   "capitals, full stops"
+  ],
+  [
+   "w289",
+   "capitals"
+  ],
+  [
+   "w290",
+   "capitals, full stops"
+  ],
+  [
+   "w297",
+   "capitals, full stops"
+  ],
+  [
+   "w300",
+   "capitals, full stops"
+  ],
+  [
+   "w301",
+   "capitals, full stops"
+  ],
+  [
+   "w303",
+   "full stops"
+  ],
+  [
+   "w305",
+   "capitals, full stops"
+  ],
+  [
+   "w306",
+   "capitals, full stops"
+  ],
+  [
+   "w310",
+   "capitals"
+  ],
+  [
+   "w311",
+   "capitals, full stops"
+  ],
+  [
+   "w313",
+   "capitals, full stops"
+  ],
+  [
+   "w317",
+   "capitals, full stops"
+  ],
+  [
+   "w318",
+   "capitals, full stops"
+  ],
+  [
+   "w321",
+   "capitals, full stops"
+  ],
+  [
+   "w324",
+   "capitals, full stops"
+  ],
+  [
+   "w325",
+   "capitals, full stops"
+  ],
+  [
+   "w328",
+   "capitals, full stops"
+  ],
+  [
+   "w329",
+   "capitals, full stops"
+  ],
+  [
+   "w331",
+   "capitals, full stops"
+  ],
+  [
+   "w333",
+   "capitals, full stops"
+  ],
+  [
+   "w335",
+   "capitals, full stops"
+  ],
+  [
+   "w338",
+   "capitals, full stops"
+  ],
+  [
+   "w339",
+   "capitals"
+  ],
+  [
+   "w340",
+   "capitals"
+  ],
+  [
+   "w341",
+   "capitals"
+  ],
+  [
+   "w343",
+   "capitals, full stops"
+  ],
+  [
+   "w346",
+   "capitals, full stops"
+  ],
+  [
+   "w348",
+   "capitals, full stops"
+  ],
+  [
+   "w350",
+   "capitals, full stops"
+  ],
+  [
+   "w351",
+   "capitals, full stops"
+  ],
+  [
+   "w354",
+   "capitals, full stops"
+  ],
+  [
+   "w355",
+   "capitals, full stops"
+  ],
+  [
+   "w357",
+   "capitals, full stops"
+  ],
+  [
+   "w359",
+   "capitals, full stops"
+  ],
+  [
+   "w361",
+   "capitals, full stops"
+  ],
+  [
+   "w362",
+   "full stops"
+  ],
+  [
+   "w363",
+   "capitals, full stops"
+  ],
+  [
+   "w368",
+   "capitals, full stops"
+  ],
+  [
+   "w369",
+   "capitals, full stops"
+  ],
+  [
+   "w371",
+   "capitals, full stops"
+  ],
+  [
+   "w372",
+   "capitals, full stops"
+  ],
+  [
+   "w373",
+   "capitals, full stops"
+  ],
+  [
+   "w375",
+   "capitals, full stops"
+  ],
+  [
+   "w376",
+   "capitals, full stops"
+  ],
+  [
+   "w377",
+   "capitals"
+  ],
+  [
+   "w378",
+   "capitals"
+  ],
+  [
+   "w379",
+   "capitals, full stops"
+  ],
+  [
+   "w381",
+   "capitals, full stops"
+  ],
+  [
+   "w383",
+   "capitals, full stops"
+  ],
+  [
+   "w386",
+   "capitals, full stops"
+  ],
+  [
+   "w387",
+   "capitals, full stops"
+  ],
+  [
+   "w389",
+   "capitals, full stops"
+  ],
+  [
+   "w392",
+   "capitals, full stops"
+  ],
+  [
+   "w397",
+   "capitals, full stops"
+  ],
+  [
+   "w398",
+   "capitals"
+  ],
+  [
+   "w400",
+   "capitals, full stops"
+  ],
+  [
+   "w404",
+   "capitals, full stops"
+  ],
+  [
+   "w409",
+   "capitals, full stops"
+  ],
+  [
+   "w413",
+   "capitals"
+  ],
+  [
+   "w414",
+   "capitals"
+  ],
+  [
+   "w415",
+   "capitals, full stops"
+  ],
+  [
+   "w420",
+   "capitals, full stops"
+  ],
+  [
+   "w422",
+   "capitals, full stops"
+  ],
+  [
+   "w423",
+   "full stops"
+  ],
+  [
+   "w424",
+   "capitals"
+  ],
+  [
+   "w426",
+   "capitals, full stops"
+  ],
+  [
+   "w429",
+   "capitals, full stops"
+  ],
+  [
+   "w430",
+   "capitals, full stops"
+  ],
+  [
+   "w432",
+   "capitals, full stops"
+  ],
+  [
+   "w433",
+   "capitals, full stops"
+  ],
+  [
+   "w435",
+   "capitals"
+  ],
+  [
+   "w438",
+   "capitals"
+  ],
+  [
+   "w439",
+   "capitals, full stops"
+  ],
+  [
+   "w440",
+   "capitals, full stops"
+  ],
+  [
+   "w445",
+   "capitals, full stops"
+  ],
+  [
+   "w451",
+   "capitals"
+  ],
+  [
+   "w452",
+   "capitals, full stops"
+  ],
+  [
+   "w454",
+   "capitals, full stops"
+  ],
+  [
+   "w459",
+   "capitals"
+  ],
+  [
+   "w461",
+   "capitals, full stops"
+  ],
+  [
+   "w463",
+   "capitals, full stops"
+  ],
+  [
+   "w466",
+   "capitals, full stops"
+  ],
+  [
+   "w467",
+   "capitals, full stops"
+  ],
+  [
+   "w471",
+   "capitals, full stops"
+  ],
+  [
+   "w473",
+   "capitals, full stops"
+  ],
+  [
+   "w474",
+   "capitals, full stops"
+  ],
+  [
+   "w477",
+   "capitals, full stops"
+  ],
+  [
+   "w479",
+   "capitals, full stops"
+  ],
+  [
+   "w480",
+   "capitals, full stops"
+  ],
+  [
+   "w483",
+   "capitals, full stops"
+  ],
+  [
+   "w484",
+   "capitals, full stops"
+  ],
+  [
+   "w485",
+   "capitals, full stops"
+  ],
+  [
+   "w486",
+   "capitals, full stops"
+  ],
+  [
+   "w487",
+   "capitals, full stops"
+  ],
+  [
+   "w489",
+   "capitals"
+  ],
+  [
+   "w493",
+   "full stops"
+  ],
+  [
+   "w494",
+   "capitals, full stops"
+  ],
+  [
+   "w495",
+   "capitals, full stops"
+  ],
+  [
+   "w496",
+   "capitals, full stops"
+  ],
+  [
+   "w498",
+   "capitals, full stops"
+  ],
+  [
+   "w499",
+   "capitals, full stops"
+  ],
+  [
+   "w500",
+   "capitals, full stops"
+  ],
+  [
+   "w504",
+   "full stops"
+  ],
+  [
+   "w508",
+   "capitals"
+  ],
+  [
+   "w512",
+   "capitals"
+  ],
+  [
+   "w514",
+   "capitals, full stops"
+  ],
+  [
+   "w515",
+   "capitals"
+  ],
+  [
+   "w517",
+   "capitals, full stops"
+  ],
+  [
+   "w521",
+   "capitals, full stops"
+  ],
+  [
+   "w522",
+   "capitals, full stops"
+  ],
+  [
+   "w524",
+   "capitals, full stops"
+  ],
+  [
+   "w525",
+   "capitals, full stops"
+  ],
+  [
+   "w526",
+   "capitals, full stops"
+  ],
+  [
+   "w530",
+   "capitals, full stops"
+  ],
+  [
+   "w531",
+   "capitals, full stops"
+  ],
+  [
+   "w533",
+   "capitals, full stops"
+  ],
+  [
+   "w538",
+   "capitals, full stops"
+  ],
+  [
+   "w540",
+   "capitals, full stops"
+  ],
+  [
+   "w545",
+   "capitals, full stops"
+  ],
+  [
+   "w546",
+   "capitals"
+  ],
+  [
+   "w547",
+   "capitals, full stops"
+  ],
+  [
+   "w549",
+   "capitals, full stops"
+  ],
+  [
+   "w550",
+   "capitals, full stops"
+  ],
+  [
+   "w553",
+   "capitals"
+  ],
+  [
+   "w554",
+   "capitals, full stops"
+  ],
+  [
+   "w555",
+   "capitals, full stops"
+  ],
+  [
+   "w562",
+   "capitals, full stops"
+  ],
+  [
+   "w565",
+   "capitals, full stops"
+  ],
+  [
+   "w566",
+   "capitals, full stops"
+  ],
+  [
+   "w567",
+   "capitals, full stops"
+  ],
+  [
+   "w568",
+   "capitals, full stops"
+  ],
+  [
+   "w570",
+   "capitals"
+  ],
+  [
+   "w572",
+   "capitals"
+  ],
+  [
+   "w573",
+   "capitals"
+  ],
+  [
+   "w574",
+   "capitals"
+  ],
+  [
+   "w577",
+   "capitals, full stops"
+  ],
+  [
+   "w580",
+   "capitals, full stops"
+  ],
+  [
+   "w584",
+   "capitals, full stops"
+  ],
+  [
+   "w586",
+   "capitals, full stops"
+  ],
+  [
+   "w588",
+   "capitals, full stops"
+  ],
+  [
+   "w589",
+   "capitals"
+  ],
+  [
+   "w590",
+   "capitals"
+  ],
+  [
+   "w591",
+   "capitals, full stops"
+  ],
+  [
+   "w593",
+   "capitals"
+  ],
+  [
+   "w596",
+   "capitals, full stops"
+  ],
+  [
+   "w597",
+   "capitals, full stops"
+  ],
+  [
+   "w598",
+   "capitals, full stops"
+  ],
+  [
+   "w600",
+   "capitals, full stops"
+  ],
+  [
+   "w602",
+   "capitals, full stops"
+  ],
+  [
+   "w603",
+   "capitals, full stops"
+  ],
+  [
+   "w606",
+   "capitals, full stops"
+  ],
+  [
+   "w613",
+   "capitals, full stops"
+  ],
+  [
+   "w614",
+   "capitals, full stops"
+  ],
+  [
+   "w615",
+   "capitals, full stops"
+  ],
+  [
+   "w616",
+   "capitals, full stops"
+  ],
+  [
+   "w618",
+   "capitals, full stops"
+  ],
+  [
+   "w619",
+   "capitals, full stops"
+  ],
+  [
+   "w620",
+   "capitals"
+  ],
+  [
+   "w621",
+   "capitals, full stops"
+  ],
+  [
+   "w622",
+   "capitals, full stops"
+  ],
+  [
+   "w623",
+   "capitals, full stops"
+  ],
+  [
+   "w624",
+   "capitals, full stops"
+  ],
+  [
+   "w625",
+   "capitals, full stops"
+  ],
+  [
+   "w626",
+   "full stops"
+  ],
+  [
+   "w628",
+   "capitals, full stops"
+  ],
+  [
+   "w629",
+   "capitals, full stops"
+  ],
+  [
+   "w630",
+   "capitals, full stops"
+  ],
+  [
+   "w631",
+   "capitals, full stops"
+  ],
+  [
+   "w632",
+   "capitals, full stops"
+  ],
+  [
+   "w635",
+   "capitals, full stops"
+  ],
+  [
+   "w638",
+   "capitals, full stops"
+  ],
+  [
+   "w644",
+   "capitals, full stops"
+  ],
+  [
+   "w646",
+   "capitals, full stops"
+  ],
+  [
+   "w647",
+   "capitals, full stops"
+  ],
+  [
+   "w649",
+   "capitals, full stops"
+  ],
+  [
+   "w650",
+   "capitals, full stops"
+  ],
+  [
+   "w652",
+   "capitals, full stops"
+  ],
+  [
+   "w653",
+   "capitals"
+  ],
+  [
+   "w654",
+   "capitals"
+  ],
+  [
+   "w655",
+   "capitals, full stops"
+  ],
+  [
+   "w656",
+   "capitals, full stops"
+  ],
+  [
+   "w660",
+   "capitals"
+  ],
+  [
+   "w663",
+   "capitals, full stops"
+  ],
+  [
+   "w665",
+   "capitals, full stops"
+  ],
+  [
+   "w668",
+   "capitals, full stops"
+  ],
+  [
+   "w669",
+   "capitals"
+  ],
+  [
+   "w671",
+   "capitals, full stops"
+  ],
+  [
+   "w673",
+   "capitals, full stops"
+  ],
+  [
+   "w675",
+   "capitals, full stops"
+  ],
+  [
+   "w676",
+   "capitals"
+  ],
+  [
+   "w677",
+   "capitals"
+  ],
+  [
+   "w678",
+   "capitals, full stops"
+  ],
+  [
+   "w679",
+   "capitals, full stops"
+  ],
+  [
+   "w680",
+   "capitals, full stops"
+  ],
+  [
+   "w682",
+   "capitals, full stops"
+  ],
+  [
+   "w683",
+   "capitals"
+  ],
+  [
+   "w684",
+   "capitals"
+  ],
+  [
+   "w686",
+   "capitals"
+  ],
+  [
+   "w687",
+   "capitals, full stops"
+  ],
+  [
+   "w695",
+   "capitals, full stops"
+  ],
+  [
+   "w697",
+   "capitals"
+  ],
+  [
+   "w701",
+   "capitals, full stops"
+  ],
+  [
+   "w703",
+   "capitals, full stops"
+  ],
+  [
+   "w706",
+   "full stops"
+  ],
+  [
+   "w707",
+   "capitals, full stops"
+  ],
+  [
+   "w708",
+   "capitals, full stops"
+  ],
+  [
+   "w713",
+   "capitals"
+  ],
+  [
+   "w714",
+   "capitals"
+  ],
+  [
+   "w715",
+   "capitals, full stops"
+  ],
+  [
+   "w717",
+   "capitals, full stops"
+  ],
+  [
+   "w718",
+   "capitals, full stops"
+  ],
+  [
+   "w719",
+   "capitals, full stops"
+  ],
+  [
+   "w721",
+   "capitals"
+  ],
+  [
+   "w723",
+   "capitals"
+  ],
+  [
+   "w724",
+   "capitals, full stops"
+  ],
+  [
+   "w726",
+   "capitals, full stops"
+  ],
+  [
+   "w728",
+   "capitals"
+  ],
+  [
+   "w729",
+   "capitals, full stops"
+  ],
+  [
+   "w731",
+   "capitals"
+  ],
+  [
+   "w732",
+   "capitals, full stops"
+  ],
+  [
+   "w733",
+   "capitals"
+  ],
+  [
+   "w735",
+   "full stops"
+  ],
+  [
+   "w736",
+   "capitals"
+  ],
+  [
+   "w739",
+   "capitals, full stops"
+  ],
+  [
+   "w742",
+   "capitals"
+  ],
+  [
+   "w744",
+   "capitals, full stops"
+  ],
+  [
+   "w748",
+   "capitals"
+  ],
+  [
+   "w750",
+   "capitals, full stops"
+  ],
+  [
+   "w753",
+   "capitals, full stops"
+  ],
+  [
+   "w754",
+   "capitals, full stops"
+  ],
+  [
+   "w757",
+   "capitals, full stops"
+  ],
+  [
+   "w760",
+   "capitals"
+  ],
+  [
+   "w763",
+   "capitals, full stops"
+  ],
+  [
+   "w766",
+   "capitals, full stops"
+  ],
+  [
+   "w770",
+   "capitals, full stops"
+  ],
+  [
+   "w771",
+   "capitals, full stops"
+  ],
+  [
+   "w773",
+   "capitals, full stops"
+  ],
+  [
+   "w774",
+   "capitals, full stops"
+  ],
+  [
+   "w779",
+   "capitals, full stops"
+  ],
+  [
+   "w780",
+   "capitals"
+  ],
+  [
+   "w781",
+   "capitals"
+  ],
+  [
+   "w783",
+   "capitals, full stops"
+  ],
+  [
+   "w786",
+   "capitals"
+  ],
+  [
+   "w789",
+   "capitals"
+  ],
+  [
+   "w793",
+   "capitals, full stops"
+  ],
+  [
+   "w797",
+   "capitals, full stops"
+  ],
+  [
+   "w800",
+   "capitals, full stops"
+  ],
+  [
+   "w804",
+   "capitals, full stops"
+  ],
+  [
+   "w805",
+   "capitals, full stops"
+  ],
+  [
+   "w806",
+   "capitals, full stops"
+  ],
+  [
+   "w807",
+   "capitals"
+  ],
+  [
+   "w810",
+   "capitals, full stops"
+  ],
+  [
+   "w811",
+   "capitals"
+  ],
+  [
+   "w813",
+   "capitals, full stops"
+  ],
+  [
+   "w815",
+   "capitals"
+  ],
+  [
+   "w817",
+   "capitals, full stops"
+  ],
+  [
+   "w819",
+   "capitals, full stops"
+  ],
+  [
+   "w821",
+   "capitals"
+  ],
+  [
+   "w822",
+   "capitals, full stops"
+  ],
+  [
+   "w823",
+   "capitals, full stops"
+  ],
+  [
+   "w825",
+   "capitals"
+  ],
+  [
+   "w827",
+   "capitals"
+  ],
+  [
+   "w828",
+   "capitals, full stops"
+  ],
+  [
+   "w830",
+   "capitals, full stops"
+  ],
+  [
+   "w831",
+   "full stops"
+  ],
+  [
+   "w833",
+   "capitals, full stops"
+  ],
+  [
+   "w834",
+   "capitals, full stops"
+  ],
+  [
+   "w835",
+   "capitals"
+  ],
+  [
+   "w836",
+   "capitals, full stops"
+  ],
+  [
+   "w837",
+   "capitals, full stops"
+  ],
+  [
+   "w839",
+   "capitals, full stops"
+  ],
+  [
+   "w842",
+   "capitals, full stops"
+  ],
+  [
+   "w843",
+   "capitals, full stops"
+  ],
+  [
+   "w849",
+   "capitals"
+  ],
+  [
+   "w850",
+   "capitals, full stops"
+  ],
+  [
+   "w854",
+   "capitals, full stops"
+  ],
+  [
+   "w855",
+   "capitals, full stops"
+  ],
+  [
+   "w856",
+   "capitals, full stops"
+  ],
+  [
+   "w857",
+   "capitals, full stops"
+  ],
+  [
+   "w858",
+   "capitals, full stops"
+  ],
+  [
+   "w859",
+   "capitals"
+  ],
+  [
+   "w860",
+   "capitals, full stops"
+  ],
+  [
+   "w861",
+   "capitals, full stops"
+  ],
+  [
+   "w862",
+   "capitals, full stops"
+  ],
+  [
+   "w863",
+   "capitals"
+  ],
+  [
+   "w864",
+   "capitals, full stops"
+  ],
+  [
+   "w866",
+   "capitals"
+  ],
+  [
+   "w867",
+   "capitals, full stops"
+  ],
+  [
+   "w868",
+   "capitals, full stops"
+  ],
+  [
+   "w870",
+   "capitals, full stops"
+  ],
+  [
+   "w872",
+   "capitals, full stops"
+  ],
+  [
+   "w874",
+   "capitals, full stops"
+  ],
+  [
+   "w875",
+   "capitals, full stops"
+  ],
+  [
+   "w878",
+   "capitals, full stops"
+  ],
+  [
+   "w879",
+   "capitals, full stops"
+  ],
+  [
+   "w880",
+   "capitals, full stops"
+  ],
+  [
+   "w881",
+   "capitals, full stops"
+  ],
+  [
+   "w886",
+   "capitals, full stops"
+  ],
+  [
+   "w889",
+   "capitals, full stops"
+  ],
+  [
+   "w891",
+   "capitals"
+  ],
+  [
+   "w892",
+   "capitals, full stops"
+  ],
+  [
+   "w895",
+   "capitals, full stops"
+  ],
+  [
+   "w897",
+   "capitals, full stops"
+  ],
+  [
+   "w899",
+   "capitals, full stops"
+  ],
+  [
+   "w900",
+   "capitals, full stops"
+  ],
+  [
+   "w902",
+   "capitals"
+  ],
+  [
+   "w905",
+   "capitals"
+  ],
+  [
+   "w914",
+   "full stops"
+  ],
+  [
+   "w916",
+   "capitals, full stops"
+  ],
+  [
+   "w918",
+   "capitals"
+  ],
+  [
+   "w919",
+   "capitals, full stops"
+  ],
+  [
+   "w921",
+   "capitals"
+  ],
+  [
+   "w922",
+   "capitals, full stops"
+  ],
+  [
+   "w926",
+   "capitals, full stops"
+  ],
+  [
+   "w928",
+   "capitals, full stops"
+  ],
+  [
+   "w930",
+   "full stops"
+  ],
+  [
+   "w933",
+   "capitals, full stops"
+  ],
+  [
+   "w935",
+   "capitals, full stops"
+  ],
+  [
+   "w936",
+   "capitals, full stops"
+  ],
+  [
+   "w938",
+   "capitals, full stops"
+  ],
+  [
+   "w939",
+   "capitals, full stops"
+  ],
+  [
+   "w940",
+   "capitals, full stops"
+  ],
+  [
+   "w943",
+   "capitals, full stops"
+  ],
+  [
+   "w946",
+   "capitals, full stops"
+  ],
+  [
+   "w947",
+   "capitals, full stops"
+  ],
+  [
+   "w950",
+   "full stops"
+  ],
+  [
+   "w952",
+   "capitals, full stops"
+  ],
+  [
+   "w953",
+   "capitals, full stops"
+  ],
+  [
+   "w954",
+   "capitals, full stops"
+  ],
+  [
+   "w955",
+   "capitals, full stops"
+  ],
+  [
+   "w956",
+   "capitals, full stops"
+  ],
+  [
+   "w957",
+   "capitals, full stops"
+  ],
+  [
+   "w958",
+   "capitals, full stops"
+  ],
+  [
+   "w959",
+   "capitals, full stops"
+  ],
+  [
+   "w960",
+   "capitals"
+  ],
+  [
+   "w969",
+   "capitals"
+  ],
+  [
+   "w970",
+   "capitals, full stops"
+  ],
+  [
+   "w972",
+   "capitals"
+  ],
+  [
+   "w974",
+   "capitals"
+  ],
+  [
+   "w976",
+   "capitals, full stops"
+  ],
+  [
+   "w977",
+   "capitals"
+  ],
+  [
+   "w979",
+   "capitals"
+  ],
+  [
+   "w980",
+   "capitals, full stops"
+  ],
+  [
+   "w981",
+   "capitals, full stops"
+  ],
+  [
+   "w982",
+   "capitals"
+  ],
+  [
+   "w983",
+   "capitals, full stops"
+  ],
+  [
+   "w985",
+   "capitals, full stops"
+  ],
+  [
+   "w986",
+   "full stops"
+  ],
+  [
+   "w988",
+   "capitals, full stops"
+  ],
+  [
+   "w993",
+   "capitals, full stops"
+  ],
+  [
+   "w1000",
+   "capitals, full stops"
+  ],
+  [
+   "w1002",
+   "capitals, full stops"
+  ],
+  [
+   "w1005",
+   "capitals, full stops"
+  ],
+  [
+   "w1008",
+   "capitals, full stops"
+  ],
+  [
+   "w1009",
+   "capitals, full stops"
+  ],
+  [
+   "w1011",
+   "capitals, full stops"
+  ],
+  [
+   "w1014",
+   "capitals, full stops"
+  ],
+  [
+   "w1016",
+   "capitals, full stops"
+  ],
+  [
+   "w1017",
+   "capitals, full stops"
+  ],
+  [
+   "w1020",
+   "capitals, full stops"
+  ],
+  [
+   "w1022",
+   "capitals, full stops"
+  ],
+  [
+   "w1026",
+   "capitals, full stops"
+  ],
+  [
+   "w1033",
+   "capitals, full stops"
+  ],
+  [
+   "w1038",
+   "capitals, full stops"
+  ],
+  [
+   "w1039",
+   "full stops"
+  ],
+  [
+   "w1040",
+   "capitals, full stops"
+  ],
+  [
+   "w1041",
+   "capitals, full stops"
+  ],
+  [
+   "w1042",
+   "capitals"
+  ],
+  [
+   "w1043",
+   "capitals, full stops"
+  ],
+  [
+   "w1046",
+   "capitals, full stops"
+  ],
+  [
+   "w1050",
+   "capitals, full stops"
+  ],
+  [
+   "w1052",
+   "capitals, full stops"
+  ],
+  [
+   "w1056",
+   "capitals, full stops"
+  ],
+  [
+   "w1057",
+   "capitals, full stops"
+  ],
+  [
+   "w1059",
+   "capitals"
+  ],
+  [
+   "w1065",
+   "capitals, full stops"
+  ],
+  [
+   "w1067",
+   "capitals"
+  ],
+  [
+   "w1068",
+   "capitals, full stops"
+  ],
+  [
+   "w1069",
+   "capitals, full stops"
+  ],
+  [
+   "w1070",
+   "capitals"
+  ],
+  [
+   "w1074",
+   "capitals, full stops"
+  ],
+  [
+   "w1075",
+   "capitals, full stops"
+  ],
+  [
+   "w1079",
+   "capitals, full stops"
+  ],
+  [
+   "w1081",
+   "capitals, full stops"
+  ],
+  [
+   "w1083",
+   "capitals, full stops"
+  ],
+  [
+   "w1085",
+   "capitals, full stops"
+  ],
+  [
+   "w1087",
+   "capitals, full stops"
+  ],
+  [
+   "w1088",
+   "capitals, full stops"
+  ],
+  [
+   "w1089",
+   "capitals, full stops"
+  ],
+  [
+   "w1091",
+   "capitals, full stops"
+  ],
+  [
+   "w1092",
+   "capitals, full stops"
+  ],
+  [
+   "w1093",
+   "full stops"
+  ],
+  [
+   "w1094",
+   "capitals, full stops"
+  ],
+  [
+   "w1097",
+   "capitals, full stops"
+  ],
+  [
+   "w1099",
+   "capitals, full stops"
+  ],
+  [
+   "w1101",
+   "capitals"
+  ],
+  [
+   "w1103",
+   "capitals, full stops"
+  ],
+  [
+   "w1104",
+   "capitals, full stops"
+  ],
+  [
+   "w1106",
+   "capitals, full stops"
+  ],
+  [
+   "w1110",
+   "capitals, full stops"
+  ],
+  [
+   "w1114",
+   "capitals, full stops"
+  ],
+  [
+   "w1115",
+   "capitals, full stops"
+  ],
+  [
+   "w1117",
+   "capitals"
+  ],
+  [
+   "w1120",
+   "capitals, full stops"
+  ],
+  [
+   "w1123",
+   "capitals, full stops"
+  ],
+  [
+   "w1131",
+   "capitals"
+  ],
+  [
+   "w1132",
+   "capitals, full stops"
+  ],
+  [
+   "w1135",
+   "capitals"
+  ],
+  [
+   "w1137",
+   "capitals"
+  ],
+  [
+   "w1139",
+   "capitals, full stops"
+  ],
+  [
+   "w1144",
+   "capitals, full stops"
+  ],
+  [
+   "w1145",
+   "capitals, full stops"
+  ],
+  [
+   "w1147",
+   "capitals, full stops"
+  ],
+  [
+   "w1148",
+   "capitals, full stops"
+  ],
+  [
+   "w1151",
+   "capitals, full stops"
+  ],
+  [
+   "w1155",
+   "capitals"
+  ],
+  [
+   "w1160",
+   "capitals, full stops"
+  ],
+  [
+   "w1162",
+   "capitals, full stops"
+  ],
+  [
+   "w1165",
+   "capitals, full stops"
+  ],
+  [
+   "w1166",
+   "capitals, full stops"
+  ],
+  [
+   "w1168",
+   "capitals, full stops"
+  ],
+  [
+   "w1169",
+   "capitals, full stops"
+  ],
+  [
+   "w1173",
+   "capitals, full stops"
+  ],
+  [
+   "w1175",
+   "capitals, full stops"
+  ],
+  [
+   "w1176",
+   "capitals"
+  ],
+  [
+   "w1177",
+   "capitals, full stops"
+  ],
+  [
+   "w1180",
+   "capitals, full stops"
+  ],
+  [
+   "w1182",
+   "capitals, full stops"
+  ],
+  [
+   "w1183",
+   "capitals, full stops"
+  ],
+  [
+   "w1184",
+   "capitals, full stops"
+  ],
+  [
+   "w1185",
+   "capitals"
+  ],
+  [
+   "w1189",
+   "capitals, full stops"
+  ],
+  [
+   "w1190",
+   "capitals, full stops"
+  ],
+  [
+   "w1191",
+   "capitals, full stops"
+  ],
+  [
+   "w1193",
+   "capitals, full stops"
+  ],
+  [
+   "w1194",
+   "capitals, full stops"
+  ],
+  [
+   "w1196",
+   "capitals, full stops"
+  ],
+  [
+   "w1198",
+   "capitals"
+  ],
+  [
+   "w1200",
+   "capitals, full stops"
+  ],
+  [
+   "w1201",
+   "capitals, full stops"
+  ],
+  [
+   "w1202",
+   "capitals, full stops"
+  ],
+  [
+   "w1206",
+   "capitals, full stops"
+  ],
+  [
+   "w1207",
+   "capitals, full stops"
+  ],
+  [
+   "w1209",
+   "capitals, full stops"
+  ],
+  [
+   "w1212",
+   "capitals, full stops"
+  ],
+  [
+   "w1216",
+   "capitals, full stops"
+  ],
+  [
+   "w1220",
+   "capitals"
+  ],
+  [
+   "w1222",
+   "capitals, full stops"
+  ],
+  [
+   "w1223",
+   "capitals, full stops"
+  ],
+  [
+   "w1224",
+   "capitals"
+  ],
+  [
+   "w1225",
+   "capitals, full stops"
+  ],
+  [
+   "w1233",
+   "capitals, full stops"
+  ],
+  [
+   "w1234",
+   "capitals, full stops"
+  ],
+  [
+   "w1236",
+   "capitals, full stops"
+  ],
+  [
+   "w1238",
+   "capitals, full stops"
+  ],
+  [
+   "w1239",
+   "capitals, full stops"
+  ],
+  [
+   "w1242",
+   "capitals, full stops"
+  ],
+  [
+   "w1244",
+   "capitals"
+  ],
+  [
+   "w1245",
+   "capitals, full stops"
+  ],
+  [
+   "w1246",
+   "capitals, full stops"
+  ],
+  [
+   "w1247",
+   "capitals, full stops"
+  ],
+  [
+   "w1248",
+   "capitals"
+  ],
+  [
+   "w1249",
+   "capitals, full stops"
+  ],
+  [
+   "w1250",
+   "capitals, full stops"
+  ],
+  [
+   "w1251",
+   "capitals, full stops"
+  ],
+  [
+   "w1253",
+   "capitals, full stops"
+  ],
+  [
+   "w1254",
+   "capitals, full stops"
+  ],
+  [
+   "w1258",
+   "capitals, full stops"
+  ],
+  [
+   "w1260",
+   "capitals, full stops"
+  ],
+  [
+   "w1262",
+   "capitals, full stops"
+  ],
+  [
+   "w1263",
+   "capitals, full stops"
+  ],
+  [
+   "w1267",
+   "capitals, full stops"
+  ],
+  [
+   "w1269",
+   "capitals, full stops"
+  ],
+  [
+   "w1273",
+   "capitals, full stops"
+  ],
+  [
+   "w1275",
+   "capitals, full stops"
+  ],
+  [
+   "w1281",
+   "capitals, full stops"
+  ],
+  [
+   "w1283",
+   "capitals"
+  ],
+  [
+   "w1284",
+   "capitals, full stops"
+  ],
+  [
+   "w1285",
+   "capitals, full stops"
+  ],
+  [
+   "w1286",
+   "capitals, full stops"
+  ],
+  [
+   "w1290",
+   "capitals"
+  ],
+  [
+   "w1294",
+   "capitals, full stops"
+  ],
+  [
+   "w1299",
+   "capitals, full stops"
+  ],
+  [
+   "w1300",
+   "capitals, full stops"
+  ],
+  [
+   "w1301",
+   "capitals, full stops"
+  ],
+  [
+   "w1304",
+   "capitals, full stops"
+  ],
+  [
+   "w1308",
+   "capitals, full stops"
+  ],
+  [
+   "w1310",
+   "full stops"
+  ],
+  [
+   "w1315",
+   "capitals"
+  ],
+  [
+   "w1319",
+   "capitals"
+  ],
+  [
+   "w1322",
+   "capitals, full stops"
+  ],
+  [
+   "w1324",
+   "capitals, full stops"
+  ],
+  [
+   "w1326",
+   "capitals, full stops"
+  ],
+  [
+   "w1330",
+   "capitals, full stops"
+  ],
+  [
+   "w1331",
+   "capitals, full stops"
+  ],
+  [
+   "w1334",
+   "capitals, full stops"
+  ],
+  [
+   "w1338",
+   "capitals, full stops"
+  ],
+  [
+   "w1339",
+   "capitals, full stops"
+  ],
+  [
+   "w1341",
+   "capitals, full stops"
+  ],
+  [
+   "w1342",
+   "capitals, full stops"
+  ],
+  [
+   "w1343",
+   "capitals, full stops"
+  ],
+  [
+   "w1345",
+   "capitals, full stops"
+  ],
+  [
+   "w1346",
+   "capitals, full stops"
+  ],
+  [
+   "w1348",
+   "capitals, full stops"
+  ],
+  [
+   "w1349",
+   "capitals, full stops"
+  ],
+  [
+   "w1351",
+   "capitals, full stops"
+  ],
+  [
+   "w1352",
+   "capitals, full stops"
+  ],
+  [
+   "w1355",
+   "capitals, full stops"
+  ],
+  [
+   "w1356",
+   "capitals, full stops"
+  ],
+  [
+   "w1358",
+   "capitals, full stops"
+  ],
+  [
+   "w1359",
+   "capitals, full stops"
+  ],
+  [
+   "w1360",
+   "capitals, full stops"
+  ],
+  [
+   "w1361",
+   "capitals"
+  ],
+  [
+   "w1363",
+   "capitals, full stops"
+  ],
+  [
+   "w1365",
+   "capitals, full stops"
+  ],
+  [
+   "w1366",
+   "capitals, full stops"
+  ],
+  [
+   "w1367",
+   "capitals, full stops"
+  ],
+  [
+   "w1370",
+   "capitals, full stops"
+  ],
+  [
+   "w1371",
+   "capitals, full stops"
+  ],
+  [
+   "w1374",
+   "capitals, full stops"
+  ],
+  [
+   "w1375",
+   "capitals, full stops"
+  ],
+  [
+   "w1377",
+   "full stops"
+  ],
+  [
+   "w1379",
+   "capitals, full stops"
+  ],
+  [
+   "w1383",
+   "capitals"
+  ],
+  [
+   "w1392",
+   "capitals, full stops"
+  ],
+  [
+   "w1394",
+   "capitals, full stops"
+  ],
+  [
+   "w1399",
+   "capitals"
+  ],
+  [
+   "w1400",
+   "capitals, full stops"
+  ],
+  [
+   "w1401",
+   "capitals, full stops"
+  ],
+  [
+   "w1402",
+   "capitals, full stops"
+  ],
+  [
+   "w1404",
+   "capitals"
+  ],
+  [
+   "w1406",
+   "capitals, full stops"
+  ],
+  [
+   "w1411",
+   "capitals, full stops"
+  ],
+  [
+   "w1412",
+   "capitals, full stops"
+  ],
+  [
+   "w1414",
+   "capitals, full stops"
+  ],
+  [
+   "w1417",
+   "capitals"
+  ],
+  [
+   "w1418",
+   "capitals, full stops"
+  ],
+  [
+   "w1419",
+   "capitals, full stops"
+  ],
+  [
+   "w1421",
+   "capitals, full stops"
+  ],
+  [
+   "w1423",
+   "capitals, full stops"
+  ],
+  [
+   "w1424",
+   "capitals, full stops"
+  ],
+  [
+   "w1425",
+   "full stops"
+  ],
+  [
+   "w1428",
+   "capitals, full stops"
+  ],
+  [
+   "w1431",
+   "capitals, full stops"
+  ],
+  [
+   "w1433",
+   "capitals, full stops"
+  ],
+  [
+   "w1436",
+   "capitals, full stops"
+  ],
+  [
+   "w1439",
+   "full stops"
+  ],
+  [
+   "w1441",
+   "capitals, full stops"
+  ],
+  [
+   "w1445",
+   "capitals, full stops"
+  ],
+  [
+   "w1449",
+   "capitals, full stops"
+  ],
+  [
+   "w1450",
+   "capitals, full stops"
+  ],
+  [
+   "w1451",
+   "capitals, full stops"
+  ],
+  [
+   "w1452",
+   "capitals, full stops"
+  ],
+  [
+   "w1454",
+   "capitals, full stops"
+  ],
+  [
+   "w1455",
+   "capitals, full stops"
+  ],
+  [
+   "w1460",
+   "capitals, full stops"
+  ],
+  [
+   "w1462",
+   "capitals, full stops"
+  ],
+  [
+   "w1463",
+   "capitals, full stops"
+  ],
+  [
+   "w1464",
+   "full stops"
+  ],
+  [
+   "w1465",
+   "capitals"
+  ],
+  [
+   "w1466",
+   "capitals, full stops"
+  ],
+  [
+   "w1468",
+   "capitals"
+  ],
+  [
+   "w1469",
+   "capitals, full stops"
+  ],
+  [
+   "w1470",
+   "capitals, full stops"
+  ],
+  [
+   "w1473",
+   "capitals, full stops"
+  ],
+  [
+   "w1474",
+   "capitals, full stops"
+  ],
+  [
+   "w1475",
+   "capitals, full stops"
+  ],
+  [
+   "w1476",
+   "capitals, full stops"
+  ],
+  [
+   "w1477",
+   "capitals, full stops"
+  ],
+  [
+   "w1482",
+   "capitals, full stops"
+  ],
+  [
+   "w1488",
+   "capitals, full stops"
+  ],
+  [
+   "w1490",
+   "capitals, full stops"
+  ],
+  [
+   "w1491",
+   "capitals"
+  ],
+  [
+   "w1495",
+   "capitals"
+  ],
+  [
+   "w1496",
+   "capitals, full stops"
+  ],
+  [
+   "w1499",
+   "capitals, full stops"
+  ],
+  [
+   "w1501",
+   "capitals, full stops"
+  ],
+  [
+   "w1503",
+   "capitals, full stops"
+  ],
+  [
+   "w1504",
+   "capitals, full stops"
+  ],
+  [
+   "w1506",
+   "capitals, full stops"
+  ],
+  [
+   "w1511",
+   "capitals, full stops"
+  ],
+  [
+   "w1514",
+   "capitals, full stops"
+  ],
+  [
+   "w1515",
+   "capitals, full stops"
+  ],
+  [
+   "w1521",
+   "capitals, full stops"
+  ],
+  [
+   "w1522",
+   "capitals, full stops"
+  ],
+  [
+   "w1524",
+   "capitals, full stops"
+  ],
+  [
+   "w1527",
+   "capitals, full stops"
+  ],
+  [
+   "w1530",
+   "capitals, full stops"
+  ],
+  [
+   "w1533",
+   "capitals, full stops"
+  ],
+  [
+   "w1534",
+   "capitals"
+  ],
+  [
+   "w1536",
+   "full stops"
+  ],
+  [
+   "w1539",
+   "capitals"
+  ],
+  [
+   "w1541",
+   "capitals, full stops"
+  ],
+  [
+   "w1543",
+   "capitals, full stops"
+  ],
+  [
+   "w1546",
+   "capitals, full stops"
+  ],
+  [
+   "w1551",
+   "capitals, full stops"
+  ],
+  [
+   "w1553",
+   "capitals, full stops"
+  ],
+  [
+   "w1554",
+   "capitals, full stops"
+  ],
+  [
+   "w1556",
+   "capitals, full stops"
+  ],
+  [
+   "w1560",
+   "capitals, full stops"
+  ],
+  [
+   "w1563",
+   "capitals"
+  ],
+  [
+   "w1564",
+   "capitals, full stops"
+  ],
+  [
+   "w1566",
+   "capitals, full stops"
+  ],
+  [
+   "w1567",
+   "capitals, full stops"
+  ],
+  [
+   "w1568",
+   "capitals, full stops"
+  ],
+  [
+   "w1572",
+   "capitals, full stops"
+  ],
+  [
+   "w1576",
+   "capitals"
+  ],
+  [
+   "w1577",
+   "capitals"
+  ],
+  [
+   "w1582",
+   "capitals"
+  ],
+  [
+   "w1583",
+   "capitals, full stops"
+  ],
+  [
+   "w1587",
+   "capitals"
+  ],
+  [
+   "w1588",
+   "capitals"
+  ],
+  [
+   "w1589",
+   "capitals, full stops"
+  ],
+  [
+   "w1593",
+   "capitals, full stops"
+  ],
+  [
+   "w1594",
+   "capitals, full stops"
+  ],
+  [
+   "w1599",
+   "capitals"
+  ],
+  [
+   "w1600",
+   "capitals"
+  ],
+  [
+   "w1601",
+   "capitals, full stops"
+  ],
+  [
+   "w1606",
+   "capitals, full stops"
+  ],
+  [
+   "w1609",
+   "capitals, full stops"
+  ],
+  [
+   "w1611",
+   "capitals, full stops"
+  ],
+  [
+   "w1614",
+   "capitals"
+  ],
+  [
+   "w1615",
+   "capitals, full stops"
+  ],
+  [
+   "w1616",
+   "capitals, full stops"
+  ],
+  [
+   "w1618",
+   "capitals, full stops"
+  ],
+  [
+   "w1619",
+   "full stops"
+  ],
+  [
+   "w1624",
+   "capitals, full stops"
+  ],
+  [
+   "w1625",
+   "capitals, full stops"
+  ],
+  [
+   "w1626",
+   "capitals, full stops"
+  ],
+  [
+   "w1628",
+   "capitals"
+  ],
+  [
+   "w1631",
+   "capitals, full stops"
+  ],
+  [
+   "w1633",
+   "capitals, full stops"
+  ],
+  [
+   "w1636",
+   "capitals, full stops"
+  ],
+  [
+   "w1638",
+   "full stops"
+  ],
+  [
+   "w1640",
+   "capitals"
+  ],
+  [
+   "w1641",
+   "capitals"
+  ],
+  [
+   "w1642",
+   "capitals, full stops"
+  ],
+  [
+   "w1644",
+   "capitals"
+  ],
+  [
+   "w1646",
+   "full stops"
+  ],
+  [
+   "w1648",
+   "capitals, full stops"
+  ],
+  [
+   "w1652",
+   "capitals, full stops"
+  ],
+  [
+   "w1653",
+   "capitals, full stops"
+  ],
+  [
+   "w1655",
+   "capitals, full stops"
+  ],
+  [
+   "w1660",
+   "capitals, full stops"
+  ],
+  [
+   "w1662",
+   "capitals, full stops"
+  ],
+  [
+   "w1663",
+   "capitals, full stops"
+  ],
+  [
+   "w1664",
+   "capitals, full stops"
+  ],
+  [
+   "w1667",
+   "capitals, full stops"
+  ],
+  [
+   "w1668",
+   "capitals, full stops"
+  ],
+  [
+   "w1670",
+   "capitals, full stops"
+  ],
+  [
+   "w1671",
+   "capitals, full stops"
+  ],
+  [
+   "w1672",
+   "capitals"
+  ],
+  [
+   "w1674",
+   "capitals, full stops"
+  ],
+  [
+   "w1678",
+   "capitals, full stops"
+  ],
+  [
+   "w1680",
+   "capitals, full stops"
+  ],
+  [
+   "w1685",
+   "capitals, full stops"
+  ],
+  [
+   "w1691",
+   "capitals, full stops"
+  ],
+  [
+   "w1698",
+   "capitals, full stops"
+  ],
+  [
+   "w1699",
+   "capitals, full stops"
+  ],
+  [
+   "w1701",
+   "capitals, full stops"
+  ],
+  [
+   "w1707",
+   "capitals, full stops"
+  ],
+  [
+   "w1709",
+   "capitals, full stops"
+  ],
+  [
+   "w1710",
+   "capitals, full stops"
+  ],
+  [
+   "w1712",
+   "capitals, full stops"
+  ],
+  [
+   "w1713",
+   "capitals, full stops"
+  ],
+  [
+   "w1714",
+   "capitals"
+  ],
+  [
+   "w1715",
+   "capitals"
+  ],
+  [
+   "w1716",
+   "capitals, full stops"
+  ],
+  [
+   "w1718",
+   "capitals, full stops"
+  ],
+  [
+   "w1722",
+   "capitals, full stops"
+  ],
+  [
+   "w1725",
+   "capitals"
+  ],
+  [
+   "w1726",
+   "capitals"
+  ],
+  [
+   "w1728",
+   "capitals"
+  ],
+  [
+   "w1730",
+   "capitals"
+  ],
+  [
+   "w1731",
+   "capitals, full stops"
+  ],
+  [
+   "w1734",
+   "capitals, full stops"
+  ],
+  [
+   "w1736",
+   "full stops"
+  ],
+  [
+   "w1737",
+   "capitals, full stops"
+  ],
+  [
+   "w1739",
+   "capitals, full stops"
+  ],
+  [
+   "w1740",
+   "capitals"
+  ],
+  [
+   "w1744",
+   "capitals, full stops"
+  ],
+  [
+   "w1746",
+   "full stops"
+  ],
+  [
+   "w1747",
+   "capitals, full stops"
+  ],
+  [
+   "w1749",
+   "capitals"
+  ],
+  [
+   "w1754",
+   "capitals, full stops"
+  ],
+  [
+   "w1756",
+   "capitals, full stops"
+  ],
+  [
+   "w1757",
+   "capitals"
+  ],
+  [
+   "w1758",
+   "full stops"
+  ],
+  [
+   "w1759",
+   "capitals, full stops"
+  ],
+  [
+   "w1760",
+   "capitals, full stops"
+  ],
+  [
+   "w1763",
+   "capitals, full stops"
+  ],
+  [
+   "w1764",
+   "capitals, full stops"
+  ],
+  [
+   "w1767",
+   "capitals, full stops"
+  ],
+  [
+   "w1771",
+   "capitals"
+  ],
+  [
+   "w1773",
+   "capitals, full stops"
+  ],
+  [
+   "w1781",
+   "capitals, full stops"
+  ],
+  [
+   "w1782",
+   "capitals, full stops"
+  ],
+  [
+   "w1783",
+   "capitals, full stops"
+  ],
+  [
+   "w1785",
+   "capitals, full stops"
+  ],
+  [
+   "w1788",
+   "capitals, full stops"
+  ],
+  [
+   "w1789",
+   "capitals, full stops"
+  ],
+  [
+   "w1791",
+   "capitals, full stops"
+  ],
+  [
+   "w1792",
+   "capitals"
+  ],
+  [
+   "w1796",
+   "capitals, full stops"
+  ],
+  [
+   "w1798",
+   "capitals, full stops"
+  ],
+  [
+   "w1804",
+   "capitals, full stops"
+  ],
+  [
+   "w1807",
+   "full stops"
+  ],
+  [
+   "w1808",
+   "capitals"
+  ],
+  [
+   "w1812",
+   "capitals"
+  ],
+  [
+   "w1813",
+   "capitals, full stops"
+  ],
+  [
+   "w1816",
+   "capitals, full stops"
+  ],
+  [
+   "w1817",
+   "capitals"
+  ],
+  [
+   "w1818",
+   "full stops"
+  ],
+  [
+   "w1819",
+   "capitals, full stops"
+  ],
+  [
+   "w1820",
+   "capitals, full stops"
+  ],
+  [
+   "w1830",
+   "capitals, full stops"
+  ],
+  [
+   "w1831",
+   "capitals, full stops"
+  ],
+  [
+   "w1833",
+   "capitals, full stops"
+  ],
+  [
+   "w1834",
+   "capitals, full stops"
+  ],
+  [
+   "w1835",
+   "capitals, full stops"
+  ],
+  [
+   "w1838",
+   "capitals"
+  ],
+  [
+   "w1840",
+   "capitals, full stops"
+  ],
+  [
+   "w1841",
+   "capitals, full stops"
+  ],
+  [
+   "w1842",
+   "capitals, full stops"
+  ],
+  [
+   "w1844",
+   "capitals, full stops"
+  ],
+  [
+   "w1845",
+   "capitals, full stops"
+  ],
+  [
+   "w1846",
+   "capitals, full stops"
+  ],
+  [
+   "w1847",
+   "capitals, full stops"
+  ],
+  [
+   "w1848",
+   "capitals, full stops"
+  ],
+  [
+   "w1851",
+   "capitals"
+  ],
+  [
+   "w1854",
+   "capitals, full stops"
+  ],
+  [
+   "w1855",
+   "capitals, full stops"
+  ],
+  [
+   "w1856",
+   "capitals, full stops"
+  ],
+  [
+   "w1857",
+   "capitals, full stops"
+  ],
+  [
+   "w1859",
+   "capitals, full stops"
+  ],
+  [
+   "w1863",
+   "capitals, full stops"
+  ],
+  [
+   "w1864",
+   "capitals, full stops"
+  ],
+  [
+   "w1869",
+   "capitals, full stops"
+  ],
+  [
+   "w1871",
+   "capitals, full stops"
+  ],
+  [
+   "w1874",
+   "capitals, full stops"
+  ],
+  [
+   "w1876",
+   "capitals, full stops"
+  ],
+  [
+   "w1879",
+   "capitals, full stops"
+  ],
+  [
+   "w1880",
+   "capitals"
+  ],
+  [
+   "w1882",
+   "capitals, full stops"
+  ],
+  [
+   "w1887",
+   "capitals, full stops"
+  ],
+  [
+   "w1893",
+   "capitals, full stops"
+  ],
+  [
+   "w1894",
+   "capitals, full stops"
+  ],
+  [
+   "w1902",
+   "full stops"
+  ],
+  [
+   "w1904",
+   "capitals, full stops"
+  ],
+  [
+   "w1907",
+   "capitals, full stops"
+  ],
+  [
+   "w1909",
+   "capitals, full stops"
+  ],
+  [
+   "w1911",
+   "capitals, full stops"
+  ],
+  [
+   "w1912",
+   "capitals"
+  ],
+  [
+   "w1913",
+   "capitals, full stops"
+  ],
+  [
+   "w1918",
+   "capitals, full stops"
+  ],
+  [
+   "w1919",
+   "capitals, full stops"
+  ],
+  [
+   "w1920",
+   "capitals, full stops"
+  ],
+  [
+   "w1921",
+   "capitals, full stops"
+  ],
+  [
+   "w1922",
+   "capitals, full stops"
+  ],
+  [
+   "w1923",
+   "capitals, full stops"
+  ],
+  [
+   "w1924",
+   "capitals, full stops"
+  ],
+  [
+   "w1925",
+   "capitals, full stops"
+  ],
+  [
+   "w1927",
+   "capitals, full stops"
+  ],
+  [
+   "w1930",
+   "capitals, full stops"
+  ],
+  [
+   "w1938",
+   "capitals, full stops"
+  ],
+  [
+   "w1940",
+   "capitals, full stops"
+  ],
+  [
+   "w1943",
+   "capitals, full stops"
+  ],
+  [
+   "w1944",
+   "capitals, full stops"
+  ],
+  [
+   "w1945",
+   "full stops"
+  ],
+  [
+   "w1949",
+   "capitals, full stops"
+  ],
+  [
+   "w1953",
+   "capitals, full stops"
+  ],
+  [
+   "w1955",
+   "capitals, full stops"
+  ],
+  [
+   "w1956",
+   "capitals, full stops"
+  ],
+  [
+   "w1957",
+   "capitals, full stops"
+  ],
+  [
+   "w1958",
+   "capitals, full stops"
+  ],
+  [
+   "w1961",
+   "capitals, full stops"
+  ],
+  [
+   "w1962",
+   "capitals, full stops"
+  ],
+  [
+   "w1963",
+   "capitals"
+  ],
+  [
+   "w1964",
+   "capitals, full stops"
+  ],
+  [
+   "w1966",
+   "capitals, full stops"
+  ],
+  [
+   "w1967",
+   "capitals, full stops"
+  ],
+  [
+   "w1968",
+   "capitals, full stops"
+  ],
+  [
+   "w1972",
+   "capitals, full stops"
+  ],
+  [
+   "w1975",
+   "capitals, full stops"
+  ],
+  [
+   "w1976",
+   "full stops"
+  ],
+  [
+   "w1978",
+   "capitals, full stops"
+  ],
+  [
+   "w1981",
+   "capitals, full stops"
+  ],
+  [
+   "w1983",
+   "capitals, full stops"
+  ],
+  [
+   "w1988",
+   "capitals, full stops"
+  ],
+  [
+   "w1989",
+   "capitals, full stops"
+  ],
+  [
+   "w1990",
+   "full stops"
+  ],
+  [
+   "w1994",
+   "full stops"
+  ],
+  [
+   "w1995",
+   "capitals, full stops"
+  ],
+  [
+   "w1996",
+   "capitals, full stops"
+  ],
+  [
+   "w1997",
+   "capitals, full stops"
+  ],
+  [
+   "w1998",
+   "capitals, full stops"
+  ],
+  [
+   "w2000",
+   "capitals, full stops"
+  ],
+  [
+   "w2001",
+   "capitals, full stops"
+  ],
+  [
+   "w2006",
+   "capitals, full stops"
+  ],
+  [
+   "w2007",
+   "capitals, full stops"
+  ],
+  [
+   "w2011",
+   "capitals, full stops"
+  ],
+  [
+   "w2012",
+   "capitals, full stops"
+  ],
+  [
+   "w2016",
+   "capitals"
+  ],
+  [
+   "w2017",
+   "capitals, full stops"
+  ],
+  [
+   "w2018",
+   "capitals, full stops"
+  ],
+  [
+   "w2020",
+   "capitals, full stops"
+  ],
+  [
+   "w2022",
+   "capitals, full stops"
+  ],
+  [
+   "w2023",
+   "capitals, full stops"
+  ],
+  [
+   "w2024",
+   "capitals, full stops"
+  ],
+  [
+   "w2025",
+   "capitals, full stops"
+  ],
+  [
+   "w2029",
+   "capitals, full stops"
+  ],
+  [
+   "w2030",
+   "capitals, full stops"
+  ],
+  [
+   "w2032",
+   "capitals, full stops"
+  ],
+  [
+   "w2033",
+   "capitals, full stops"
+  ],
+  [
+   "w2036",
+   "capitals, full stops"
+  ],
+  [
+   "w2038",
+   "capitals, full stops"
+  ],
+  [
+   "w2039",
+   "capitals, full stops"
+  ],
+  [
+   "w2041",
+   "capitals, full stops"
+  ],
+  [
+   "w2042",
+   "capitals, full stops"
+  ],
+  [
+   "w2043",
+   "capitals, full stops"
+  ],
+  [
+   "w2045",
+   "capitals, full stops"
+  ],
+  [
+   "w2047",
+   "capitals, full stops"
+  ],
+  [
+   "w2050",
+   "capitals"
+  ],
+  [
+   "w2054",
+   "capitals, full stops"
+  ],
+  [
+   "w2055",
+   "capitals"
+  ],
+  [
+   "w2057",
+   "capitals"
+  ],
+  [
+   "w2059",
+   "capitals, full stops"
+  ],
+  [
+   "w2062",
+   "capitals, full stops"
+  ],
+  [
+   "w2066",
+   "capitals, full stops"
+  ],
+  [
+   "w2071",
+   "capitals, full stops"
+  ],
+  [
+   "w2075",
+   "capitals, full stops"
+  ],
+  [
+   "w2079",
+   "capitals, full stops"
+  ],
+  [
+   "w2080",
+   "capitals, full stops"
+  ],
+  [
+   "w2081",
+   "capitals, full stops"
+  ],
+  [
+   "w2085",
+   "capitals, full stops"
+  ],
+  [
+   "w2088",
+   "capitals, full stops"
+  ],
+  [
+   "w2089",
+   "capitals, full stops"
+  ],
+  [
+   "w2090",
+   "capitals, full stops"
+  ],
+  [
+   "w2094",
+   "capitals, full stops"
+  ],
+  [
+   "w2096",
+   "capitals, full stops"
+  ],
+  [
+   "w2099",
+   "capitals, full stops"
+  ],
+  [
+   "w2100",
+   "capitals, full stops"
+  ],
+  [
+   "w2102",
+   "capitals, full stops"
+  ],
+  [
+   "w2103",
+   "capitals, full stops"
+  ],
+  [
+   "w2105",
+   "capitals, full stops"
+  ],
+  [
+   "w2106",
+   "capitals, full stops"
+  ],
+  [
+   "w2109",
+   "capitals"
+  ],
+  [
+   "w2115",
+   "capitals, full stops"
+  ],
+  [
+   "w2116",
+   "capitals, full stops"
+  ],
+  [
+   "w2118",
+   "capitals, full stops"
+  ],
+  [
+   "w2123",
+   "capitals"
+  ],
+  [
+   "w2127",
+   "capitals, full stops"
+  ],
+  [
+   "w2128",
+   "capitals, full stops"
+  ],
+  [
+   "w2129",
+   "capitals, full stops"
+  ],
+  [
+   "w2130",
+   "capitals, full stops"
+  ],
+  [
+   "w2136",
+   "capitals, full stops"
+  ],
+  [
+   "w2139",
+   "capitals, full stops"
+  ],
+  [
+   "w2140",
+   "full stops"
+  ],
+  [
+   "w2141",
+   "capitals"
+  ],
+  [
+   "w2145",
+   "capitals"
+  ],
+  [
+   "w2146",
+   "capitals, full stops"
+  ],
+  [
+   "w2147",
+   "capitals, full stops"
+  ],
+  [
+   "w2148",
+   "capitals, full stops"
+  ],
+  [
+   "w2151",
+   "capitals, full stops"
+  ],
+  [
+   "w2154",
+   "capitals, full stops"
+  ],
+  [
+   "w2156",
+   "capitals, full stops"
+  ],
+  [
+   "w2157",
+   "capitals, full stops"
+  ],
+  [
+   "w2163",
+   "capitals"
+  ],
+  [
+   "w2167",
+   "capitals, full stops"
+  ],
+  [
+   "w2168",
+   "capitals, full stops"
+  ],
+  [
+   "w2172",
+   "capitals"
+  ],
+  [
+   "w2173",
+   "capitals, full stops"
+  ],
+  [
+   "w2177",
+   "capitals"
+  ],
+  [
+   "w2182",
+   "capitals, full stops"
+  ],
+  [
+   "w2183",
+   "full stops"
+  ],
+  [
+   "w2185",
+   "capitals"
+  ],
+  [
+   "w2187",
+   "capitals, full stops"
+  ],
+  [
+   "w2193",
+   "capitals, full stops"
+  ],
+  [
+   "w2195",
+   "capitals, full stops"
+  ],
+  [
+   "w2198",
+   "capitals"
+  ],
+  [
+   "w2199",
+   "capitals, full stops"
+  ],
+  [
+   "w2203",
+   "capitals, full stops"
+  ],
+  [
+   "w2205",
+   "capitals, full stops"
+  ],
+  [
+   "w2207",
+   "capitals, full stops"
+  ],
+  [
+   "w2210",
+   "capitals, full stops"
+  ],
+  [
+   "w2212",
+   "capitals, full stops"
+  ],
+  [
+   "w2221",
+   "capitals, full stops"
+  ],
+  [
+   "w2225",
+   "capitals, full stops"
+  ],
+  [
+   "w2232",
+   "capitals, full stops"
+  ],
+  [
+   "w2233",
+   "capitals, full stops"
+  ],
+  [
+   "w2234",
+   "capitals, full stops"
+  ],
+  [
+   "w2235",
+   "capitals, full stops"
+  ],
+  [
+   "w2238",
+   "capitals, full stops"
+  ],
+  [
+   "w2242",
+   "capitals, full stops"
+  ],
+  [
+   "w2243",
+   "capitals, full stops"
+  ],
+  [
+   "w2248",
+   "capitals, full stops"
+  ],
+  [
+   "w2249",
+   "capitals, full stops"
+  ],
+  [
+   "w2250",
+   "capitals, full stops"
+  ],
+  [
+   "w2252",
+   "capitals, full stops"
+  ],
+  [
+   "w2253",
+   "capitals"
+  ],
+  [
+   "w2255",
+   "capitals, full stops"
+  ],
+  [
+   "w2258",
+   "capitals, full stops"
+  ],
+  [
+   "w2267",
+   "capitals, full stops"
+  ],
+  [
+   "w2270",
+   "full stops"
+  ],
+  [
+   "w2273",
+   "capitals, full stops"
+  ],
+  [
+   "w2274",
+   "capitals"
+  ],
+  [
+   "w2278",
+   "capitals, full stops"
+  ],
+  [
+   "w2281",
+   "capitals, full stops"
+  ],
+  [
+   "w2283",
+   "capitals, full stops"
+  ],
+  [
+   "w2285",
+   "capitals, full stops"
+  ],
+  [
+   "w2290",
+   "capitals, full stops"
+  ],
+  [
+   "w2294",
+   "capitals"
+  ],
+  [
+   "w2296",
+   "capitals, full stops"
+  ],
+  [
+   "w2297",
+   "capitals, full stops"
+  ],
+  [
+   "w2300",
+   "capitals, full stops"
+  ],
+  [
+   "w2302",
+   "capitals, full stops"
+  ],
+  [
+   "w2303",
+   "capitals"
+  ],
+  [
+   "w2307",
+   "capitals, full stops"
+  ],
+  [
+   "w2310",
+   "capitals, full stops"
+  ],
+  [
+   "w2311",
+   "capitals, full stops"
+  ],
+  [
+   "w2314",
+   "capitals, full stops"
+  ],
+  [
+   "w2317",
+   "capitals, full stops"
+  ],
+  [
+   "w2318",
+   "capitals, full stops"
+  ],
+  [
+   "w2320",
+   "full stops"
+  ],
+  [
+   "w2321",
+   "capitals, full stops"
+  ],
+  [
+   "w2324",
+   "capitals, full stops"
+  ],
+  [
+   "w2325",
+   "capitals, full stops"
+  ],
+  [
+   "w2330",
+   "capitals, full stops"
+  ],
+  [
+   "w2337",
+   "capitals, full stops"
+  ],
+  [
+   "w2338",
+   "capitals, full stops"
+  ],
+  [
+   "w2344",
+   "capitals, full stops"
+  ],
+  [
+   "w2345",
+   "capitals"
+  ],
+  [
+   "w2346",
+   "capitals"
+  ],
+  [
+   "w2347",
+   "capitals, full stops"
+  ],
+  [
+   "w2348",
+   "capitals, full stops"
+  ],
+  [
+   "w2350",
+   "capitals, full stops"
+  ],
+  [
+   "w2351",
+   "capitals, full stops"
+  ],
+  [
+   "w2352",
+   "capitals, full stops"
+  ],
+  [
+   "w2353",
+   "capitals, full stops"
+  ],
+  [
+   "w2354",
+   "capitals, full stops"
+  ],
+  [
+   "w2355",
+   "full stops"
+  ],
+  [
+   "w2356",
+   "capitals, full stops"
+  ],
+  [
+   "w2357",
+   "capitals, full stops"
+  ],
+  [
+   "w2358",
+   "capitals, full stops"
+  ],
+  [
+   "w2359",
+   "capitals, full stops"
+  ],
+  [
+   "w2366",
+   "capitals, full stops"
+  ],
+  [
+   "w2367",
+   "capitals, full stops"
+  ],
+  [
+   "w2369",
+   "capitals, full stops"
+  ],
+  [
+   "w2375",
+   "capitals, full stops"
+  ],
+  [
+   "w2378",
+   "capitals, full stops"
+  ],
+  [
+   "w2381",
+   "capitals, full stops"
+  ],
+  [
+   "w2382",
+   "capitals, full stops"
+  ],
+  [
+   "w2388",
+   "capitals, full stops"
+  ],
+  [
+   "w2389",
+   "capitals, full stops"
+  ],
+  [
+   "w2391",
+   "capitals, full stops"
+  ],
+  [
+   "w2393",
+   "capitals"
+  ],
+  [
+   "w2394",
+   "capitals, full stops"
+  ],
+  [
+   "w2395",
+   "capitals, full stops"
+  ],
+  [
+   "w2398",
+   "capitals"
+  ],
+  [
+   "w2400",
+   "capitals, full stops"
+  ],
+  [
+   "w2405",
+   "capitals"
+  ],
+  [
+   "w2407",
+   "capitals, full stops"
+  ],
+  [
+   "w2409",
+   "capitals, full stops"
+  ],
+  [
+   "w2411",
+   "capitals, full stops"
+  ],
+  [
+   "w2416",
+   "capitals, full stops"
+  ],
+  [
+   "w2419",
+   "capitals"
+  ],
+  [
+   "w2422",
+   "capitals"
+  ],
+  [
+   "w2423",
+   "full stops"
+  ],
+  [
+   "w2425",
+   "capitals, full stops"
+  ],
+  [
+   "w2426",
+   "capitals, full stops"
+  ],
+  [
+   "w2427",
+   "capitals, full stops"
+  ],
+  [
+   "w2429",
+   "capitals, full stops"
+  ],
+  [
+   "w2430",
+   "capitals"
+  ],
+  [
+   "w2433",
+   "capitals, full stops"
+  ],
+  [
+   "w2434",
+   "capitals"
+  ],
+  [
+   "w2437",
+   "capitals, full stops"
+  ],
+  [
+   "w2442",
+   "capitals, full stops"
+  ],
+  [
+   "w2443",
+   "capitals, full stops"
+  ],
+  [
+   "w2446",
+   "capitals, full stops"
+  ],
+  [
+   "w2447",
+   "capitals, full stops"
+  ],
+  [
+   "w2450",
+   "capitals, full stops"
+  ],
+  [
+   "w2453",
+   "capitals, full stops"
+  ],
+  [
+   "w2458",
+   "capitals, full stops"
+  ],
+  [
+   "w2462",
+   "capitals, full stops"
+  ],
+  [
+   "w2463",
+   "capitals"
+  ],
+  [
+   "w2464",
+   "capitals, full stops"
+  ],
+  [
+   "w2466",
+   "capitals, full stops"
+  ],
+  [
+   "w2467",
+   "capitals"
+  ],
+  [
+   "w2472",
+   "capitals, full stops"
+  ],
+  [
+   "w2475",
+   "capitals"
+  ],
+  [
+   "w2476",
+   "capitals, full stops"
+  ],
+  [
+   "w2480",
+   "capitals"
+  ],
+  [
+   "w2487",
+   "capitals"
+  ],
+  [
+   "w2488",
+   "capitals, full stops"
+  ],
+  [
+   "w2489",
+   "capitals, full stops"
+  ],
+  [
+   "w2490",
+   "capitals, full stops"
+  ],
+  [
+   "w2491",
+   "capitals, full stops"
+  ],
+  [
+   "w2495",
+   "capitals"
+  ],
+  [
+   "w2497",
+   "capitals, full stops"
+  ],
+  [
+   "w2498",
+   "capitals, full stops"
+  ],
+  [
+   "w2499",
+   "capitals, full stops"
+  ],
+  [
+   "w2501",
+   "capitals, full stops"
+  ],
+  [
+   "w2503",
+   "capitals, full stops"
+  ],
+  [
+   "w2505",
+   "capitals, full stops"
+  ],
+  [
+   "w2506",
+   "capitals, full stops"
+  ],
+  [
+   "w2508",
+   "capitals, full stops"
+  ],
+  [
+   "w2511",
+   "capitals, full stops"
+  ],
+  [
+   "w2512",
+   "capitals, full stops"
+  ],
+  [
+   "w2514",
+   "capitals, full stops"
+  ],
+  [
+   "w2515",
+   "capitals, full stops"
+  ],
+  [
+   "w2516",
+   "capitals, full stops"
+  ],
+  [
+   "w2517",
+   "capitals, full stops"
+  ],
+  [
+   "w2518",
+   "capitals, full stops"
+  ],
+  [
+   "w2519",
+   "capitals"
+  ],
+  [
+   "w2529",
+   "capitals, full stops"
+  ],
+  [
+   "w2540",
+   "capitals, full stops"
+  ],
+  [
+   "w2542",
+   "full stops"
+  ],
+  [
+   "w2547",
+   "capitals, full stops"
+  ],
+  [
+   "w2553",
+   "capitals, full stops"
+  ],
+  [
+   "w2559",
+   "capitals, full stops"
+  ],
+  [
+   "w2560",
+   "capitals"
+  ],
+  [
+   "w2561",
+   "capitals, full stops"
+  ],
+  [
+   "w2565",
+   "capitals, full stops"
+  ],
+  [
+   "w2566",
+   "capitals, full stops"
+  ],
+  [
+   "w2568",
+   "capitals"
+  ],
+  [
+   "w2570",
+   "capitals, full stops"
+  ],
+  [
+   "w2575",
+   "capitals"
+  ],
+  [
+   "w2578",
+   "capitals, full stops"
+  ],
+  [
+   "w2580",
+   "capitals, full stops"
+  ],
+  [
+   "w2582",
+   "capitals, full stops"
+  ],
+  [
+   "w2585",
+   "capitals, full stops"
+  ],
+  [
+   "w2590",
+   "capitals, full stops"
+  ],
+  [
+   "w2592",
+   "capitals, full stops"
+  ],
+  [
+   "w2593",
+   "capitals, full stops"
+  ],
+  [
+   "w2595",
+   "capitals"
+  ],
+  [
+   "w2596",
+   "capitals, full stops"
+  ],
+  [
+   "w2597",
+   "capitals, full stops"
+  ],
+  [
+   "w2598",
+   "capitals, full stops"
+  ],
+  [
+   "w2599",
+   "capitals, full stops"
+  ],
+  [
+   "w2601",
+   "capitals, full stops"
+  ],
+  [
+   "w2603",
+   "capitals, full stops"
+  ],
+  [
+   "w2611",
+   "capitals, full stops"
+  ],
+  [
+   "w2613",
+   "capitals, full stops"
+  ],
+  [
+   "w2616",
+   "capitals"
+  ],
+  [
+   "w2618",
+   "capitals, full stops"
+  ],
+  [
+   "w2621",
+   "capitals"
+  ],
+  [
+   "w2622",
+   "capitals"
+  ],
+  [
+   "w2623",
+   "capitals, full stops"
+  ],
+  [
+   "w2625",
+   "capitals, full stops"
+  ],
+  [
+   "w2627",
+   "capitals"
+  ],
+  [
+   "w2631",
+   "capitals, full stops"
+  ],
+  [
+   "w2633",
+   "capitals, full stops"
+  ],
+  [
+   "w2634",
+   "capitals, full stops"
+  ],
+  [
+   "w2635",
+   "capitals, full stops"
+  ],
+  [
+   "w2636",
+   "capitals"
+  ],
+  [
+   "w2638",
+   "capitals, full stops"
+  ],
+  [
+   "w2639",
+   "capitals, full stops"
+  ],
+  [
+   "w2640",
+   "capitals"
+  ],
+  [
+   "w2642",
+   "capitals, full stops"
+  ],
+  [
+   "w2644",
+   "capitals, full stops"
+  ],
+  [
+   "w2645",
+   "capitals, full stops"
+  ],
+  [
+   "w2646",
+   "capitals, full stops"
+  ],
+  [
+   "w2647",
+   "capitals"
+  ],
+  [
+   "w2648",
+   "capitals, full stops"
+  ],
+  [
+   "w2651",
+   "capitals, full stops"
+  ],
+  [
+   "w2656",
+   "full stops"
+  ],
+  [
+   "w2657",
+   "capitals, full stops"
+  ],
+  [
+   "w2658",
+   "capitals, full stops"
+  ],
+  [
+   "w2659",
+   "capitals, full stops"
+  ],
+  [
+   "w2662",
+   "capitals, full stops"
+  ],
+  [
+   "w2664",
+   "capitals"
+  ],
+  [
+   "w2665",
+   "capitals, full stops"
+  ],
+  [
+   "w2667",
+   "capitals, full stops"
+  ],
+  [
+   "w2670",
+   "capitals, full stops"
+  ],
+  [
+   "w2671",
+   "capitals, full stops"
+  ],
+  [
+   "w2672",
+   "capitals, full stops"
+  ],
+  [
+   "w2674",
+   "capitals, full stops"
+  ],
+  [
+   "w2675",
+   "full stops"
+  ],
+  [
+   "w2676",
+   "capitals, full stops"
+  ],
+  [
+   "w2678",
+   "capitals, full stops"
+  ],
+  [
+   "w2680",
+   "capitals, full stops"
+  ],
+  [
+   "w2683",
+   "capitals, full stops"
+  ],
+  [
+   "w2684",
+   "capitals"
+  ],
+  [
+   "w2687",
+   "capitals, full stops"
+  ],
+  [
+   "w2688",
+   "full stops"
+  ],
+  [
+   "w2690",
+   "capitals, full stops"
+  ],
+  [
+   "w2693",
+   "capitals, full stops"
+  ],
+  [
+   "w2695",
+   "capitals, full stops"
+  ],
+  [
+   "w2698",
+   "capitals, full stops"
+  ],
+  [
+   "w2703",
+   "capitals"
+  ],
+  [
+   "w2707",
+   "capitals"
+  ],
+  [
+   "w2709",
+   "capitals, full stops"
+  ],
+  [
+   "w2711",
+   "capitals, full stops"
+  ],
+  [
+   "w2712",
+   "capitals"
+  ],
+  [
+   "w2714",
+   "capitals"
+  ],
+  [
+   "w2716",
+   "capitals, full stops"
+  ],
+  [
+   "w2717",
+   "capitals, full stops"
+  ],
+  [
+   "w2720",
+   "capitals, full stops"
+  ],
+  [
+   "w2722",
+   "capitals, full stops"
+  ],
+  [
+   "w2723",
+   "capitals, full stops"
+  ],
+  [
+   "w2725",
+   "capitals"
+  ],
+  [
+   "w2726",
+   "capitals, full stops"
+  ],
+  [
+   "w2728",
+   "capitals, full stops"
+  ],
+  [
+   "w2729",
+   "capitals, full stops"
+  ],
+  [
+   "w2731",
+   "capitals, full stops"
+  ],
+  [
+   "w2734",
+   "capitals, full stops"
+  ],
+  [
+   "w2738",
+   "capitals, full stops"
+  ],
+  [
+   "w2740",
+   "capitals, full stops"
+  ],
+  [
+   "w2743",
+   "capitals, full stops"
+  ],
+  [
+   "w2746",
+   "capitals, full stops"
+  ],
+  [
+   "w2747",
+   "capitals, full stops"
+  ],
+  [
+   "w2749",
+   "capitals, full stops"
+  ],
+  [
+   "w2750",
+   "capitals, full stops"
+  ],
+  [
+   "w2751",
+   "capitals, full stops"
+  ],
+  [
+   "w2756",
+   "capitals, full stops"
+  ],
+  [
+   "w2758",
+   "capitals, full stops"
+  ],
+  [
+   "w2761",
+   "capitals"
+  ],
+  [
+   "w2763",
+   "full stops"
+  ],
+  [
+   "w2765",
+   "capitals, full stops"
+  ],
+  [
+   "w2766",
+   "capitals, full stops"
+  ],
+  [
+   "w2771",
+   "capitals, full stops"
+  ],
+  [
+   "w2772",
+   "capitals"
+  ],
+  [
+   "w2774",
+   "capitals, full stops"
+  ],
+  [
+   "w2778",
+   "capitals"
+  ],
+  [
+   "w2784",
+   "capitals, full stops"
+  ],
+  [
+   "w2786",
+   "capitals, full stops"
+  ],
+  [
+   "w2789",
+   "capitals, full stops"
+  ],
+  [
+   "w2793",
+   "capitals, full stops"
+  ],
+  [
+   "w2794",
+   "capitals, full stops"
+  ],
+  [
+   "w2796",
+   "capitals, full stops"
+  ],
+  [
+   "w2798",
+   "capitals, full stops"
+  ],
+  [
+   "w2807",
+   "capitals"
+  ],
+  [
+   "w2808",
+   "capitals, full stops"
+  ],
+  [
+   "w2810",
+   "capitals, full stops"
+  ],
+  [
+   "w2811",
+   "capitals, full stops"
+  ],
+  [
+   "w2816",
+   "capitals, full stops"
+  ],
+  [
+   "w2817",
+   "capitals, full stops"
+  ],
+  [
+   "w2818",
+   "capitals, full stops"
+  ],
+  [
+   "w2819",
+   "capitals, full stops"
+  ],
+  [
+   "w2822",
+   "capitals, full stops"
+  ],
+  [
+   "w2824",
+   "capitals, full stops"
+  ],
+  [
+   "w2825",
+   "capitals, full stops"
+  ],
+  [
+   "w2826",
+   "capitals, full stops"
+  ],
+  [
+   "w2829",
+   "capitals, full stops"
+  ],
+  [
+   "w2832",
+   "capitals, full stops"
+  ],
+  [
+   "w2833",
+   "capitals"
+  ],
+  [
+   "w2837",
+   "capitals, full stops"
+  ],
+  [
+   "w2839",
+   "capitals"
+  ],
+  [
+   "w2841",
+   "capitals, full stops"
+  ],
+  [
+   "w2848",
+   "capitals, full stops"
+  ],
+  [
+   "w2850",
+   "capitals, full stops"
+  ],
+  [
+   "w2853",
+   "capitals, full stops"
+  ],
+  [
+   "w2854",
+   "capitals, full stops"
+  ],
+  [
+   "w2855",
+   "capitals"
+  ],
+  [
+   "w2856",
+   "capitals"
+  ],
+  [
+   "w2857",
+   "capitals"
+  ],
+  [
+   "w2859",
+   "capitals, full stops"
+  ],
+  [
+   "w2862",
+   "capitals, full stops"
+  ],
+  [
+   "w2863",
+   "capitals, full stops"
+  ],
+  [
+   "w2865",
+   "capitals, full stops"
+  ],
+  [
+   "w2866",
+   "capitals"
+  ],
+  [
+   "w2867",
+   "capitals, full stops"
+  ],
+  [
+   "w2868",
+   "capitals, full stops"
+  ],
+  [
+   "w2869",
+   "capitals, full stops"
+  ],
+  [
+   "w2870",
+   "capitals, full stops"
+  ],
+  [
+   "w2872",
+   "capitals, full stops"
+  ],
+  [
+   "w2874",
+   "capitals, full stops"
+  ],
+  [
+   "w2876",
+   "capitals, full stops"
+  ],
+  [
+   "w2879",
+   "capitals, full stops"
+  ],
+  [
+   "w2882",
+   "capitals, full stops"
+  ],
+  [
+   "w2883",
+   "capitals, full stops"
+  ],
+  [
+   "w2885",
+   "capitals"
+  ],
+  [
+   "w2886",
+   "capitals"
+  ],
+  [
+   "w2888",
+   "capitals, full stops"
+  ],
+  [
+   "w2889",
+   "capitals, full stops"
+  ],
+  [
+   "w2890",
+   "capitals, full stops"
+  ],
+  [
+   "w2894",
+   "capitals, full stops"
+  ],
+  [
+   "w2895",
+   "capitals, full stops"
+  ],
+  [
+   "w2897",
+   "capitals, full stops"
+  ],
+  [
+   "w2899",
+   "capitals, full stops"
+  ],
+  [
+   "w2901",
+   "capitals, full stops"
+  ],
+  [
+   "w2903",
+   "capitals"
+  ],
+  [
+   "w2904",
+   "capitals, full stops"
+  ],
+  [
+   "w2907",
+   "capitals, full stops"
+  ],
+  [
+   "w2910",
+   "capitals"
+  ],
+  [
+   "w2914",
+   "capitals"
+  ],
+  [
+   "w2915",
+   "capitals, full stops"
+  ],
+  [
+   "w2916",
+   "capitals"
+  ],
+  [
+   "w2920",
+   "capitals, full stops"
+  ],
+  [
+   "w2924",
+   "capitals, full stops"
+  ],
+  [
+   "w2926",
+   "capitals"
+  ],
+  [
+   "w2930",
+   "capitals, full stops"
+  ],
+  [
+   "w2931",
+   "capitals, full stops"
+  ],
+  [
+   "w2932",
+   "full stops"
+  ],
+  [
+   "w2933",
+   "capitals, full stops"
+  ],
+  [
+   "w2935",
+   "capitals, full stops"
+  ],
+  [
+   "w2936",
+   "capitals, full stops"
+  ],
+  [
+   "w2937",
+   "capitals, full stops"
+  ],
+  [
+   "w2939",
+   "capitals, full stops"
+  ],
+  [
+   "w2940",
+   "capitals, full stops"
+  ],
+  [
+   "w2944",
+   "capitals"
+  ],
+  [
+   "w2948",
+   "capitals, full stops"
+  ],
+  [
+   "w2951",
+   "capitals, full stops"
+  ],
+  [
+   "w2953",
+   "capitals, full stops"
+  ],
+  [
+   "w2959",
+   "capitals, full stops"
+  ],
+  [
+   "w2960",
+   "capitals, full stops"
+  ],
+  [
+   "w2962",
+   "capitals"
+  ],
+  [
+   "w2964",
+   "capitals"
+  ],
+  [
+   "w2966",
+   "capitals, full stops"
+  ],
+  [
+   "w2968",
+   "capitals, full stops"
+  ],
+  [
+   "w2971",
+   "capitals, full stops"
+  ],
+  [
+   "w2974",
+   "capitals, full stops"
+  ],
+  [
+   "w2976",
+   "capitals, full stops"
+  ],
+  [
+   "w2977",
+   "capitals, full stops"
+  ],
+  [
+   "w2981",
+   "capitals, full stops"
+  ],
+  [
+   "w2982",
+   "full stops"
+  ],
+  [
+   "w2983",
+   "capitals"
+  ],
+  [
+   "w2984",
+   "capitals, full stops"
+  ],
+  [
+   "w2985",
+   "capitals, full stops"
+  ],
+  [
+   "w2989",
+   "capitals"
+  ],
+  [
+   "w2990",
+   "capitals, full stops"
+  ],
+  [
+   "w2992",
+   "capitals, full stops"
+  ],
+  [
+   "w2994",
+   "capitals, full stops"
+  ],
+  [
+   "w2995",
+   "capitals, full stops"
+  ],
+  [
+   "w3002",
+   "capitals, full stops"
+  ],
+  [
+   "w3003",
+   "capitals, full stops"
+  ],
+  [
+   "w3004",
+   "capitals, full stops"
+  ],
+  [
+   "w3005",
+   "capitals, full stops"
+  ],
+  [
+   "w3006",
+   "capitals, full stops"
+  ],
+  [
+   "w3007",
+   "capitals"
+  ],
+  [
+   "w3012",
+   "capitals, full stops"
+  ],
+  [
+   "w3016",
+   "capitals, full stops"
+  ],
+  [
+   "w3017",
+   "capitals, full stops"
+  ],
+  [
+   "w3018",
+   "capitals, full stops"
+  ],
+  [
+   "w3025",
+   "capitals, full stops"
+  ],
+  [
+   "w3026",
+   "capitals, full stops"
+  ],
+  [
+   "w3030",
+   "capitals, full stops"
+  ],
+  [
+   "w3031",
+   "capitals, full stops"
+  ],
+  [
+   "w3033",
+   "capitals, full stops"
+  ],
+  [
+   "w3035",
+   "capitals, full stops"
+  ],
+  [
+   "w3036",
+   "capitals, full stops"
+  ],
+  [
+   "w3037",
+   "capitals"
+  ],
+  [
+   "w3043",
+   "capitals, full stops"
+  ],
+  [
+   "w3044",
+   "capitals, full stops"
+  ],
+  [
+   "w3047",
+   "capitals, full stops"
+  ],
+  [
+   "w3048",
+   "capitals, full stops"
+  ],
+  [
+   "w3050",
+   "capitals, full stops"
+  ],
+  [
+   "w3051",
+   "capitals, full stops"
+  ],
+  [
+   "w3053",
+   "capitals, full stops"
+  ],
+  [
+   "w3055",
+   "capitals, full stops"
+  ],
+  [
+   "w3057",
+   "capitals, full stops"
+  ],
+  [
+   "w3058",
+   "capitals, full stops"
+  ],
+  [
+   "w3059",
+   "capitals, full stops"
+  ],
+  [
+   "w3066",
+   "capitals"
+  ],
+  [
+   "w3069",
+   "capitals"
+  ],
+  [
+   "w3071",
+   "capitals, full stops"
+  ],
+  [
+   "w3072",
+   "capitals, full stops"
+  ],
+  [
+   "w3073",
+   "capitals"
+  ],
+  [
+   "w3074",
+   "capitals, full stops"
+  ],
+  [
+   "w3077",
+   "capitals, full stops"
+  ],
+  [
+   "w3079",
+   "capitals, full stops"
+  ],
+  [
+   "w3081",
+   "capitals, full stops"
+  ],
+  [
+   "w3082",
+   "capitals"
+  ],
+  [
+   "w3083",
+   "capitals, full stops"
+  ],
+  [
+   "w3088",
+   "capitals, full stops"
+  ],
+  [
+   "w3089",
+   "capitals, full stops"
+  ],
+  [
+   "w3092",
+   "capitals"
+  ],
+  [
+   "w3094",
+   "capitals, full stops"
+  ],
+  [
+   "w3095",
+   "capitals, full stops"
+  ],
+  [
+   "w3099",
+   "capitals, full stops"
+  ],
+  [
+   "w3100",
+   "capitals"
+  ],
+  [
+   "w3101",
+   "capitals, full stops"
+  ],
+  [
+   "w3103",
+   "capitals, full stops"
+  ],
+  [
+   "w3106",
+   "capitals, full stops"
+  ],
+  [
+   "w3108",
+   "capitals, full stops"
+  ],
+  [
+   "w3110",
+   "capitals"
+  ],
+  [
+   "w3111",
+   "capitals, full stops"
+  ],
+  [
+   "w3112",
+   "capitals, full stops"
+  ],
+  [
+   "w3113",
+   "capitals, full stops"
+  ],
+  [
+   "w3117",
+   "capitals, full stops"
+  ],
+  [
+   "w3120",
+   "capitals, full stops"
+  ],
+  [
+   "w3121",
+   "capitals, full stops"
+  ],
+  [
+   "w3125",
+   "capitals, full stops"
+  ],
+  [
+   "w3126",
+   "capitals, full stops"
+  ],
+  [
+   "w3133",
+   "capitals, full stops"
+  ],
+  [
+   "w3137",
+   "capitals, full stops"
+  ],
+  [
+   "w3143",
+   "capitals, full stops"
+  ],
+  [
+   "w3144",
+   "capitals"
+  ],
+  [
+   "w3147",
+   "capitals, full stops"
+  ],
+  [
+   "w3149",
+   "capitals, full stops"
+  ],
+  [
+   "w3152",
+   "capitals, full stops"
+  ],
+  [
+   "w3155",
+   "capitals, full stops"
+  ],
+  [
+   "w3162",
+   "capitals, full stops"
+  ],
+  [
+   "w3163",
+   "capitals, full stops"
+  ],
+  [
+   "w3166",
+   "capitals, full stops"
+  ],
+  [
+   "w3170",
+   "capitals, full stops"
+  ],
+  [
+   "w3178",
+   "capitals, full stops"
+  ],
+  [
+   "w3180",
+   "capitals"
+  ],
+  [
+   "w3183",
+   "full stops"
+  ],
+  [
+   "w3184",
+   "capitals, full stops"
+  ],
+  [
+   "w3187",
+   "capitals, full stops"
+  ],
+  [
+   "w3188",
+   "capitals"
+  ],
+  [
+   "w3190",
+   "capitals"
+  ],
+  [
+   "w3191",
+   "capitals, full stops"
+  ],
+  [
+   "w3194",
+   "capitals, full stops"
+  ],
+  [
+   "w3195",
+   "capitals, full stops"
+  ],
+  [
+   "w3198",
+   "capitals, full stops"
+  ],
+  [
+   "w3200",
+   "capitals, full stops"
+  ],
+  [
+   "w3205",
+   "capitals, full stops"
+  ],
+  [
+   "w3209",
+   "capitals"
+  ],
+  [
+   "w3210",
+   "capitals, full stops"
+  ],
+  [
+   "w3214",
+   "capitals, full stops"
+  ],
+  [
+   "w3216",
+   "capitals"
+  ],
+  [
+   "w3217",
+   "capitals"
+  ],
+  [
+   "w3218",
+   "capitals"
+  ],
+  [
+   "w3219",
+   "capitals, full stops"
+  ],
+  [
+   "w3221",
+   "capitals, full stops"
+  ],
+  [
+   "w3222",
+   "capitals, full stops"
+  ],
+  [
+   "w3224",
+   "capitals, full stops"
+  ],
+  [
+   "w3225",
+   "capitals, full stops"
+  ],
+  [
+   "w3228",
+   "capitals, full stops"
+  ],
+  [
+   "w3229",
+   "capitals, full stops"
+  ],
+  [
+   "w3231",
+   "capitals, full stops"
+  ],
+  [
+   "w3232",
+   "capitals"
+  ],
+  [
+   "w3233",
+   "capitals"
+  ],
+  [
+   "w3235",
+   "capitals"
+  ],
+  [
+   "w3236",
+   "capitals"
+  ],
+  [
+   "w3239",
+   "capitals"
+  ],
+  [
+   "w3241",
+   "capitals, full stops"
+  ],
+  [
+   "w3242",
+   "capitals, full stops"
+  ],
+  [
+   "w3243",
+   "capitals, full stops"
+  ],
+  [
+   "w3244",
+   "capitals, full stops"
+  ],
+  [
+   "w3245",
+   "capitals, full stops"
+  ],
+  [
+   "w3249",
+   "capitals, full stops"
+  ],
+  [
+   "w3251",
+   "capitals, full stops"
+  ],
+  [
+   "w3252",
+   "capitals, full stops"
+  ],
+  [
+   "w3254",
+   "capitals, full stops"
+  ],
+  [
+   "w3256",
+   "capitals, full stops"
+  ],
+  [
+   "w3258",
+   "capitals"
+  ],
+  [
+   "w3259",
+   "capitals, full stops"
+  ],
+  [
+   "w3260",
+   "capitals, full stops"
+  ],
+  [
+   "w3262",
+   "capitals, full stops"
+  ],
+  [
+   "w3272",
+   "capitals, full stops"
+  ],
+  [
+   "w3274",
+   "capitals, full stops"
+  ],
+  [
+   "w3285",
+   "capitals, full stops"
+  ],
+  [
+   "w3286",
+   "capitals, full stops"
+  ],
+  [
+   "w3289",
+   "capitals, full stops"
+  ],
+  [
+   "w3291",
+   "capitals, full stops"
+  ],
+  [
+   "w3292",
+   "capitals, full stops"
+  ],
+  [
+   "w3293",
+   "capitals, full stops"
+  ],
+  [
+   "w3296",
+   "capitals, full stops"
+  ],
+  [
+   "w3299",
+   "capitals, full stops"
+  ],
+  [
+   "w3301",
+   "capitals, full stops"
+  ],
+  [
+   "w3306",
+   "capitals, full stops"
+  ],
+  [
+   "w3308",
+   "capitals, full stops"
+  ],
+  [
+   "w3309",
+   "capitals, full stops"
+  ],
+  [
+   "w3313",
+   "capitals, full stops"
+  ],
+  [
+   "w3315",
+   "capitals, full stops"
+  ],
+  [
+   "w3316",
+   "capitals, full stops"
+  ],
+  [
+   "w3317",
+   "capitals"
+  ],
+  [
+   "w3322",
+   "capitals, full stops"
+  ],
+  [
+   "w3326",
+   "capitals, full stops"
+  ],
+  [
+   "w3327",
+   "capitals, full stops"
+  ],
+  [
+   "w3328",
+   "capitals, full stops"
+  ],
+  [
+   "w3329",
+   "capitals"
+  ],
+  [
+   "w3331",
+   "capitals, full stops"
+  ],
+  [
+   "w3334",
+   "full stops"
+  ],
+  [
+   "w3335",
+   "capitals, full stops"
+  ],
+  [
+   "w3337",
+   "capitals, full stops"
+  ],
+  [
+   "w3339",
+   "capitals"
+  ],
+  [
+   "w3342",
+   "capitals"
+  ],
+  [
+   "w3344",
+   "capitals, full stops"
+  ],
+  [
+   "w3346",
+   "capitals, full stops"
+  ],
+  [
+   "w3350",
+   "capitals, full stops"
+  ],
+  [
+   "w3352",
+   "capitals"
+  ],
+  [
+   "w3353",
+   "capitals, full stops"
+  ],
+  [
+   "w3357",
+   "capitals, full stops"
+  ],
+  [
+   "w3360",
+   "capitals, full stops"
+  ],
+  [
+   "w3364",
+   "capitals, full stops"
+  ],
+  [
+   "w3365",
+   "capitals"
+  ],
+  [
+   "w3366",
+   "capitals, full stops"
+  ],
+  [
+   "w3367",
+   "capitals, full stops"
+  ],
+  [
+   "w3368",
+   "capitals, full stops"
+  ],
+  [
+   "w3372",
+   "capitals, full stops"
+  ],
+  [
+   "w3374",
+   "capitals, full stops"
+  ],
+  [
+   "w3375",
+   "capitals"
+  ],
+  [
+   "w3381",
+   "capitals"
+  ],
+  [
+   "w3382",
+   "capitals, full stops"
+  ],
+  [
+   "w3384",
+   "capitals, full stops"
+  ],
+  [
+   "w3387",
+   "capitals, full stops"
+  ],
+  [
+   "w3390",
+   "capitals, full stops"
+  ],
+  [
+   "w3391",
+   "capitals, full stops"
+  ],
+  [
+   "w3392",
+   "capitals, full stops"
+  ],
+  [
+   "w3393",
+   "capitals"
+  ],
+  [
+   "w3395",
+   "capitals, full stops"
+  ],
+  [
+   "w3398",
+   "capitals, full stops"
+  ],
+  [
+   "w3470",
+   "capitals"
+  ],
+  [
+   "w3845",
+   "capitals, full stops"
+  ],
+  [
+   "w3846",
+   "capitals, full stops"
+  ],
+  [
+   "w3848",
+   "capitals, full stops"
+  ],
+  [
+   "w3849",
+   "full stops"
+  ],
+  [
+   "w3850",
+   "capitals, full stops"
+  ],
+  [
+   "w3852",
+   "capitals, full stops"
+  ],
+  [
+   "w3854",
+   "full stops"
+  ],
+  [
+   "w3855",
+   "full stops"
+  ],
+  [
+   "w3857",
+   "capitals, full stops"
+  ],
+  [
+   "w3858",
+   "capitals, full stops"
+  ],
+  [
+   "w3859",
+   "capitals, full stops"
+  ],
+  [
+   "w3860",
+   "capitals, full stops"
+  ],
+  [
+   "w3862",
+   "capitals, full stops"
+  ],
+  [
+   "w3865",
+   "capitals, full stops"
+  ],
+  [
+   "w3868",
+   "capitals, full stops"
+  ],
+  [
+   "w3870",
+   "capitals"
+  ],
+  [
+   "w3879",
+   "capitals, full stops"
+  ],
+  [
+   "w3880",
+   "capitals, full stops"
+  ],
+  [
+   "w3885",
+   "capitals, full stops"
+  ],
+  [
+   "w3889",
+   "capitals, full stops"
+  ],
+  [
+   "w3895",
+   "capitals, full stops"
+  ],
+  [
+   "w3899",
+   "capitals, full stops"
+  ],
+  [
+   "w3903",
+   "capitals, full stops"
+  ],
+  [
+   "w3910",
+   "capitals, full stops"
+  ],
+  [
+   "w3925",
+   "capitals, full stops"
+  ],
+  [
+   "w3927",
+   "full stops"
+  ],
+  [
+   "w3929",
+   "capitals, full stops"
+  ],
+  [
+   "w3930",
+   "capitals, full stops"
+  ],
+  [
+   "w3932",
+   "capitals, full stops"
+  ],
+  [
+   "w3936",
+   "capitals, full stops"
+  ],
+  [
+   "w3938",
+   "capitals, full stops"
+  ],
+  [
+   "w3954",
+   "capitals"
+  ],
+  [
+   "w3967",
+   "capitals"
+  ],
+  [
+   "w4015",
+   "capitals"
+  ],
+  [
+   "w4226",
+   "capitals"
+  ],
+  [
+   "w4310",
+   "capitals"
+  ],
+  [
+   "w4435",
+   "capitals"
+  ],
+  [
+   "w4461",
+   "capitals"
+  ],
+  [
+   "w4683",
+   "capitals"
+  ],
+  [
+   "w4692",
+   "capitals"
+  ],
+  [
+   "w4884",
+   "capitals"
+  ],
+  [
+   "w4996",
+   "capitals"
+  ],
+  [
+   "w5049",
+   "capitals"
+  ],
+  [
+   "w5067",
+   "capitals"
+  ],
+  [
+   "w5126",
+   "capitals"
+  ],
+  [
+   "w5132",
+   "capitals"
+  ],
+  [
+   "w5377",
+   "capitals"
+  ],
+  [
+   "w5426",
+   "capitals"
+  ],
+  [
+   "w5455",
+   "full stop"
+  ],
+  [
+   "w5458",
+   "full stop"
+  ],
+  [
+   "w5460",
+   "full stop"
+  ],
+  [
+   "w5462",
+   "full stop"
+  ],
+  [
+   "w5463",
+   "full stop"
+  ],
+  [
+   "w5464",
+   "full stop"
+  ],
+  [
+   "w5465",
+   "full stop"
+  ],
+  [
+   "w5471",
+   "full stop"
+  ],
+  [
+   "w5477",
+   "full stop"
+  ],
+  [
+   "w5479",
+   "full stop"
+  ],
+  [
+   "w5480",
+   "full stop"
+  ],
+  [
+   "w5484",
+   "full stop"
+  ],
+  [
+   "w5492",
+   "full stop"
+  ],
+  [
+   "w5494",
+   "full stop"
+  ],
+  [
+   "w5496",
+   "full stop"
+  ],
+  [
+   "w5497",
+   "full stop"
+  ],
+  [
+   "w5498",
+   "full stop"
+  ],
+  [
+   "w5499",
+   "full stop"
+  ],
+  [
+   "w5501",
+   "full stop"
+  ],
+  [
+   "w5503",
+   "full stop"
+  ],
+  [
+   "w5504",
+   "full stop"
+  ],
+  [
+   "w5508",
+   "full stop"
+  ],
+  [
+   "w5513",
+   "full stop"
+  ],
+  [
+   "w5514",
+   "full stop"
+  ],
+  [
+   "w5515",
+   "full stop"
+  ],
+  [
+   "w5517",
+   "full stop"
+  ],
+  [
+   "w5518",
+   "full stop"
+  ],
+  [
+   "w5519",
+   "full stop"
+  ],
+  [
+   "w5521",
+   "full stop"
+  ],
+  [
+   "w5522",
+   "full stop"
+  ],
+  [
+   "w5523",
+   "full stop"
+  ],
+  [
+   "w5524",
+   "full stop"
+  ],
+  [
+   "w5525",
+   "full stop"
+  ],
+  [
+   "w5534",
+   "full stop"
+  ],
+  [
+   "w5537",
+   "full stop"
+  ],
+  [
+   "w5539",
+   "full stop"
+  ],
+  [
+   "w5541",
+   "full stop"
+  ],
+  [
+   "w5543",
+   "full stop"
+  ],
+  [
+   "w5548",
+   "full stop"
+  ],
+  [
+   "w5558",
+   "full stop"
+  ],
+  [
+   "w5559",
+   "full stop"
+  ],
+  [
+   "w5560",
+   "full stop"
+  ],
+  [
+   "w5561",
+   "full stop"
+  ],
+  [
+   "w5563",
+   "full stop"
+  ],
+  [
+   "w5564",
+   "full stop"
+  ],
+  [
+   "w5568",
+   "full stop"
+  ],
+  [
+   "w5570",
+   "full stop"
+  ],
+  [
+   "w5572",
+   "full stop"
+  ],
+  [
+   "w5573",
+   "full stop"
+  ],
+  [
+   "w5576",
+   "full stop"
+  ],
+  [
+   "w5578",
+   "full stop"
+  ],
+  [
+   "w5586",
+   "full stop"
+  ],
+  [
+   "w5587",
+   "full stop"
+  ],
+  [
+   "w5590",
+   "full stop"
+  ],
+  [
+   "w5593",
+   "full stop"
+  ],
+  [
+   "w5595",
+   "full stop"
+  ],
+  [
+   "w5596",
+   "full stop"
+  ],
+  [
+   "w5602",
+   "full stop"
+  ],
+  [
+   "w5603",
+   "full stop"
+  ],
+  [
+   "w5605",
+   "full stop"
+  ],
+  [
+   "w5606",
+   "full stop"
+  ],
+  [
+   "w5609",
+   "full stop"
+  ],
+  [
+   "w5615",
+   "full stop"
+  ],
+  [
+   "w5618",
+   "full stop"
+  ],
+  [
+   "w5619",
+   "full stop"
+  ],
+  [
+   "w5621",
+   "full stop"
+  ],
+  [
+   "w5622",
+   "full stop"
+  ],
+  [
+   "w5629",
+   "full stop"
+  ],
+  [
+   "w5631",
+   "full stop"
+  ],
+  [
+   "w5633",
+   "full stop"
+  ],
+  [
+   "w5634",
+   "full stop"
+  ],
+  [
+   "w5638",
+   "full stop"
+  ],
+  [
+   "w5639",
+   "full stop"
+  ],
+  [
+   "w5643",
+   "full stop"
+  ],
+  [
+   "w5652",
+   "full stop"
+  ],
+  [
+   "w5655",
+   "full stop"
+  ],
+  [
+   "w5656",
+   "full stop"
+  ],
+  [
+   "w5663",
+   "full stop"
+  ],
+  [
+   "w5664",
+   "full stop"
+  ],
+  [
+   "w5667",
+   "full stop"
+  ],
+  [
+   "w5668",
+   "full stop"
+  ],
+  [
+   "w5672",
+   "full stop"
+  ],
+  [
+   "w5674",
+   "full stop"
+  ],
+  [
+   "w5676",
+   "full stop"
+  ],
+  [
+   "w5677",
+   "full stop"
+  ],
+  [
+   "w5683",
+   "full stop"
+  ],
+  [
+   "w5684",
+   "full stop"
+  ],
+  [
+   "w5689",
+   "full stop"
+  ],
+  [
+   "w5691",
+   "full stop"
+  ],
+  [
+   "w5695",
+   "full stop"
+  ],
+  [
+   "w5697",
+   "full stop"
+  ],
+  [
+   "w5699",
+   "full stop"
+  ],
+  [
+   "w5700",
+   "full stop"
+  ],
+  [
+   "w5703",
+   "full stop"
+  ],
+  [
+   "w5710",
+   "full stop"
+  ],
+  [
+   "w5713",
+   "full stop"
+  ],
+  [
+   "w5715",
+   "full stop"
+  ],
+  [
+   "w5724",
+   "full stop"
+  ],
+  [
+   "w5728",
+   "full stop"
+  ],
+  [
+   "w5729",
+   "full stop"
+  ],
+  [
+   "w5730",
+   "full stop"
+  ],
+  [
+   "w5731",
+   "full stop"
+  ],
+  [
+   "w5732",
+   "full stop"
+  ],
+  [
+   "w5734",
+   "full stop"
+  ],
+  [
+   "w5736",
+   "full stop"
+  ],
+  [
+   "w5743",
+   "full stop"
+  ],
+  [
+   "w5744",
+   "full stop"
+  ],
+  [
+   "w5748",
+   "full stop"
+  ],
+  [
+   "w5749",
+   "full stop"
+  ],
+  [
+   "w5752",
+   "full stop"
+  ],
+  [
+   "w5756",
+   "full stop"
+  ],
+  [
+   "w5757",
+   "full stop"
+  ],
+  [
+   "w5758",
+   "full stop"
+  ],
+  [
+   "w5764",
+   "full stop"
+  ],
+  [
+   "w5765",
+   "full stop"
+  ],
+  [
+   "w5766",
+   "full stop"
+  ],
+  [
+   "w5767",
+   "full stop"
+  ],
+  [
+   "w5769",
+   "full stop"
+  ],
+  [
+   "w5771",
+   "full stop"
+  ],
+  [
+   "w5772",
+   "full stop"
+  ],
+  [
+   "w5773",
+   "full stop"
+  ],
+  [
+   "w5776",
+   "full stop"
+  ],
+  [
+   "w5780",
+   "full stop"
+  ],
+  [
+   "w5782",
+   "full stop"
+  ],
+  [
+   "w5783",
+   "full stop"
+  ],
+  [
+   "w5786",
+   "full stop"
+  ],
+  [
+   "w5789",
+   "full stop"
+  ],
+  [
+   "w5791",
+   "full stop"
+  ],
+  [
+   "w5792",
+   "full stop"
+  ],
+  [
+   "w5793",
+   "full stop"
+  ],
+  [
+   "w5794",
+   "full stop"
+  ],
+  [
+   "w5797",
+   "full stop"
+  ],
+  [
+   "w5799",
+   "full stop"
+  ],
+  [
+   "w5804",
+   "full stop"
+  ],
+  [
+   "w5805",
+   "full stop"
+  ],
+  [
+   "w5810",
+   "full stop"
+  ],
+  [
+   "w5811",
+   "full stop"
+  ],
+  [
+   "w5812",
+   "full stop"
+  ],
+  [
+   "w5819",
+   "full stop"
+  ],
+  [
+   "w5821",
+   "full stop"
+  ],
+  [
+   "w5826",
+   "full stop"
+  ],
+  [
+   "w5829",
+   "full stop"
+  ],
+  [
+   "w5833",
+   "full stop"
+  ],
+  [
+   "w5837",
+   "full stop"
+  ],
+  [
+   "w5838",
+   "full stop"
+  ],
+  [
+   "w5841",
+   "full stop"
+  ],
+  [
+   "w5842",
+   "full stop"
+  ],
+  [
+   "w5846",
+   "full stop"
+  ],
+  [
+   "w5848",
+   "full stop"
+  ],
+  [
+   "w5852",
+   "full stop"
+  ],
+  [
+   "w5853",
+   "full stop"
+  ],
+  [
+   "w5854",
+   "full stop"
+  ],
+  [
+   "w5855",
+   "full stop"
+  ],
+  [
+   "w5857",
+   "full stop"
+  ],
+  [
+   "w5860",
+   "full stop"
+  ],
+  [
+   "w5861",
+   "full stop"
+  ],
+  [
+   "w5862",
+   "full stop"
+  ],
+  [
+   "w5863",
+   "full stop"
+  ],
+  [
+   "w5867",
+   "full stop"
+  ],
+  [
+   "w5870",
+   "full stop"
+  ],
+  [
+   "w5872",
+   "full stop"
+  ],
+  [
+   "w5873",
+   "full stop"
+  ],
+  [
+   "w5875",
+   "full stop"
+  ],
+  [
+   "w5876",
+   "full stop"
+  ],
+  [
+   "w5879",
+   "full stop"
+  ],
+  [
+   "w5881",
+   "full stop"
+  ],
+  [
+   "w5882",
+   "full stop"
+  ],
+  [
+   "w5884",
+   "full stop"
+  ],
+  [
+   "w5886",
+   "full stop"
+  ],
+  [
+   "w5889",
+   "full stop"
+  ],
+  [
+   "w5891",
+   "full stop"
+  ],
+  [
+   "w5892",
+   "full stop"
+  ],
+  [
+   "w5894",
+   "full stop"
+  ],
+  [
+   "w5895",
+   "full stop"
+  ],
+  [
+   "w5901",
+   "full stop"
+  ],
+  [
+   "w5904",
+   "full stop"
+  ],
+  [
+   "w5905",
+   "full stop"
+  ],
+  [
+   "w5906",
+   "full stop"
+  ],
+  [
+   "w5908",
+   "full stop"
+  ],
+  [
+   "w5911",
+   "full stop"
+  ],
+  [
+   "w5912",
+   "full stop"
+  ],
+  [
+   "w5913",
+   "full stop"
+  ],
+  [
+   "w5922",
+   "full stop"
+  ],
+  [
+   "w5923",
+   "full stop"
+  ],
+  [
+   "w5924",
+   "full stop"
+  ],
+  [
+   "w5926",
+   "full stop"
+  ],
+  [
+   "w5934",
+   "full stop"
+  ],
+  [
+   "w5942",
+   "full stop"
+  ],
+  [
+   "w5943",
+   "full stop"
+  ],
+  [
+   "w5946",
+   "full stop"
+  ],
+  [
+   "w5947",
+   "full stop"
+  ],
+  [
+   "w5948",
+   "full stop"
+  ],
+  [
+   "w5951",
+   "full stop"
+  ],
+  [
+   "w5952",
+   "full stop"
+  ],
+  [
+   "w5955",
+   "full stop"
+  ],
+  [
+   "w5957",
+   "full stop"
+  ],
+  [
+   "w5958",
+   "full stop"
+  ],
+  [
+   "w5962",
+   "full stop"
+  ],
+  [
+   "w5964",
+   "full stop"
+  ],
+  [
+   "w5965",
+   "full stop"
+  ],
+  [
+   "w5966",
+   "full stop"
+  ],
+  [
+   "w5967",
+   "full stop"
+  ],
+  [
+   "w5968",
+   "full stop"
+  ],
+  [
+   "w5969",
+   "full stop"
+  ],
+  [
+   "w5976",
+   "full stop"
+  ],
+  [
+   "w5977",
+   "full stop"
+  ],
+  [
+   "w5980",
+   "full stop"
+  ],
+  [
+   "w5981",
+   "full stop"
+  ],
+  [
+   "w5982",
+   "full stop"
+  ],
+  [
+   "w5984",
+   "full stop"
+  ],
+  [
+   "w5985",
+   "full stop"
+  ],
+  [
+   "w5988",
+   "full stop"
+  ],
+  [
+   "w5990",
+   "full stop"
+  ],
+  [
+   "w5991",
+   "full stop"
+  ],
+  [
+   "w5996",
+   "full stop"
+  ],
+  [
+   "w5999",
+   "full stop"
+  ],
+  [
+   "w6003",
+   "full stop"
+  ],
+  [
+   "w6004",
+   "full stop"
+  ],
+  [
+   "w6008",
+   "full stop"
+  ],
+  [
+   "w6009",
+   "full stop"
+  ],
+  [
+   "w6010",
+   "full stop"
+  ],
+  [
+   "w6012",
+   "full stop"
+  ],
+  [
+   "w6013",
+   "full stop"
+  ],
+  [
+   "w6019",
+   "full stop"
+  ],
+  [
+   "w6021",
+   "full stop"
+  ],
+  [
+   "w6023",
+   "full stop"
+  ],
+  [
+   "w6028",
+   "full stop"
+  ],
+  [
+   "w6030",
+   "full stop"
+  ],
+  [
+   "w6031",
+   "full stop"
+  ],
+  [
+   "w6032",
+   "full stop"
+  ],
+  [
+   "w6035",
+   "full stop"
+  ],
+  [
+   "w6038",
+   "full stop"
+  ],
+  [
+   "w6040",
+   "full stop"
+  ],
+  [
+   "w6041",
+   "full stop"
+  ],
+  [
+   "w6043",
+   "full stop"
+  ],
+  [
+   "w6044",
+   "full stop"
+  ],
+  [
+   "w6046",
+   "full stop"
+  ],
+  [
+   "w6048",
+   "full stop"
+  ],
+  [
+   "w6050",
+   "full stop"
+  ],
+  [
+   "w6054",
+   "full stop"
+  ],
+  [
+   "w6058",
+   "full stop"
+  ],
+  [
+   "w6063",
+   "full stop"
+  ],
+  [
+   "w6064",
+   "full stop"
+  ],
+  [
+   "w6065",
+   "full stop"
+  ],
+  [
+   "w6066",
+   "full stop"
+  ],
+  [
+   "w6067",
+   "full stop"
+  ],
+  [
+   "w6071",
+   "full stop"
+  ],
+  [
+   "w6073",
+   "full stop"
+  ],
+  [
+   "w6076",
+   "full stop"
+  ],
+  [
+   "w6077",
+   "full stop"
+  ],
+  [
+   "w6078",
+   "full stop"
+  ],
+  [
+   "w6080",
+   "full stop"
+  ],
+  [
+   "w6085",
+   "full stop"
+  ],
+  [
+   "w6087",
+   "full stop"
+  ],
+  [
+   "w6088",
+   "full stop"
+  ],
+  [
+   "w6089",
+   "full stop"
+  ],
+  [
+   "w6091",
+   "full stop"
+  ],
+  [
+   "w6092",
+   "full stop"
+  ],
+  [
+   "w6095",
+   "full stop"
+  ],
+  [
+   "w6099",
+   "full stop"
+  ],
+  [
+   "w6102",
+   "full stop"
+  ],
+  [
+   "w6103",
+   "full stop"
+  ],
+  [
+   "w6104",
+   "full stop"
+  ],
+  [
+   "w6105",
+   "full stop"
+  ],
+  [
+   "w6108",
+   "full stop"
+  ],
+  [
+   "w6110",
+   "full stop"
+  ],
+  [
+   "w6112",
+   "full stop"
+  ],
+  [
+   "w6114",
+   "full stop"
+  ],
+  [
+   "w6117",
+   "full stop"
+  ],
+  [
+   "w6119",
+   "full stop"
+  ],
+  [
+   "w6120",
+   "full stop"
+  ],
+  [
+   "w6125",
+   "full stop"
+  ],
+  [
+   "w6128",
+   "full stop"
+  ],
+  [
+   "w6131",
+   "full stop"
+  ],
+  [
+   "w6134",
+   "full stop"
+  ],
+  [
+   "w6135",
+   "full stop"
+  ],
+  [
+   "w6139",
+   "full stop"
+  ],
+  [
+   "w6141",
+   "full stop"
+  ],
+  [
+   "w6143",
+   "full stop"
+  ],
+  [
+   "w6144",
+   "full stop"
+  ],
+  [
+   "w6145",
+   "full stop"
+  ],
+  [
+   "w6146",
+   "full stop"
+  ],
+  [
+   "w6152",
+   "full stop"
+  ],
+  [
+   "w6153",
+   "full stop"
+  ],
+  [
+   "w6156",
+   "full stop"
+  ],
+  [
+   "w6159",
+   "full stop"
+  ],
+  [
+   "w6160",
+   "full stop"
+  ],
+  [
+   "w6161",
+   "full stop"
+  ],
+  [
+   "w6163",
+   "full stop"
+  ],
+  [
+   "w6165",
+   "full stop"
+  ],
+  [
+   "w6166",
+   "full stop"
+  ],
+  [
+   "w6167",
+   "full stop"
+  ],
+  [
+   "w6168",
+   "full stop"
+  ],
+  [
+   "w6171",
+   "full stop"
+  ],
+  [
+   "w6172",
+   "full stop"
+  ],
+  [
+   "w6177",
+   "full stop"
+  ],
+  [
+   "w6178",
+   "full stop"
+  ],
+  [
+   "w6179",
+   "full stop"
+  ],
+  [
+   "w6188",
+   "full stop"
+  ],
+  [
+   "w6193",
+   "full stop"
+  ],
+  [
+   "w6194",
+   "full stop"
+  ],
+  [
+   "w6196",
+   "full stop"
+  ],
+  [
+   "w6198",
+   "full stop"
+  ],
+  [
+   "w6200",
+   "full stop"
+  ],
+  [
+   "w6205",
+   "full stop"
+  ],
+  [
+   "w6206",
+   "full stop"
+  ],
+  [
+   "w6207",
+   "full stop"
+  ],
+  [
+   "w6208",
+   "full stop"
+  ],
+  [
+   "w6210",
+   "full stop"
+  ],
+  [
+   "w6212",
+   "full stop"
+  ],
+  [
+   "w6213",
+   "full stop"
+  ],
+  [
+   "w6216",
+   "full stop"
+  ],
+  [
+   "w6217",
+   "full stop"
+  ],
+  [
+   "w6219",
+   "full stop"
+  ],
+  [
+   "w6227",
+   "full stop"
+  ],
+  [
+   "w6228",
+   "full stop"
+  ],
+  [
+   "w6233",
+   "full stop"
+  ],
+  [
+   "w6239",
+   "full stop"
+  ],
+  [
+   "w6240",
+   "full stop"
+  ],
+  [
+   "w6243",
+   "full stop"
+  ],
+  [
+   "w6244",
+   "full stop"
+  ],
+  [
+   "w6245",
+   "full stop"
+  ],
+  [
+   "w6246",
+   "full stop"
+  ],
+  [
+   "w6247",
+   "full stop"
+  ],
+  [
+   "w6252",
+   "full stop"
+  ],
+  [
+   "w6253",
+   "full stop"
+  ],
+  [
+   "w6255",
+   "full stop"
+  ],
+  [
+   "w6256",
+   "full stop"
+  ],
+  [
+   "w6257",
+   "full stop"
+  ],
+  [
+   "w6259",
+   "full stop"
+  ],
+  [
+   "w6260",
+   "full stop"
+  ],
+  [
+   "w6262",
+   "full stop"
+  ],
+  [
+   "w6264",
+   "full stop"
+  ],
+  [
+   "w6265",
+   "full stop"
+  ],
+  [
+   "w6269",
+   "full stop"
+  ],
+  [
+   "w6276",
+   "full stop"
+  ],
+  [
+   "w6278",
+   "full stop"
+  ],
+  [
+   "w6281",
+   "full stop"
+  ],
+  [
+   "w6282",
+   "full stop"
+  ],
+  [
+   "w6289",
+   "full stop"
+  ],
+  [
+   "w6293",
+   "full stop"
+  ],
+  [
+   "w6294",
+   "full stop"
+  ],
+  [
+   "w6300",
+   "full stop"
+  ],
+  [
+   "w6305",
+   "full stop"
+  ],
+  [
+   "w6308",
+   "full stop"
+  ],
+  [
+   "w6310",
+   "full stop"
+  ],
+  [
+   "w6311",
+   "full stop"
+  ],
+  [
+   "w6312",
+   "full stop"
+  ],
+  [
+   "w6313",
+   "full stop"
+  ],
+  [
+   "w6314",
+   "full stop"
+  ],
+  [
+   "w6315",
+   "full stop"
+  ],
+  [
+   "w6317",
+   "full stop"
+  ],
+  [
+   "w6318",
+   "full stop"
+  ],
+  [
+   "w6319",
+   "full stop"
+  ],
+  [
+   "w6320",
+   "full stop"
+  ],
+  [
+   "w6322",
+   "full stop"
+  ],
+  [
+   "w6323",
+   "full stop"
+  ],
+  [
+   "w6324",
+   "full stop"
+  ],
+  [
+   "w6326",
+   "full stop"
+  ],
+  [
+   "w6327",
+   "full stop"
+  ],
+  [
+   "w6332",
+   "full stop"
+  ],
+  [
+   "w6334",
+   "full stop"
+  ],
+  [
+   "w6335",
+   "full stop"
+  ],
+  [
+   "w6336",
+   "full stop"
+  ],
+  [
+   "w6338",
+   "full stop"
+  ],
+  [
+   "w6339",
+   "full stop"
+  ],
+  [
+   "w6344",
+   "full stop"
+  ],
+  [
+   "w6347",
+   "full stop"
+  ],
+  [
+   "w6348",
+   "full stop"
+  ],
+  [
+   "w6350",
+   "full stop"
+  ],
+  [
+   "w6354",
+   "full stop"
+  ],
+  [
+   "w6356",
+   "full stop"
+  ],
+  [
+   "w6359",
+   "full stop"
+  ],
+  [
+   "w6361",
+   "full stop"
+  ],
+  [
+   "w6367",
+   "full stop"
+  ],
+  [
+   "w6370",
+   "full stop"
+  ],
+  [
+   "w6373",
+   "full stop"
+  ],
+  [
+   "w6374",
+   "full stop"
+  ],
+  [
+   "w6381",
+   "full stop"
+  ],
+  [
+   "w6382",
+   "full stop"
+  ],
+  [
+   "w6385",
+   "full stop"
+  ],
+  [
+   "w6392",
+   "full stop"
+  ],
+  [
+   "w6393",
+   "full stop"
+  ],
+  [
+   "w6394",
+   "full stop"
+  ],
+  [
+   "w6398",
+   "full stop"
+  ],
+  [
+   "w6401",
+   "full stop"
+  ],
+  [
+   "w6404",
+   "full stop"
+  ],
+  [
+   "w6406",
+   "full stop"
+  ],
+  [
+   "w6407",
+   "full stop"
+  ],
+  [
+   "w6409",
+   "full stop"
+  ],
+  [
+   "w6415",
+   "full stop"
+  ],
+  [
+   "w6426",
+   "full stop"
+  ],
+  [
+   "w6428",
+   "full stop"
+  ],
+  [
+   "w6430",
+   "full stop"
+  ],
+  [
+   "w6437",
+   "full stop"
+  ],
+  [
+   "w6441",
+   "full stop"
+  ],
+  [
+   "w6442",
+   "full stop"
+  ],
+  [
+   "w6444",
+   "full stop"
+  ],
+  [
+   "w6445",
+   "full stop"
+  ],
+  [
+   "w6448",
+   "full stop"
+  ],
+  [
+   "w6450",
+   "full stop"
+  ],
+  [
+   "w6451",
+   "full stop"
+  ],
+  [
+   "w6456",
+   "full stop"
+  ],
+  [
+   "w6460",
+   "full stop"
+  ],
+  [
+   "w6461",
+   "full stop"
+  ],
+  [
+   "w6464",
+   "full stop"
+  ],
+  [
+   "w6472",
+   "full stop"
+  ],
+  [
+   "w6476",
+   "full stop"
+  ],
+  [
+   "w6477",
+   "full stop"
+  ],
+  [
+   "w6480",
+   "full stop"
+  ],
+  [
+   "w6482",
+   "full stop"
+  ],
+  [
+   "w6483",
+   "full stop"
+  ],
+  [
+   "w6485",
+   "full stop"
+  ],
+  [
+   "w6486",
+   "full stop"
+  ],
+  [
+   "w6490",
+   "full stop"
+  ],
+  [
+   "w6506",
+   "full stop"
+  ],
+  [
+   "w6516",
+   "full stop"
+  ],
+  [
+   "w6519",
+   "full stop"
+  ],
+  [
+   "w6521",
+   "full stop"
+  ],
+  [
+   "w6525",
+   "full stop"
+  ],
+  [
+   "w6527",
+   "full stop"
+  ],
+  [
+   "w6532",
+   "full stop"
+  ],
+  [
+   "w6538",
+   "full stop"
+  ],
+  [
+   "w6539",
+   "full stop"
+  ],
+  [
+   "w6541",
+   "full stop"
+  ],
+  [
+   "w6542",
+   "full stop"
+  ],
+  [
+   "w6543",
+   "full stop"
+  ],
+  [
+   "w6545",
+   "full stop"
+  ],
+  [
+   "w6547",
+   "full stop"
+  ],
+  [
+   "w6552",
+   "full stop"
+  ],
+  [
+   "w6554",
+   "full stop"
+  ],
+  [
+   "w6560",
+   "full stop"
+  ],
+  [
+   "w6561",
+   "full stop"
+  ],
+  [
+   "w6562",
+   "full stop"
+  ],
+  [
+   "w6565",
+   "full stop"
+  ],
+  [
+   "w6566",
+   "full stop"
+  ],
+  [
+   "w6567",
+   "full stop"
+  ],
+  [
+   "w6572",
+   "full stop"
+  ],
+  [
+   "w6573",
+   "full stop"
+  ],
+  [
+   "w6574",
+   "full stop"
+  ],
+  [
+   "w6576",
+   "full stop"
+  ],
+  [
+   "w6577",
+   "full stop"
+  ],
+  [
+   "w6578",
+   "full stop"
+  ],
+  [
+   "w6584",
+   "full stop"
+  ],
+  [
+   "w6585",
+   "full stop"
+  ],
+  [
+   "w6587",
+   "full stop"
+  ],
+  [
+   "w6593",
+   "full stop"
+  ],
+  [
+   "w6595",
+   "full stop"
+  ],
+  [
+   "w6599",
+   "full stop"
+  ],
+  [
+   "w6601",
+   "full stop"
+  ],
+  [
+   "w6604",
+   "full stop"
+  ]
+ ]
+}
