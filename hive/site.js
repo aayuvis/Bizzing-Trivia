@@ -14,12 +14,15 @@
       var q = b.closest('.ask'), n = +q.dataset.n, i = +b.dataset.i, w = q.querySelector('.why'); q.querySelectorAll('.ans button').forEach(function (x, k) { x.disabled = true; x.className = k === n ? 'yes' : k === i ? 'no' : ''; }); if (i === n) q.classList.add('won'); w.hidden = false; w.querySelector('p').insertAdjacentHTML('afterbegin', i === n ? 'Yes! ' : 'Not quite. '); mt.querySelector('.crew [aria-current]').parentNode.classList.add('met'); w.querySelector('a').focus({ preventScroll: true }); });
   })();
 
-  /* the day: the scene holds still, and the hour you are reading sets the sky, the screen and who looks round the phone */
+  /* the day: the scene holds still, and the hour you are reading sets the sky and the screen */
   var dy = document.getElementById('day'); if (dy && 'IntersectionObserver' in window) (function () {
     var li = [].slice.call(dy.querySelectorAll('.hours li')), set = function (x) { var i = x.dataset.i; dy.dataset.sky = x.dataset.sky; dy.querySelectorAll('[data-i]').forEach(function (e) { e.classList.toggle('now', e.dataset.i === i); }); dy.querySelectorAll('.sky').forEach(function (e) { e.classList.toggle('now', e.dataset.s === x.dataset.sky); }); };
     dy.classList.add('live'); set(li[0]); var io = new IntersectionObserver(function (l) { l.forEach(function (e) { if (e.isIntersecting) set(e.target); }); }, { rootMargin: '-50% 0px -50% 0px' }); li.forEach(function (x) { io.observe(x); });
   })();
-  var st = document.querySelector('.strip'), nu = document.querySelector('.nudge'); if (st && nu) { nu.hidden = false; nu.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) st.scrollBy({ left: b.dataset.go * st.clientWidth * .7, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); }); }
+  /* what makes each one different: eight tabs, by tap or by arrow keys */
+  var pk = document.querySelector('.pick'); if (pk) (function () { var tb = [].slice.call(pk.children), dp = document.querySelectorAll('.diff .dif'), show = function (n, f) { tb.forEach(function (b, i) { b.setAttribute('aria-selected', i === n); b.tabIndex = i === n ? 0 : -1; dp[i].hidden = i !== n; }); if (f) tb[n].focus({ preventScroll: true }); var b = tb[n]; pk.scrollLeft = b.offsetLeft - (pk.clientWidth - b.offsetWidth) / 2; };
+    dp.forEach(function (x) { x.setAttribute('role', 'tabpanel'); }); pk.hidden = false; show(1); pk.scrollLeft = 0; pk.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) show(tb.indexOf(b)); });
+    pk.addEventListener('keydown', function (e) { var n = tb.indexOf(document.activeElement), d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d && n >= 0) { e.preventDefault(); show((n + d + tb.length) % tb.length, true); } }); })();
 
   /* competitions: what has closed since the page was made is left out, then your state, its neighbours and the ones for everyone */
   var lis = [].slice.call(document.querySelectorAll('.comps li')), now = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 864e5); lis = lis.filter(function (x) { var gone = x.dataset.last && +x.dataset.last < now; if (gone) x.remove(); return !gone; });
