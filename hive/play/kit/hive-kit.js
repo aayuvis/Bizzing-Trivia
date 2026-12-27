@@ -5,7 +5,7 @@
    other and a later sync can send a row twice without counting it twice. */
 (function () {
   'use strict';
-  var P = window.HivePlan, CONFIG = { paywall: false }, db = null, app = 'hive', H = null, drawers = {}, coins = [], events = [], pass = null, waits = [], writes = 0;
+  var P = window.HivePlan, CONFIG = { paywall: false }, db = null, app = 'hive', H = null, drawers = {}, coins = [], events = [], pass = null, waits = [], writes = 0, held = null;
   var chan = null; try { chan = new BroadcastChannel('hive'); } catch (e) {}
   function fresh() { return { v: 1, kids: [], cur: null, pin: null, prefs: { look: 'auto', sound: true, read: 'auto' }, cloud: null }; }
   function uuid() { return crypto.randomUUID ? crypto.randomUUID() : '10000000-1000-4000-8000-100000000000'.replace(/[018]/g, function (c) { return (+c ^ (crypto.getRandomValues(new Uint8Array(1))[0] & (15 >> (+c / 4)))).toString(16); }); }
@@ -22,11 +22,13 @@
   /* the household is read, changed and written in one step, so a second tab's change is never lost */
   function change(f, quiet) { f(H); if (!db) return Promise.resolve(); return tx(['kv'], 'readwrite', function (t) { var s = t.objectStore('kv'), r = s.get('household'); r.onsuccess = function () { var h = r.result || fresh(); f(h); s.put(h, 'household'); H = h; }; }).then(quiet ? function () { if (chan) chan.postMessage('changed'); } : told); }
 
-  /* read everything again; if something was written meanwhile, read once more, so memory never falls behind */
-  function pull() { var w = writes; return read().then(function () { return w === writes ? null : pull(); }); }
+  /* read everything again, off to one side, and swap it in whole. Memory is never empty while the reading goes on: an app that
+     asked at that moment once saw no coins and no record. If something was written meanwhile, read once more. */
+  function pull() { var w = writes; return read().then(function (n) { if (w !== writes) return pull(); H = n.H; held = n.id; drawers = n.drawers; coins = n.coins; events = n.events; pass = n.pass; }); }
   function read() {
-    return get('household').then(function (h) { H = h && h.v === 1 ? h : fresh(); var k = kid(); drawers = {}; coins = []; events = [];
-      return k ? Promise.all([rows('coins', k.id).then(function (l) { coins = l || []; }), rows('events', k.id).then(function (l) { events = l || []; }), get('pass').then(function (p) { pass = p || null; }), tx(['kv'], 'readonly', function (t) { return t.objectStore('kv').openCursor(IDBKeyRange.bound('app/' + k.id + '/', 'app/' + k.id + '/\uffff')).onsuccess = function (e) { var c = e.target.result; if (c) { drawers[c.key.slice(('app/' + k.id + '/').length)] = c.value; c.continue(); } }; })]) : null; });
+    return get('household').then(function (h) { var n = { H: h && h.v === 1 ? h : fresh(), drawers: {}, coins: [], events: [], pass: pass }, k = n.H.kids.filter(function (x) { return x.id === n.H.cur; })[0]; n.id = k ? k.id : null; if (!H) H = n.H;
+      if (n.id !== held) { drawers = {}; coins = []; events = []; }   /* another child: the last one's things must not show, even for a moment */
+      return k ? Promise.all([rows('coins', k.id).then(function (l) { n.coins = l || []; }), rows('events', k.id).then(function (l) { n.events = l || []; }), get('pass').then(function (p) { n.pass = p || null; }), tx(['kv'], 'readonly', function (t) { return t.objectStore('kv').openCursor(IDBKeyRange.bound('app/' + k.id + '/', 'app/' + k.id + '/\uffff')).onsuccess = function (e) { var c = e.target.result; if (c) { n.drawers[c.key.slice(('app/' + k.id + '/').length)] = c.value; c.continue(); } }; })]).then(function () { return n; }) : n; });
   }
   function kid() { return H.kids.filter(function (k) { return k.id === H.cur; })[0] || null; }
 
@@ -49,7 +51,7 @@
     /* today's plan is made once a day and kept, so finishing one thing never shuffles the rest */
     today: function () {
       var k = kid(); if (!k) return []; var d = P.dayOf(), day = drawers['hive.day'], mins = k.week[P.weekday(d)];
-      if (!day || day.d !== d || day.mins !== mins) { var offers = Hive.first.filter(function (l) { return k.band >= (Hive.from[l[0].app] || 0); }).map(function (l) { return drawers[l[0].app + '.offers'] || l; }); if (!offers.length) offers = Object.keys(drawers).sort().filter(function (n) { return /\.offers$/.test(n); }).map(function (n) { return drawers[n]; }); offers = P.turn(offers, d); day = { d: d, mins: mins, steps: P.plan(mins, offers) }; drawers['hive.day'] = day; putDoc(k.id, 'hive.day', day); }
+      if (!day || day.d !== d || day.mins !== mins) { var offers = Hive.first.filter(function (l) { return k.band >= (Hive.from[l[0].app] || 0); }).map(function (l) { return drawers[l[0].app + '.offers'] || l; }); if (!offers.length) offers = Object.keys(drawers).sort().filter(function (n) { return /\.offers$/.test(n); }).map(function (n) { return drawers[n]; }); offers = P.lead(P.turn(offers, d), P.ahead(drawers.hive, d)); day = { d: d, mins: mins, steps: P.plan(mins, offers) }; drawers['hive.day'] = day; putDoc(k.id, 'hive.day', day); }
       return day.steps.map(function (s) { return Object.assign({}, s, { done: P.done(s, events, d) }); });
     },
     first: [], from: {},

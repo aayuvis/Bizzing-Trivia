@@ -21,16 +21,23 @@
   }
   /* a different app leads each day. With seven apps, three steps a day bring every app round within three days; two longer ones, within five. */
   function turn(l, day) { var n = l.length ? (day * 3 + (l.length % 3 ? 0 : Math.floor(day / 2))) % l.length : 0; return l.slice(n).concat(l.slice(0, n)); }
+  /* a big day ahead, such as a spelling bee, leads the plan: its app comes first every other day for the last eight weeks, and
+     every day for the last two. The other subjects keep their turn after it. */
+  function ahead(doc, day) { var c = (doc && doc.c) || {}, x = Object.keys(c).map(function (id) { return c[id]; }).filter(function (b) { return b && b.a && b.in > b.out && b.d >= day && b.d - day <= 56; }).sort(function (a, b) { return a.d - b.d || (a.a < b.a ? -1 : 1); })[0]; return x && (x.d - day <= 14 || (x.d - day) % 2 === 0) ? x.a : null; }
+  function lead(l, app) { var i = l.map(function (o) { return o.length ? o[0].app : ''; }).indexOf(app); return app && i > 0 ? [l[i]].concat(l.slice(0, i), l.slice(i + 1)) : l; }
   function done(step, events, day) { return events.some(function (e) { return e.d === day && e.app === step.app && e.step === step.id; }); }
 
   /* what is unlocked. Until payments open nothing is locked. Afterwards the first levels stay free for good, and a paid
      plan is read from the pass, which works offline until the date in it. */
   var FREE = { trivia: 2, bee: 3, maths: 3, english: 3, geography: 3, india: 3, finance: 3 };
-  function can(paywall, pass, app, level, now) { if (!paywall || level <= (FREE[app] || 0)) return true; return !!pass && pass.until > now && (pass.plan === 'family' || pass.app === app); }
+  /* the whole price list, in dollars: one app or all seven for one child, then what each further child adds. A year, and the same by the month. The public page and the till read it here. */
+  var PRICE = { one: [69, 34], all: [129, 69] }, MONTHLY = { one: [7.99, 3.99], all: [14.99, 7.99] };
+  function price(what, kids) { return PRICE[what][0] + PRICE[what][1] * (Math.max(1, kids) - 1); }
+  function can(paywall, pass, app, level, now) { if (!paywall || level <= (FREE[app] || 0)) return true; return !!pass && pass.until > now && (pass.plan === 'all' || (pass.plan === 'one' && pass.app === app)); }
 
   /* two copies of one app's record, made on two devices: nothing earned is lost. Counts take the larger, collections are
      joined, and the fields named here (a setting, today's round) follow the copy that was changed last. */
-  var LATEST = { hive: ['a', 's', 'm', 'd', 'o', 'f', 'u', 'biz'], finance: ['money', 'market', 'biz', 'home', 'stall', 'companion', 'postbox', 'family', 'quests', 'shop', 'jobs', 'settings', 'ui', 'clock', 'parent', 'avatar', 'band', 'hiveBand', 'currency', 'created', 'world', 'overnight', 'puzzle', 'maths', 'tgt', 'v'], english: ['prefs', 'avatar', 'band', 'hiveBand', 'world', 'last', 'targets', 'book', 'place', 'wear', 'parent', 'v'], geography: ['prefs', 'avatar', 'band', 'hiveBand', 'pin', 'frame', 'parent', 'v'], bee: ['avatar', 'theme', 'goal', 'age', 'ageBand', 'hiveBand', 'tier', 'sb_daily'], india: ['buddy', 'world', 'age', 'mode', 'hiveBand', 'tongue', 'voice', 'hindi', 'rate', 'goal', 'resume', 'last', 'todayCount', 'todayOn'], trivia: ['faves', 'recent', 'ten', 'last', 'title', 'look', 'adj', 'fixed', 'pocket', 'flags'], maths: ['prefs', 'avatar', 'band', 'placed', 'paperDraft', 'v', 'parent', 'created', 'starter', 'worn'] };
+  var LATEST = { hive: ['a', 's', 'm', 'd', 'o', 'f', 'u', 'k', 't', 'at', 'aim', 'biz'], finance: ['money', 'market', 'biz', 'home', 'stall', 'companion', 'postbox', 'family', 'quests', 'shop', 'jobs', 'settings', 'ui', 'clock', 'parent', 'avatar', 'band', 'hiveBand', 'currency', 'created', 'world', 'overnight', 'puzzle', 'maths', 'tgt', 'v'], english: ['prefs', 'avatar', 'band', 'hiveBand', 'world', 'last', 'targets', 'book', 'place', 'wear', 'parent', 'v'], geography: ['prefs', 'avatar', 'band', 'hiveBand', 'pin', 'frame', 'parent', 'v'], bee: ['avatar', 'theme', 'goal', 'age', 'ageBand', 'hiveBand', 'tier', 'sb_daily'], india: ['buddy', 'world', 'age', 'mode', 'hiveBand', 'tongue', 'voice', 'hindi', 'rate', 'goal', 'resume', 'last', 'todayCount', 'todayOn'], trivia: ['faves', 'recent', 'ten', 'last', 'title', 'look', 'adj', 'fixed', 'pocket', 'flags'], maths: ['prefs', 'avatar', 'band', 'placed', 'paperDraft', 'v', 'parent', 'created', 'starter', 'worn'] };
   function merge(app, mine, theirs) {
     var last = LATEST[app] || [];
     function join(a, b) {
@@ -48,6 +55,6 @@
 
   /* one child as the Hive knows them, or null when a file or an old save is not whole */
   function child(k) { return !!k && typeof k.id === 'string' && /^[0-9a-f-]{36}$/.test(k.id) && typeof k.name === 'string' && k.name.length <= 20 && BANDS[k.band] !== undefined && typeof k.face === 'string' && /^[a-z0-9]+$/.test(k.face) && Array.isArray(k.faces) && k.faces.every(function (f) { return /^[a-z0-9]+$/.test(f); }) ? { id: k.id, name: k.name, band: k.band, face: k.face, faces: k.faces.slice(), week: Array.isArray(k.week) && k.week.length === 7 && k.week.every(function (m) { return MINUTES.indexOf(m) >= 0; }) ? k.week.slice() : WEEK.slice(), at: Number.isInteger(k.at) ? k.at : 0 } : null; }
-  var P = { BANDS: BANDS, CAP: CAP, PAY: PAY, MINUTES: MINUTES, WEEK: WEEK, FREE: FREE, dayOf: dayOf, weekday: weekday, total: total, allow: allow, plan: plan, turn: turn, done: done, can: can, merge: merge, child: child };
+  var P = { BANDS: BANDS, CAP: CAP, PAY: PAY, MINUTES: MINUTES, WEEK: WEEK, FREE: FREE, PRICE: PRICE, MONTHLY: MONTHLY, price: price, dayOf: dayOf, weekday: weekday, total: total, allow: allow, plan: plan, turn: turn, ahead: ahead, lead: lead, done: done, can: can, merge: merge, child: child };
   root.HivePlan = P;
 })(typeof window === 'object' ? window : globalThis);

@@ -5,6 +5,16 @@
   if (c && t) { c.hidden = false; var word = c.textContent; c.addEventListener('click', function () { var on = t.classList.toggle('covered'); c.setAttribute('aria-pressed', on); c.textContent = on ? 'Show them all' : word; t.querySelectorAll('b').forEach(function (b) { b.classList.remove('seen'); if (on) { b.tabIndex = 0; b.setAttribute('role', 'button'); b.setAttribute('aria-label', 'Show the answer'); } else { b.removeAttribute('tabindex'); b.removeAttribute('role'); b.removeAttribute('aria-label'); } }); });
     var show = function (e) { var p = e.target.closest('p'); if (!p || !t.classList.contains('covered') || (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ')) return; e.preventDefault(); var b = p.querySelector('b'); b.classList.add('seen'); b.removeAttribute('aria-label'); }; t.addEventListener('click', show); t.addEventListener('keydown', show); }
 
+  /* competitions: what has closed since the page was made is left out, then your state, its neighbours and the ones for everyone */
+  var lis = [].slice.call(document.querySelectorAll('.comps li')), now = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 864e5); lis = lis.filter(function (x) { var gone = x.dataset.last && +x.dataset.last < now; if (gone) x.remove(); return !gone; });
+  var nr = document.getElementById('near'); if (nr && window.HiveContests) (function () {
+    var H = window.HiveContests, box = document.querySelector('.pickst'), sub = '', say = document.getElementById('near-say'), keep = lis.slice(); box.hidden = false;
+    function draw() { var st = nr.value, by = H.B[st] || [], n = [0, 0], rank = function (x) { return !st ? 0 : x.dataset.st === st ? 0 : !x.dataset.st ? 1 : by.indexOf(x.dataset.st) >= 0 ? 2 : 3; };
+      keep.slice().sort(function (a, b) { return rank(a) - rank(b) || keep.indexOf(a) - keep.indexOf(b); }).forEach(function (x) { var r = rank(x), on = r < 3 && (!sub || x.dataset.k === sub); x.hidden = !on; if (on) n[r === 0 && st ? 0 : 1]++; x.parentNode.appendChild(x); });
+      say.textContent = st ? (n[0] ? n[0] + ' in ' + H.S[st] : 'None listed in ' + H.S[st] + ' yet') + ', and ' + n[1] + ' next door, online or in every state.' : ''; }
+    nr.addEventListener('change', draw); box.addEventListener('click', function (e) { var b = e.target.closest('[data-sub]'); if (!b) return; sub = b.dataset.sub; box.querySelectorAll('[data-sub]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); draw(); }); draw();
+  })();
+
   /* the long word: see a piece, hide it, type it; then all of it */
   var sp = document.getElementById('spell');
   if (sp) (function () {
