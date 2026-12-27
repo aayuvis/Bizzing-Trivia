@@ -2,6 +2,7 @@
 # deploy.sh — publish app/ to the root of gh-pages. There is no build: the files are the app.
 #   ./deploy.sh --dry   make the site in a temporary folder, check it, publish nothing
 #   ./deploy.sh         run the tests, then publish
+# hive/ on the live site is the test version of Bizzing Hive, put there from its own repository: it is left alone and not counted.
 # It refuses a dirty tree, a commit that is not on GitHub, a live site this commit does not contain, or a file count that is off.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")" && pwd)"; cd "$ROOT"
@@ -20,13 +21,13 @@ npm test && npm run check
 git fetch --quiet origin
 git branch -r --contains HEAD | grep -q . || { echo "REFUSING: push this commit first" >&2; exit 1; }
 if git show-ref --verify --quiet refs/remotes/origin/gh-pages; then
-  LIVE="$(git log -1 --format=%B origin/gh-pages | sed -n 's/^Built from \([0-9a-f]*\).*/\1/p')"
+  LIVE="$(git log --format=%B origin/gh-pages | sed -n 's/^Built from \([0-9a-f]*\).*/\1/p' | head -1)"
   { [ -n "$LIVE" ] && git merge-base --is-ancestor "$LIVE" HEAD; } || { echo "REFUSING: the live site was built from ${LIVE:-an unknown commit}, which is not in this one. Merge it first" >&2; exit 1; }
   git worktree add --quiet --detach "$WORK" origin/gh-pages; git -C "$WORK" checkout --quiet -B gh-pages
 else git worktree add --quiet --detach "$WORK"; git -C "$WORK" checkout --quiet --orphan gh-pages; fi
-find "$WORK" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+find "$WORK" -mindepth 1 -maxdepth 1 ! -name .git ! -name hive -exec rm -rf {} +
 cp -r "$SITE"/. "$WORK"/; git -C "$WORK" add -A
-GOT=$(git -C "$WORK" ls-files --cached | wc -l)
+GOT=$(git -C "$WORK" ls-files --cached | grep -vc '^"\?hive/')
 [ "$WANT" -eq "$GOT" ] || { echo "REFUSING: made $WANT files, staged $GOT" >&2; exit 1; }
 if git -C "$WORK" diff --cached --quiet 2>/dev/null; then echo "nothing changed"; exit 0; fi
 git -C "$WORK" commit -q -m "Deploy Bizzing Trivia
