@@ -1,6 +1,6 @@
 /* contests.js — competitions a child can enter, and the rules for finding the ones near them. No screen, no storage, no location:
    a family picks its state from a list and the choice stays on that device.
-   Every date, place and last day came from the organiser's own website on the day in READ. Nothing here is a guess: what the
+   Every date, place and last day came from search results for the organiser's own website on the day in READ. Nothing here is a guess: what the
    organiser does not state is left out, and the screen then says to look on their page. `any` means a school or region sets
    the child's own date, so the family types it in. A row is never deleted, because a child's plan points at it by id.
    n name, k kind, g grades (0 is kindergarten), d day, e last day of a longer event, w last day to enter, st state, c city, v place, u page */

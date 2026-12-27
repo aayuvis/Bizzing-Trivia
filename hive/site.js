@@ -5,13 +5,23 @@
   if (c && t) { c.hidden = false; var word = c.textContent; c.addEventListener('click', function () { var on = t.classList.toggle('covered'); c.setAttribute('aria-pressed', on); c.textContent = on ? 'Show them all' : word; t.querySelectorAll('b').forEach(function (b) { b.classList.remove('seen'); if (on) { b.tabIndex = 0; b.setAttribute('role', 'button'); b.setAttribute('aria-label', 'Show the answer'); } else { b.removeAttribute('tabindex'); b.removeAttribute('role'); b.removeAttribute('aria-label'); } }); });
     var show = function (e) { var p = e.target.closest('p'); if (!p || !t.classList.contains('covered') || (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ')) return; e.preventDefault(); var b = p.querySelector('b'); b.classList.add('seen'); b.removeAttribute('aria-label'); }; t.addEventListener('click', show); t.addEventListener('keydown', show); }
 
+  /* the front door: whoever you tap brings their world and asks one thing */
+  var mt = document.getElementById('meet'); if (mt) (function () {
+    var near = mt.querySelector('.scene img'), far = document.createElement('img'), base = near.src.replace(/hive-morning\.webp.*$/, '');
+    far.className = 'far'; far.alt = '';
+    function open(id) { var q = document.getElementById('ask-' + id); mt.querySelectorAll('.ask').forEach(function (x) { x.hidden = x !== q; }); mt.classList.add('on'); if (!far.parentNode) near.after(far); far.src = base + 'w-' + id + '.webp'; mt.querySelectorAll('.crew a').forEach(function (a) { a.dataset.app === id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); }); if (scrollY > 40) scrollTo(0, 0); q.querySelector('h2').focus({ preventScroll: true }); }
+    mt.addEventListener('click', function (e) { var a = e.target.closest('.crew a'), b = e.target.closest('.ans button'); if (a && !e.metaKey && !e.ctrlKey && !e.shiftKey) { e.preventDefault(); return open(a.dataset.app); } if (!b) return;
+      var q = b.closest('.ask'), n = +q.dataset.n, i = +b.dataset.i, w = q.querySelector('.why'); q.querySelectorAll('.ans button').forEach(function (x, k) { x.disabled = true; x.className = k === n ? 'yes' : k === i ? 'no' : ''; }); if (i === n) q.classList.add('won'); w.hidden = false; w.querySelector('p').insertAdjacentHTML('afterbegin', i === n ? 'Yes! ' : 'Not quite. '); mt.querySelector('.crew [aria-current]').parentNode.classList.add('met'); w.querySelector('a').focus({ preventScroll: true }); });
+  })();
+
   /* competitions: what has closed since the page was made is left out, then your state, its neighbours and the ones for everyone */
   var lis = [].slice.call(document.querySelectorAll('.comps li')), now = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 864e5); lis = lis.filter(function (x) { var gone = x.dataset.last && +x.dataset.last < now; if (gone) x.remove(); return !gone; });
   var nr = document.getElementById('near'); if (nr && window.HiveContests) (function () {
-    var H = window.HiveContests, box = document.querySelector('.pickst'), sub = '', say = document.getElementById('near-say'), keep = lis.slice(); box.hidden = false;
-    function draw() { var st = nr.value, by = H.B[st] || [], n = [0, 0], rank = function (x) { return !st ? 0 : x.dataset.st === st ? 0 : !x.dataset.st ? 1 : by.indexOf(x.dataset.st) >= 0 ? 2 : 3; };
-      keep.slice().sort(function (a, b) { return rank(a) - rank(b) || keep.indexOf(a) - keep.indexOf(b); }).forEach(function (x) { var r = rank(x), on = r < 3 && (!sub || x.dataset.k === sub); x.hidden = !on; if (on) n[r === 0 && st ? 0 : 1]++; x.parentNode.appendChild(x); });
-      say.textContent = st ? (n[0] ? n[0] + ' in ' + H.S[st] : 'None listed in ' + H.S[st] + ' yet') + ', and ' + n[1] + ' next door, online or in every state.' : ''; }
+    var H = window.HiveContests, box = document.querySelector('.pickst'), sub = '', all = false, more = document.createElement('button'), say = document.getElementById('near-say'), keep = lis.slice(); box.hidden = false;
+    more.className = 'btn'; more.type = 'button'; more.id = 'more'; keep[0] && keep[0].parentNode.after(more); more.addEventListener('click', function () { all = true; draw(); });
+    function draw() { var st = nr.value, by = H.B[st] || [], n = [0, 0], seen = 0, rank = function (x) { return !st ? 0 : x.dataset.st === st ? 0 : !x.dataset.st ? 1 : by.indexOf(x.dataset.st) >= 0 ? 2 : 3; };
+      keep.slice().sort(function (a, b) { return rank(a) - rank(b) || keep.indexOf(a) - keep.indexOf(b); }).forEach(function (x) { var r = rank(x), on = r < 3 && (!sub || x.dataset.k === sub); x.hidden = !on || (!all && ++seen > 12); if (on) n[r === 0 && st ? 0 : 1]++; x.parentNode.appendChild(x); });
+      say.textContent = st ? (n[0] ? n[0] + ' in ' + H.S[st] : 'None listed in ' + H.S[st] + ' yet') + ', and ' + n[1] + ' next door, online or in every state.' : ''; more.hidden = all || seen <= 12; more.textContent = 'Show all ' + seen; }
     nr.addEventListener('change', draw); box.addEventListener('click', function (e) { var b = e.target.closest('[data-sub]'); if (!b) return; sub = b.dataset.sub; box.querySelectorAll('[data-sub]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); draw(); }); draw();
   })();
 
