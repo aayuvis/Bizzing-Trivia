@@ -14,6 +14,13 @@
       var q = b.closest('.ask'), n = +q.dataset.n, i = +b.dataset.i, w = q.querySelector('.why'); q.querySelectorAll('.ans button').forEach(function (x, k) { x.disabled = true; x.className = k === n ? 'yes' : k === i ? 'no' : ''; }); if (i === n) q.classList.add('won'); w.hidden = false; w.querySelector('p').insertAdjacentHTML('afterbegin', i === n ? 'Yes! ' : 'Not quite. '); mt.querySelector('.crew [aria-current]').parentNode.classList.add('met'); w.querySelector('a').focus({ preventScroll: true }); });
   })();
 
+  /* the day: the scene holds still, and the hour you are reading sets the sky, the screen and who looks round the phone */
+  var dy = document.getElementById('day'); if (dy && 'IntersectionObserver' in window) (function () {
+    var li = [].slice.call(dy.querySelectorAll('.hours li')), set = function (x) { var i = x.dataset.i; dy.dataset.sky = x.dataset.sky; dy.querySelectorAll('[data-i]').forEach(function (e) { e.classList.toggle('now', e.dataset.i === i); }); dy.querySelectorAll('.sky').forEach(function (e) { e.classList.toggle('now', e.dataset.s === x.dataset.sky); }); };
+    dy.classList.add('live'); set(li[0]); var io = new IntersectionObserver(function (l) { l.forEach(function (e) { if (e.isIntersecting) set(e.target); }); }, { rootMargin: '-50% 0px -50% 0px' }); li.forEach(function (x) { io.observe(x); });
+  })();
+  var st = document.querySelector('.strip'), nu = document.querySelector('.nudge'); if (st && nu) { nu.hidden = false; nu.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) st.scrollBy({ left: b.dataset.go * st.clientWidth * .7, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); }); }
+
   /* competitions: what has closed since the page was made is left out, then your state, its neighbours and the ones for everyone */
   var lis = [].slice.call(document.querySelectorAll('.comps li')), now = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 864e5); lis = lis.filter(function (x) { var gone = x.dataset.last && +x.dataset.last < now; if (gone) x.remove(); return !gone; });
   var nr = document.getElementById('near'); if (nr && window.HiveContests) (function () {
